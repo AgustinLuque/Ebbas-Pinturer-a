@@ -1,0 +1,994 @@
+2026-06-08T17:53:44.466875-03:00 0x000033ec <INFO> SetWindowLong: (hwnd=0x000103f2) Setting GWLP_USERDATA to 0x000002548d1e6af0
+2026-06-08T17:53:44.473352-03:00 0x0000336c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-08T17:53:44.492945-03:00 0x000033ec <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:44.504632-03:00 0x000033ec <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF706305F73: (caller: 00007FF7063F148F) LogHr(1) tid(33ec) 80070001 Función incorrecta.
+2026-06-08T17:53:44.504632-03:00 0x000033ec <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:44.504632-03:00 0x000033ec <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:44.504632-03:00 0x00003750 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:44.504632-03:00 0x00003750 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-08T17:53:44.504632-03:00 0x000033ec <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-08T17:53:44.520328-03:00 0x000033ec <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:44.520328-03:00 0x000033ec <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF706305F73: (caller: 00007FF7063F148F) LogHr(2) tid(33ec) 80070001 Función incorrecta.
+2026-06-08T17:53:44.520328-03:00 0x000033ec <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:44.520328-03:00 0x000033ec <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-08T17:53:44.520328-03:00 0x000033ec <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-08T17:53:44.520328-03:00 0x000033ec <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryService: Registering ecs observer
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> ScenarioFactory: Registering ecs observer
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> UserbiService: Registering ecs observer
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryEcsSettingsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryEcsSettingsObserver: Updating ecs values
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryService: Getting configuration values for cloud life
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: Updating ecs values
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> UserbiEcsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.536113-03:00 0x000033ec <INFO> UserbiEcsObserver: Updating ecs values
+2026-06-08T17:53:44.544653-03:00 0x00003754 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF706305F73: (caller: 00007FF7060F424C) LogHr(3) tid(3754) 80070001 Función incorrecta.
+2026-06-08T17:53:44.544653-03:00 0x00003754 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> RestartManager: SetStartupTaskState: Setting startup task state to AutoStartEnabled
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> RestartManager: InitState original_restart_reason: CleanStart restart_reason: CleanStart restart_count: 0 early_crash_detected: false recovery callback invoked: false shutdown_hang_detected_: false zombie_detected_: false keep_app_running_on_close: true startup_task_state: AutoStartEnabled
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> UserIntent: UserIntent: intent from cmdline: LaunchCore_system-initiated
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> UserIntent: GetUri: hash=6,518, intent=LaunchCore_system-initiated, last_restart_param=
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> RestartManager: RegisterForCrashRestart: We have a valid deeplink saved in registry for restart scenarios
+2026-06-08T17:53:44.544653-03:00 0x000033ec <INFO> ReportData: UAE Data for Prev. session: uae_type= , mac_signal=, watchdog_timeout=0, machine_locked=false, quit_reason=SystemTray, uae_restart_reason=CleanStart, quit_userbi=SystemTray, user_update=false, highest_web_client_state=LongInactive, oops_page_shown=false
+2026-06-08T17:53:44.544653-03:00 0x00003754 <INFO> host_app_main: device_info_windows_error_reporting_level: 1
+2026-06-08T17:53:44.552156-03:00 0x000033ec <DIAG> host_app_main: RemoteModuleAppContainerEnabled: false
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> DesktopAppLifecycle: Setting higher shutdown priority for host process
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> IntentForStart: Getting intent for start based on last_restart_param: CleanStart
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> IntentForStart:  Clean application start.
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> UserIntent: UserIntent: intent from cmdline: LaunchCore_system-initiated
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> UserIntent: UserIntent: last_restart_param: 
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> host_app_main: Using V2 Job Object for remote modules
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> toasts::MakeImageCache: Creating image cache packaged=true
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> ScreenTopologyObserver: Screen topology changed: ScreenInfo{id=\\.\DISPLAY1; name=\\.\DISPLAY1; bounds=UIRectanglePhysical{x=0; y=0; width=1,360; height=768}; is_primary=true; scale_factor=1; work_area=UIRectanglePhysical{x=0; y=0; width=1,360; height=768}}
+2026-06-08T17:53:44.552156-03:00 0x00003658 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: swapfilewriter
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> cross_cloud::CallingPersistentStore: ComputeGlobalState: origin not exist in cloud_states: cloud is destroyed: calling_persistent_store_manager
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> GattServiceProvider: GATT LE: false GATT Refactor: false
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> BluetoothRadioManagerProvider: BluetoothRadioManagerProvidernot enabled
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> PreferredUILanguagesObserver: es-AR; de-DE; en-US
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> TextScaleObserver: 1
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> BadgeServiceProvider: BadgeServiceProvider: Creating Provider
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: OnLanguageSettingChanged: Language setting changed to <none>
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: Update: No language in AppSettings, using system user preferred languages.
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: Update: No preferred UI languages, falling back to: en-us
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: OnPreferredUILanguagesChanged: Preferred UI languages: es-AR, de-DE, en-US, 
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: Update: No language in AppSettings, using system user preferred languages.
+2026-06-08T17:53:44.552156-03:00 0x000033ec <INFO> LocaleManager: Update: Use first entry of preferred UI languages: es-AR
+2026-06-08T17:53:44.567827-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:44.567827-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildLink
+2026-06-08T17:53:44.567827-03:00 0x000033ec <INFO> ForCustomDeepLink: Intent for custom deeplink: Custom_DeepLink
+2026-06-08T17:53:44.567827-03:00 0x000033ec <INFO> boot::AppServices: Main window state value: 3
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> SkypeMigration: HandleAppLaunch:processing skype migration during app launch
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> SkypeMigration: skype migration file doesn't exist
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> GetLaunchCloudType: GetLaunchCloudType: active_users[0].cloudType = 0
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> GetStartPageUrl: Using cloud specific start page from ECS setting
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> boot::AppServices: GetCloudStartPageUri: teams.live.com
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> boot::AppServices: Set PreviousSessionDetails: previousAppVersion  previousWebClientState Initializing updatetrigger Unknown
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> boot::AppServices: InitEcsUserContext: Initializing cached MagLev primary user context life
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> GetStartPageUrl: Using cloud specific start page from ECS setting
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  ContentLengthManager: Content Length Manager Configured with the following values. Enabled(false), Truncation(false), ReportOnlyMode(true), MaximumLength(1,024)
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Cohort value 68.0681
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> TelemetryService: Getting configuration values for cloud life
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  ContentLengthManager: Content Length Manager Configured with the following values. Enabled(false), Truncation(false), ReportOnlyMode(true), MaximumLength(1,024)
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  EventSuppressionService: Cohort value 0.9687
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DIAG> boot::AppServices: Storage Partition: Enabled: true enablePartitionWV2Environment: false custom_storage_partition_enabled: true previous_storage_partition_enabled: true
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-08T17:53:44.583993-03:00 0x000014ec <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-08T17:53:44.583993-03:00 0x000033ec <DBG>  NotificationPanelManager: Layout: Stack bounds: UIRectanglePhysical{x=1,360; y=0; width=0; height=528}
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> AppSwitcher: AppSwitcher is enabled
+2026-06-08T17:53:44.583993-03:00 0x000033ec <INFO> AppSwitcher: Default app is: Teams_2
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> AppSwitcher: IsT1Running: No instances of teams.exe found!
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> AppSwitcher: Teams.exe is not found. So nothing to quit!
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> AppSwitcher: IsT1Running: No instances of teams.exe found!
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> win::ComGlobalSettings: global_ro_settings: 642
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> win::ComGlobalSettings: COMGLB_STA_MODALLOOP_SHARED_QUEUE_REMOVE_INPUT_MESSAGES: 2
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> boot::AppServices: Rooms IPC client: not enabled
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> boot::AppServices: ThirdPartyDevicesManagerEnabled: not enabled
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> UpdateScheduler: ECS fetch is not done yet, setting a 30 second timer for Updater startup logic.
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> boot::AppServices: TMA settings: enabled
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  SwapFileWriter: SwapFileWriter: Target file: tma_settings.json
+2026-06-08T17:53:44.599816-03:00 0x000016d0 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: swapfilewriter
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  LdsOverrideConfig: LDS override config file does not exist at: C:\Users\agusl\AppData\Local\Packages\MSTeams_8wekyb3d8bbwe\LocalCache\Microsoft\MSTeams\lds_override.json
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-08T17:53:44.599816-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:44.599816-03:00 0x000033ec <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-08T17:53:44.615681-03:00 0x000033ec <INFO> PersistedSettings: Settings Mutated :0
+2026-06-08T17:53:44.615681-03:00 0x000033ec <DBG>  SwapFileWriter: ClearPendingWrite
+2026-06-08T17:53:44.615681-03:00 0x000033ec <INFO> boot::AppServices: TmaSettings object created!
+2026-06-08T17:53:44.617817-03:00 0x00001b18 <INFO> DesktopAssetManifestCache: Loading asset manifest from file
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> ScreenWindowCascade: Is RTL: false
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> ScreenWindowCascade: ScreenTopology{ScreenInfo{id=\\.\DISPLAY1; name=\\.\DISPLAY1; bounds=UIRectanglePhysical{x=0; y=0; width=1,360; height=768}; is_primary=true; scale_factor=1; work_area=UIRectanglePhysical{x=0; y=0; width=1,360; height=768}}}
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> boot::AppServices: Screen topology-aware window placement persistence disabled: enableScreenTopologyPersistency=false, screenTopologyHistorySize=3
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> WindowPlacementStorageMap: Initializing WindowPlacementStorageMap
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> WindowPlacementStorageMap: Creating per-type storage for window type: Meeting (history_size=0)
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> WindowPlacementStorageMap: Creating per-type storage for window type: Chat (history_size=0)
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> WindowPlacementStorageMap: Creating per-type storage for window type: CallMonitor (history_size=0)
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  AutoStartManager: Initialize: Schedule timer for managing auto-start 300,000
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  boot::AppServices: CreateTeamsCloud: Creating cloud for: teams.live.com
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  TeamsCloudManager: Designating: https://teams.live.com as primary cloud.
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  TeamsCloudManager: GetScenarioFactoryForHostName: No scenario factory for host name: teams.live.com
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  win::appmodel: FindPackagesByPackageFamily found no T2 package, status=0
+2026-06-08T17:53:44.617817-03:00 0x000034c8 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: Unknown
+2026-06-08T17:53:44.617817-03:00 0x000034c8 <DBG>  GetNetworkLevel: Getting network connectivity level
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  win::appmodel: FindPackagesByPackageFamily found no T2 package, status=0
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> ProtocolRegistrationWin: RegisterForMsDashTeams: ms-teams is registered for "ms-teams.exe"
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  win::appmodel: FindPackagesByPackageFamily found no T2 package, status=0
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: Adding Scenario Wrapper Subscription for cloud CONSUMER
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> boot::AppServices: Power status:false
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> boot::AppServices: Power Saving Mode:false
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> boot::AppServices: Battery Percent:1
+2026-06-08T17:53:44.617817-03:00 0x000033ec <INFO> WindowPlacementStorageMap: Creating per-type storage for window type: Main (history_size=0)
+2026-06-08T17:53:44.617817-03:00 0x000033ec <DBG>  SwapFileWriter: SwapFileWriter: Target file: cloud_settings.json
+2026-06-08T17:53:44.617817-03:00 0x0000357c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: swapfilewriter
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:44.621148-03:00 0x000016d0 <DBG>  PersistedSettings: Swap File Writer WriteNow Success
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'nobuttons_dark': CustomFrameTheme{button_size=UISizeLogical{width=0; height=0}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}}
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'nobuttons_light': CustomFrameTheme{button_size=UISizeLogical{width=0; height=0}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}}
+2026-06-08T17:53:44.621148-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'nobuttons_contrast': CustomFrameTheme{button_size=UISizeLogical{width=0; height=0}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}; foreground=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#00000000; mouse_down=#00000000}}}
+2026-06-08T17:53:44.621148-03:00 0x000033ec <DIAG> WebAppLoader: : Is Web Asset Package Enabled: false
+2026-06-08T17:53:44.621148-03:00 0x000033ec <DBG>  GetNpmPackageVersion: Bundled web client version retrieved; version=260416172.15.46761642
+2026-06-08T17:53:44.621148-03:00 0x000033ec <DBG>  Version: TryParseVersionSegments: Version successfully parsed. version=260416172.15.46761642
+2026-06-08T17:53:44.623154-03:00 0x000034c8 <DBG>  GetVpnInformation: Getting active VPN connections
+2026-06-08T17:53:44.623154-03:00 0x000034c8 <INFO> GetVpnInformation: There are 0 active VPN connection(s)
+2026-06-08T17:53:44.623154-03:00 0x00001b1c <INFO> DesktopAssetManifestCache: Loading asset manifest from file
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> TeamsCloudActivityTracker: IsGovCloud is_special_cloud: false, has_commercial_with_gcc: false
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> TeamsCloudActivityTracker: TeamsCloudActivityTracker Not a commercial cloud, not tracking user activity
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  TeamsCloud(life): TeamsCloud: profile_ = tfl
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: OOP determination: oop_enabled_primary, result=true
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module moduleloader
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Auth
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> testmode::TestModeHelper: Not in test mode
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module OsUtils
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> OsUtilsImpl: UI language changed to es-mx
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  TelemetryService: Dropping userbi because of data category level
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Heartbeat
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Ecs
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module fits
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module fileopenpreference
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module tmpcore
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module windowcontrols
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module platformapp
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module BrB
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module ods
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module callingcrosscloud
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  native_modules::NativeModuleFactoryImpl: Creating CallingCrossCloudModule origin: https://teams.live.com
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module callingcrosscloudpersistent
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  native_modules::NativeModuleFactoryImpl: Creating CallingCrossCloudPersistentModule origin: https://teams.live.com
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module callingcrosscloudtransient
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  native_modules::NativeModuleFactoryImpl: Creating CallingCrossCloudTransientModule origin: https://teams.live.com
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module userdataxcloud
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  native_modules::NativeModuleFactoryImpl: Creating UserDataCrossCloudModule origin: https://teams.live.com
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> AuthConsistencyService: AuthConsistencyService started interval=300 seconds; enabledTypesCount=2
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module mtmahub
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  native_modules::NativeModuleFactoryImpl: Creating MtmaHubModule origin: https://teams.live.com
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Settings
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module taskbar
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module customvideobackground
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  [VideoBKG] native_modules::CustomVideoBackgroundModule: Add kBackgroundFilter: https://teams.live.com/maglev/custom-video-background/upload
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  [VideoBKG] native_modules::CustomVideoBackgroundModule: Add kUploadBackgroundImageFilter: https://teams.live.com/maglev/custom-video-background/upload/v2
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  [VideoBKG] native_modules::CustomVideoBackgroundModule: Add kTenantBackgroundFilter: https://teams.live.com/maglev/custom-video-background/tenant-image
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Files
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module bluetoothproximity
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  BluetoothProximity: BluetoothProximityModulebluetoothproximity
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module hid
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> HidModule: updateConfigSettings: enableHidReportDescriptorParsing: false enableKeypadReportHandling: false enableDeviceNotificationObserverV2: false enableAsyncReadFeatureReport: false enableAsyncDeviceElements: false enableAsyncManagerEnumerateDevices: false enableAsyncDeviceClose: false enableAsyncDeviceProperty: false enableAsyncSetOutputReport: false enableMacTelephonyElementValidation: false
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module etw
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module officeintegration
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Tmapolicy
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module gatt
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  GATTModule: Constructor
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module hfp
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  HfpCallManagerModule: HfpCallManagerModulehfp
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module roomservice
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> RoomServiceImpl: Creating RoomServiceImpl: roomsIpcClientEnabled=false, roomsDebugModeEnabled=false
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  RoomServiceImpl: Explicitly running as standalone, no IPC connection established
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Vdiconnectioninfo
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  SwapFileWriter: SwapFileWriter: Target file: vdi_connection_info.json
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module lastmiletelemetry
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module userpreferences
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module profiler
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module Telemetry
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module thirdpartydevices
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  ThirdPartyDevicesModule: ThirdPartyDevicesModulethirdpartydevices
+2026-06-08T17:53:44.623154-03:00 0x000033ec <WARN> ThirdPartyDevicesModule: third_party_devices_manager_ is not available
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module updates
+2026-06-08T17:53:44.623154-03:00 0x00002f1c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: swapfilewriter
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module webclientstates
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module sharetarget
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module appswitcher
+2026-06-08T17:53:44.623154-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module toasts
+2026-06-08T17:53:44.623154-03:00 0x000033ec <DBG>  ToastsModule: NotificationModeObserver enabled.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> RestartManager: SetStartupTaskState: Setting startup task state to AutoStartEnabled
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> ToastNotificationModeObserver: 0
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module globalshortcuts
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module appdevicepermission
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module m365link
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module logscollection
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module publicpreview
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module vdi
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module hostcapabilities
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module noisesuppression
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module recordingdetector
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module teamauseractivityrecall
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module devicediscovery
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> SlimcoreModuleFactory: AppExeAlias fix check - OS: Win11, SKU: Client, Current: 10.0.26200.8457, Threshold: 10.0.26100.5074, Has fix: true
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Cannot launch Slimcore in AppContainer - remoteModuleAppContainerEnabled: false
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Slimcore is out-of-process
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> SlimcoreModuleFactory: AppExeAlias fix check - OS: Win11, SKU: Client, Current: 10.0.26200.8457, Threshold: 10.0.26100.5074, Has fix: true
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Cannot launch Slimcore in AppContainer - remoteModuleAppContainerEnabled: false
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: slimcore: GameDay disabled, resetting counter.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> SlimcoreModuleFactory: slimcore host services enabled: true
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> SlimcoreModuleFactory: Create remote module: RemoteSlimCore
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): RemoteModuleImplSlimCore
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::RemoteModule (SlimCore): Slimcore rehydration loop detection disabled, cleared any existing state
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  SlimcoreModuleFactory:  OnRemoteModuleCreated : Initializing host slimcore host services
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> native_modules::NativeModuleManager: Creating native module VdiBridgeWV2
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> VdiBridgeWV2: slimcore host services enabled: true
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> SlimCoreModule::HostSlimCoreHostServices: InitializeVdi
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> TeamsCloud(life): TeamsCloud: window placement storage for Main window created.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  JumpListManager: BuildTaskbarJumpList: re-building JumpList
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  TeamsCloudManager: GetCloudForHostName: No cloud for host name: teams.live.com
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> ObjectCollection: (class msft::teams::TeamsCloud) Inserting 0x0000025492226310
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  WebClientStateTracker: OnWebClientStateChange Registering highest new client state: Initializing
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  native_modules::CallingCrossCloudModule: BroadcastGlobalState: Pie bridge not set.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  cross_cloud::CallingPersistentStore: ComputeGlobalState: cloud operation_id: on-create-with-persistent-init origin: https://teams.live.com
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  cross_cloud::CallingPersistentStoreManager: OnBroadcastGlobalState: cloud operation_id: on-create-with-persistent-init: received, skip writing to local storage
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  native_modules::CallingXcPersistentModule: BroadcastGlobalState: cloud operation_id: on-create-with-persistent-init: received by origin: https://teams.live.com : skip broadcast.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  cross_cloud::calling_transient_store: ComputeGlobalState: cloud operation_id: on-create origin: https://teams.live.com
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  native_modules::CallingXcTransientModule: BroadcastGlobalState: cloud operation_id: on-create: received by origin: https://teams.live.com : skip broadcast.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  native_modules::UserDataCrossCloudModule: BroadcastGlobalState: Pie bridge not set.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  native_modules::MtmaHubModule: BroadcastGlobalState: Pie bridge not set.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  cross_cloud::meetingstore: Computing global state from cloud states for meetings
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  cross_cloud::meetingstore: global state meetings size: 0
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  TeamsCloudManager: GetMostRecentCloud
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> GetLaunchCloudType: GetLaunchCloudType: active_users[0].cloudType = 0
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  TeamsCloudManager: GetMostRecentCloud: GetLaunchCloudType() returned cloud type: 0
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> TmaSettings: SetDesktopConfig
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF706A2291F: (caller: 00007FF706395844) Exception(1) tid(33ec) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-08T17:53:44.647541-03:00 0x000033ec <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:dd28ffc6-ffda-424f-a15e-62a2365d2745,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":145,"elapsedSinceProcessStart":351,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"ProcessName","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:145,elapsedSinceProcessStart:351,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:ProcessName,previousStep:start,scenarioStartTime:1780941224658,scenarioTimeout:120000,sequence:1,stepDelta:0,telemetryScenarioWebModuleAvailable:0
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::AppServices: IsInteroperationEnabled
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::AppServices: SkypeBusinessIpcManager Interoperation enabled: false
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::AppServices: SkypeBusinessIpcManager ECS enabled: false
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::AppServices: SkypeBusinessIpcManager Skype for Business IPC manager disabled
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::AppServices: SubscribeToWebClientStateChanges: Subscribed to global web client state changes
+2026-06-08T17:53:44.647541-03:00 0x000033ec <DBG>  boot::AppServices: core.enableAsyncLaunchCloud:true
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> RestartManager: StartEcsExpIdsTrackingForCrashReporting Exp config ids tracking started
+2026-06-08T17:53:44.647541-03:00 0x000033ec <INFO> boot::SingleInstanceService: Starting first instance
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  Watchdog: Watchdog Starting for: context: Hostinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  DesktopApp: Run
+2026-06-08T17:53:44.663208-03:00 0x00003694 <INFO> base::PipeServer: Starting PipeServer
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag BEGIN
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfUserSid=S-1-5-21-1706688748-4097128119-3005618348-1001
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfLogonSid=S-1-5-5-0-339217
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfWtsSession=1
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfAppContainer=false
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfIL=Medium rid=8,192
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag selfProcessId=13,220
+2026-06-08T17:53:44.663208-03:00 0x00003694 <ERR>  boot::SingleInstanceService: PipeServerDiag END
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloudManager: GetDefaultCloud
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunch intent: LaunchCore_system-initiated
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> RestartManager: Modified restart reason for all clouds set to: CleanStartSystemInitiated
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> WindowPlacementStorageImpl: (consumer main window) GetWindowState: window state 'Minimized' retrieved with reason=UpdateIntentFromMainWindowState
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TelemetryService: Dropping userbi because of data category level
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> WindowPlacementStorageImpl: (consumer main window) GetWindowState: window state 'Minimized' retrieved with reason=UpdateIntentFromMainWindowState
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TelemetryService: Dropping userbi because of data category level
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> PersistedSettings: Settings Mutated :0
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  SwapFileWriter: ClearPendingWrite
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> PersistedSettings: Settings Mutated :0
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  SwapFileWriter: ClearPendingWrite
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunch Updated intent: LaunchCore_system-initiated
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchInner
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): OCDI flow inactive: enabled=false cloud=Consumer requested=false
+2026-06-08T17:53:44.663208-03:00 0x000033ec <INFO> UserIntent: GetUri: hash=6,672, intent=LaunchCore_system-initiated, last_restart_param=
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchInner: start creating core window, start_page=https://teams.live.com/v2/
+2026-06-08T17:53:44.663208-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchCoreWindow
+2026-06-08T17:53:44.663208-03:00 0x00003768 <INFO> TeamsInfo: ********************** TEAMS INFO ***********************
+App Version: 26120.3106.4722.3411
+App Version (previous session): 26120.3106.4722.3411
+PID: 13220
+Session Id: 6a0090fe-6686-4a8e-8017-198a72c29aa7
+CpuArchitecture: amd64
+Cpu:LogicalProcessorCount: 8
+CpuPhysicalProcessorCoreCount: 4
+Memory: 16948453376 bytes
+OsName: Windows 11 Core
+OsVersion: 10.0.26200
+OsDisplayVersion: 25H2
+SystemName: DESKTOP-99LO0M2
+Make: BANGHO
+Model: MAX L5
+OfficeMachineId: e7bb4b7a-60ac-e648-94a2-7fb5768cfd50
+systemSku: Not Applicable
+WindowsMode: S-Mode not enabled
+WindowsSku: PRODUCT_CORE
+UbrVersion: 8457
+AppCenterInstallerId: N/A
+********************** TEAMS INFO ***********************
+2026-06-08T17:53:44.665215-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchCoreWindow: creating core window with attempt 1/1
+2026-06-08T17:53:44.665215-03:00 0x000033ec <DBG>  TeamsCloud(life): Legacy Path: core_args.clear_browsing_data_all_on_first_nav = false
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WinWindowClass: (name=TeamsNrc) Registering window class
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WinWindowClass: (name=TeamsNrc) Creating window: NativeWindowWinArgs{text=; parent=hwnd=0xfffffffd; style=0 (WS_OVERLAPPED); ex_style=0x00200000 (WS_EX_LEFT|WS_EX_LTRREADING|WS_EX_NOREDIRECTIONBITMAP|WS_EX_RIGHTSCROLLBAR); menu=0; position=std::nullopt; size=UISizePhysical{width=1; height=1}}
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> SetWindowLong: (hwnd=0x00010404) Setting GWLP_USERDATA to 0x0000025491ceba30
+2026-06-08T17:53:44.667221-03:00 0x0000357c <DBG>  PersistedSettings: Swap File Writer WriteNow Success
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WebViewScriptInjector: Pending Script Recorded with id:  1
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> testmode::TestModeHelper: Not in test mode
+2026-06-08T17:53:44.667221-03:00 0x0000357c <DBG>  PersistedSettings: Swap File Writer WriteNow Success
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WebViewScriptInjector: Pending Script Recorded with id:  2
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  GetNpmPackageVersion: Bundled web client version retrieved; version=260416172.15.46761642
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  Version: TryParseVersionSegments: Version successfully parsed. version=260416172.15.46761642
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> WebClientVersionChecker: Web client version retrieved, version=
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  TeamsCloud(life): skype migration web client version is empty
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  TeamsCloud(life): SubscribeToEvents
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> MemoryManager: (life) App in active use.
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  MemoryManager: (life) Memory level changing to Normal
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchCoreWindow: created core window
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  TeamsCloud(life): ColdLaunchInner: registered timer to wait for nrc
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  TeamsCloud(life): Starting Launcher timeout 360 seconds for reason: cold_launch_inner_lowspec_systeminitiated
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  MessagePumpWin: Starting message pump
+2026-06-08T17:53:44.667221-03:00 0x000033ec <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF706A2291F: (caller: 00007FF706395844) Exception(2) tid(33ec) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-08T17:53:44.667221-03:00 0x000033ec <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:5f62f4f5-1808-4e99-8234-dc5b7b9c35f2,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":160,"elapsedSinceProcessStart":366,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"gpu","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:160,elapsedSinceProcessStart:366,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:gpu,previousStep:start,scenarioStartTime:1780941224673,scenarioTimeout:120000,sequence:1,stepDelta:0,telemetryScenarioWebModuleAvailable:0
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> boot::SingleInstanceService: OnPipeServerStarted: Releasing server mutex
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) PrepareControllerRequest use_composition: false
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) operator ()Creating WV2 controller
+2026-06-08T17:53:44.667221-03:00 0x000033ec <DBG>  CreateEnvironmentOptions: AdditionalBrowserArguments: --autoplay-policy=no-user-gesture-required --disable-background-timer-throttling --edge-webview-foreground-boost-opt-in --edge-webview-interactive-dragging --edge-webview-run-with-package-id --embedded-browser-enable-minimal-window --enable-precise-memory-info --gpu-watchdog-timeout-seconds=60 --js-flags=--stack-trace-limit=50 --enable-features=AutofillReplaceCachedWebElementsByRendererIds,msWebView2TerminateServiceWorkerWhenIdleIgnoringCdpSessions,msWebView2SetUserAgentOverrideOnIframes,RendererHangWatcher:delay/13s,msPageInteractionManagerWebview2,PartitionedCookies,ThirdPartyStoragePartitioning,msWebView2EnableDraggableRegions,msAbydos,msAbydosHandwritingAttr,msAbydosGestureSupport --disable-features=BreakoutBoxPreferCaptureTimestampInVideoFrames,UseTerminationStatusMemoryExhaustion,msWebOOUI,BlockCrossPartitionBlobUrlFetching --enable-blink-features=IndexedDbGetAllRecords
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> WebViewEnvironmentWin: BrowserVersion: 148.0.3967.96
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> WebViewEnvironmentWin::LogBrowserReleaseChannel: BrowserReleaseChannel: Stable
+2026-06-08T17:53:44.667221-03:00 0x000033ec <INFO> WebViewEnvironmentWin: WV2 SDK Version: 148.0.3965.0
+2026-06-08T17:53:44.678953-03:00 0x000033ec <DBG>  WebViewEnvironment: WebView GameDay disabled, resetting counter.
+2026-06-08T17:53:44.678953-03:00 0x000033ec <DBG>  WebViewEnvironmentWin: Attempting to create WebView Controller using profile: tfl
+2026-06-08T17:53:44.678953-03:00 0x000033ec <DBG>  WebViewEnvironmentWin: Setting script locale: es-AR
+2026-06-08T17:53:44.678953-03:00 0x000033ec <DBG>  WebViewEnvironmentWin: Setting default background color: #00000000
+2026-06-08T17:53:44.678953-03:00 0x000033ec <DBG>  WebViewEnvironmentWin: Creating controller with options
+2026-06-08T17:53:44.719127-03:00 0x000033ec <DBG>  SetUpJumpList: SetUpJumpListAsync, LoadCurrentAsync completes
+2026-06-08T17:53:44.750477-03:00 0x000033ec <DBG>  SetUpJumpList: SetUpJumpListAsync, SaveAsync completes
+2026-06-08T17:53:44.750477-03:00 0x000033ec <DBG>  BuildTaskbarJumpList.SetupJumpList: Jump list cleared successfully
+2026-06-08T17:53:44.936616-03:00 0x000033ec <INFO> PieOwnerWebView: Secure IPC enabled, creating message validator for: teams.live.com
+2026-06-08T17:53:44.936616-03:00 0x000033ec <DBG>  TeamsMessageValidatorImpl: TeamsMessageValidator created
+2026-06-08T17:53:44.936616-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: moduleloader
+2026-06-08T17:53:44.936616-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Auth
+2026-06-08T17:53:44.936616-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: OsUtils
+2026-06-08T17:53:44.936616-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Heartbeat
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Ecs
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: fits
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: fileopenpreference
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: tmpcore
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  ToastServiceWin: Subscribing for activations with source tmpcore_consumer
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: windowcontrols
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: platformapp
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: BrB
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: ods
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: callingcrosscloud
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: callingcrosscloudpersistent
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: callingcrosscloudtransient
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: userdataxcloud
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: mtmahub
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Settings
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: taskbar
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: customvideobackground
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Files
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: bluetoothproximity
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: hid
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: etw
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: officeintegration
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Tmapolicy
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: gatt
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  GATTModule: AddToPiegatt
+2026-06-08T17:53:44.938623-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: hfp
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: roomservice
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Vdiconnectioninfo
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: lastmiletelemetry
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: userpreferences
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: profiler
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: Telemetry
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: thirdpartydevices
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: updates
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: webclientstates
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: sharetarget
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: appswitcher
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: toasts
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: globalshortcuts
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: appdevicepermission
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: m365link
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: logscollection
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: publicpreview
+2026-06-08T17:53:44.940631-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: vdi
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: hostcapabilities
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: noisesuppression
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: recordingdetector
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: teamauseractivityrecall
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  native_modules::NativeModuleManager: AddModuleToPie: devicediscovery
+2026-06-08T17:53:44.942638-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Setting webview background color to: #00000000
+2026-06-08T17:53:44.942638-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Trying to get UserAgent string
+2026-06-08T17:53:44.942638-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Trying to append UserAgent string: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0 Teams/26120.3106.4722.3411/49
+2026-06-08T17:53:44.942638-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Memory usage level changed to: Normal
+2026-06-08T17:53:44.946652-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) SetIsVisible: visible=true
+2026-06-08T17:53:44.946652-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Granting permission by default: MICROPHONE
+2026-06-08T17:53:44.946652-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Granting permission by default: CAMERA
+2026-06-08T17:53:44.946652-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Granting permission by default: WINDOW_MANAGEMENT
+2026-06-08T17:53:44.946652-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://local.teams.microsoft.invalid/shared-files/* to web intercept filter (no source kinds)
+2026-06-08T17:53:44.946652-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://trustedui-statics-apl.invalid/* to web intercept filter (source kinds: 0x00000001)
+2026-06-08T17:53:44.946652-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://local.teams.microsoft.invalid/client-bindings/* to web intercept filter (no source kinds)
+2026-06-08T17:53:44.948396-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://teams.live.com/desktop/* to web intercept filter (no source kinds)
+2026-06-08T17:53:44.948396-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://teams.live.com/maglev/custom-video-background/upload to web intercept filter (no source kinds)
+2026-06-08T17:53:44.948396-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://teams.live.com/maglev/custom-video-background/upload/v2 to web intercept filter (no source kinds)
+2026-06-08T17:53:44.948396-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Adding https://teams.live.com/maglev/custom-video-background/tenant-image\?* to web intercept filter (no source kinds)
+2026-06-08T17:53:44.948396-03:00 0x000033ec <INFO> WebViewControl: (view=0x0000000000010404) Trying to append UserAgent string: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0 Teams/26120.3106.4722.3411/49
+2026-06-08T17:53:44.948396-03:00 0x000033ec <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-08T17:53:44.948396-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:44.948396-03:00 0x000033ec <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-08T17:53:44.948396-03:00 0x000033ec <INFO> TelemetryEcsSettingsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> TelemetryEcsSettingsObserver: Updating ecs values
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  ContentLengthManager: Content Length Manager Configured with the following values. Enabled(false), Truncation(false), ReportOnlyMode(true), MaximumLength(1,024)
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Cohort value 68.0681
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> TelemetryService: Getting configuration values for cloud life
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  ContentLengthManager: Content Length Manager Configured with the following values. Enabled(false), Truncation(false), ReportOnlyMode(true), MaximumLength(1,024)
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Sampling rules updated
+2026-06-08T17:53:44.950402-03:00 0x000033ec <DBG>  EventSuppressionService: Cohort value 0.9687
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> TelemetryService: Using sampling rules from ecs
+2026-06-08T17:53:44.950402-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.952409-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: Updating ecs values
+2026-06-08T17:53:44.952409-03:00 0x000033ec <INFO> ScenarioFactoryEcsObserver: Updating ecs values for wrapper CONSUMER
+2026-06-08T17:53:44.952409-03:00 0x000033ec <INFO> UserbiEcsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:44.952409-03:00 0x000033ec <INFO> UserbiEcsObserver: Updating ecs values
+2026-06-08T17:53:44.952409-03:00 0x000033ec <INFO> UpdateScheduler: ECS config updated, executing Updater startup logic.
+2026-06-08T17:53:44.954417-03:00 0x000033ec <INFO> UpdateScheduler: Startup update task was expected to start 841 seconds ago, no need to launch the updater so soon. Setting a timer.
+2026-06-08T17:53:44.954417-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:44.954417-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildLink
+2026-06-08T17:53:44.954417-03:00 0x00003240 <INFO> Updater: Ensuring TMA installation
+2026-06-08T17:53:44.956423-03:00 0x000033ec <DBG>  WebViewControlWin::OnSensitivityInfoChanged: Allowlist not set, ignoring sensitivity info change.
+2026-06-08T17:53:45.062963-03:00 0x000033ec <INFO> WebViewScriptInjector: Script Injection Completed for id :1
+2026-06-08T17:53:45.062963-03:00 0x000033ec <DBG>  NonRenderingCore: (hwnd=0x00000000) Teams Preload Script injected: true
+2026-06-08T17:53:45.065108-03:00 0x000033ec <INFO> WebViewScriptInjector: Script Injection Completed for id :2
+2026-06-08T17:53:45.065108-03:00 0x000033ec <INFO> NonRenderingCore: (hwnd=0x00000000) PIE Bindings injection result: true
+2026-06-08T17:53:45.065108-03:00 0x000033ec <DBG>  NonRenderingCore: (hwnd=0x00000000) About to Start navigation
+2026-06-08T17:53:45.065108-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) [NewWindowCreation] StartNavigate: 
+2026-06-08T17:53:45.070289-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Log.entryAdded
+2026-06-08T17:53:45.070289-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Runtime.consoleAPICalled
+2026-06-08T17:53:45.070289-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Network.loadingFailed
+2026-06-08T17:53:45.071350-03:00 0x000033ec <DBG>  WebViewControlWin::OnNavigationStarting: Cancel=false
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Target.getTargets : SUCCESS
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: GetTargets callback - parsed 2 targets
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  TeamsWorkerTracker: TeamsWorkerTracker constructor - origin: https://teams.live.com, nrc_browser_context_id: 180374ADE22133EF29CCA8CDCB1027E0, track_frames_lifecycle_for_cdp: true
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget - creating new CDP event subscription
+2026-06-08T17:53:45.076382-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Target.attachedToTarget
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: DetachedFromTarget - creating new CDP event subscription
+2026-06-08T17:53:45.076382-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Target.detachedFromTarget
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCrashed - creating new CDP event subscription
+2026-06-08T17:53:45.076382-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Inspector.targetCrashed
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetReloadedAfterCrash - creating new CDP event subscription
+2026-06-08T17:53:45.076382-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Inspector.targetReloadedAfterCrash
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCreated - creating new CDP event subscription
+2026-06-08T17:53:45.076382-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: AddDevToolsProtocolEventReceived: Target.targetCreated
+2026-06-08T17:53:45.076382-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCreated event callback lambda - received event, json_length: 307
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCreated event callback lambda - received event, json_length: 306
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Target.setDiscoverTargets : SUCCESS
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  TeamsWorkerTracker: SetDiscoverTargets succeeded - SharedWorkers will now be discovered
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget event callback lambda - received event, json_length: 381
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget - CREATING new target->session mapping
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - in_expected_browser_context: true
+2026-06-08T17:53:45.077382-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - ADDED new worker target to tracker: 36D3555AEC656C3C1CD09813EE49BB4C, total unique targets: 1
+2026-06-08T17:53:45.097176-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Log.enable : SUCCESS
+2026-06-08T17:53:45.097176-03:00 0x000033ec <INFO> WebConsoleLogger: CdpMethod: Log.enable: true
+2026-06-08T17:53:45.097176-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Runtime.enable : SUCCESS
+2026-06-08T17:53:45.097176-03:00 0x000033ec <INFO> WebConsoleLogger: CdpMethod: Runtime.enable: true
+2026-06-08T17:53:45.097176-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Network.enable : SUCCESS
+2026-06-08T17:53:45.097176-03:00 0x000033ec <INFO> WebConsoleLogger: CdpMethod: Network.enable: true
+2026-06-08T17:53:45.097176-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Target.setAutoAttach : SUCCESS
+2026-06-08T17:53:45.097176-03:00 0x000033ec <DBG>  TeamsWorkerTracker: Global SetAutoAttach succeeded
+2026-06-08T17:53:45.112813-03:00 0x000033ec <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-08T17:53:45.112813-03:00 0x000033ec <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:45.113816-03:00 0x000033ec <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-08T17:53:45.113816-03:00 0x000033ec <DBG>  TmaEcsSettingsObserver: OnEcsSettingsRefreshed
+2026-06-08T17:53:45.113816-03:00 0x000033ec <INFO> TmaSettings: operator (): Skipping ECS fetch for MSA account since TMA is not supported yet
+2026-06-08T17:53:45.114853-03:00 0x000033ec <DBG>  WebViewControlWin::OnSensitivityInfoChanged: Allowlist not set, ignoring sensitivity info change.
+2026-06-08T17:53:45.287283-03:00 0x000033ec <INFO> TeamsCloud(life): received notifyLoaderStarted event from core window
+2026-06-08T17:53:45.296632-03:00 0x000033ec <INFO> NonRenderingCore: (hwnd=0x00000000) OnDomContentLoaded: Retrieving web client version
+2026-06-08T17:53:45.296632-03:00 0x000033ec <INFO> WebViewDevTools: GetLocalStorage: getting localStorage for key=tmp.react-web-client.buildNumber
+2026-06-08T17:53:45.296632-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Navigation successfully completed
+2026-06-08T17:53:45.296632-03:00 0x000033ec <INFO> TeamsCloud(life): PurgeCacheIfNeeded: Cache purge is not supported.
+2026-06-08T17:53:45.320232-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCreated event callback lambda - received event, json_length: 200
+2026-06-08T17:53:45.324520-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Runtime.evaluate : SUCCESS
+2026-06-08T17:53:45.324520-03:00 0x000033ec <INFO> WebViewDevTools: localStorage retrieved successfully
+2026-06-08T17:53:45.324520-03:00 0x000033ec <DBG>  GetLocalStorageProperty: Property with key='tmp.react-web-client.buildNumber' was retreived from local storage
+2026-06-08T17:53:45.324520-03:00 0x000033ec <INFO> WebClientVersionChecker: Web client version retrieved, version=26051418144
+2026-06-08T17:53:45.324520-03:00 0x000033ec <INFO> TeamsCloud(life): skype migration retrieved web client version=26051418144
+2026-06-08T17:53:45.324520-03:00 0x000033ec <INFO> TeamsCloud(life): skype migration min web client version=25021321447
+2026-06-08T17:53:45.324520-03:00 0x000033ec <INFO> TeamsCloud(life): skype migration web client version supported
+2026-06-08T17:53:45.330617-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:45.344943-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget event callback lambda - received event, json_length: 1,764
+2026-06-08T17:53:45.344943-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget - CREATING new target->session mapping
+2026-06-08T17:53:45.344943-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - in_expected_browser_context: true
+2026-06-08T17:53:45.345944-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - ADDED new worker target to tracker: 73ADF9F155DE2DC5259664DCA4F7BF0E, total unique targets: 2
+2026-06-08T17:53:45.941021-03:00 0x000033ec <DBG>  AppSwitcher: IsT1AppInstalled: T1 NOT detected - PearAppUninstaller::IsT1AppPresent returned false
+2026-06-08T17:53:45.941021-03:00 0x000033ec <INFO> OsUtilsImpl: GetSystemCpuInfo: processorArch: amd64, pageSize: 4,096, logicalProcessorCount: 8, processorCoreCount: 4, physicalProcessorPackageCount: 1
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+CpuCoreInfo - model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, speed (MHz): 2,419
+2026-06-08T17:53:45.988065-03:00 0x000033ec <DBG>  WebViewCdpTarget: TargetCreated event callback lambda - received event, json_length: 200
+2026-06-08T17:53:46.010417-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget event callback lambda - received event, json_length: 850
+2026-06-08T17:53:46.010417-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget - CREATING new target->session mapping
+2026-06-08T17:53:46.010417-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - in_expected_browser_context: true
+2026-06-08T17:53:46.010417-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - ADDED new worker target to tracker: 5F4727F07C648773872FE3EBDAC476D6, total unique targets: 3
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.010417-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.014926-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.014926-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.079406-03:00 0x000033ec <INFO> OsUtilsImpl: GetLocaleInfoW: es-AR, d/M/yyyy, dddd, d 'de' MMMM 'de' yyyy, Unknown, HH:mm, HH:mm:ss, 1, 0
+2026-06-08T17:53:46.083800-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.084946-03:00 0x000033ec <INFO> WebClientStatesModule: operator (): current=Initializing, new_state=Inactive
+2026-06-08T17:53:46.085960-03:00 0x000033ec <INFO> TeamsCloudActivityTracker: IsGovCloud is_special_cloud: false, has_commercial_with_gcc: false
+2026-06-08T17:53:46.085960-03:00 0x000033ec <DBG>  WebClientStateTracker: OnWebClientStateChange Registering highest new client state: Inactive
+2026-06-08T17:53:46.085960-03:00 0x000033ec <DBG>  LogFileScavenger: Not in allowed state, waiting for next state change
+2026-06-08T17:53:46.087970-03:00 0x000033ec <INFO> AppSwitcher: IsT1Running: No instances of teams.exe found!
+2026-06-08T17:53:46.089980-03:00 0x000033ec <INFO> SuspendEventInterceptor: UnblockEvent Attempting to unblock OS suspend
+2026-06-08T17:53:46.089980-03:00 0x000033ec <INFO> ScreenLockEventInterceptor: UnblockEvent Attempting to unblock OS screen lock
+2026-06-08T17:53:46.098661-03:00 0x000033ec <INFO> MemoryManager: (life) App NOT in active use.
+2026-06-08T17:53:46.098661-03:00 0x000033ec <DBG>  MemoryManager: (life) Memory level changing to Low
+2026-06-08T17:53:46.127766-03:00 0x000033ec <INFO> auth::AuthenticationService::InitiateMachineAccountDiscovery: (f5dac573-e2f0-419c-b716-b3a237880507) Start
+2026-06-08T17:53:46.127766-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) Start
+2026-06-08T17:53:46.127766-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) Initialize: cloud_type_: 0
+2026-06-08T17:53:46.127766-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) Initialize: is_aad_config_enabled: true
+2026-06-08T17:53:46.127766-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) Initialize: is_msa_provider_enabled: true
+2026-06-08T17:53:46.139793-03:00 0x000033ec <INFO> TelemetryService: No privacy guard tenant id for 2P logger
+2026-06-08T17:53:46.139793-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) OneAuth Audience is: 3
+2026-06-08T17:53:46.160053-03:00 0x000033ec <INFO> auth::OneAuthProvider::Initialize: (f5dac573-e2f0-419c-b716-b3a237880507) End
+2026-06-08T17:53:46.160053-03:00 0x000033ec <INFO> auth::OneAuthDiscoverMachineAccounts: (f5dac573-e2f0-419c-b716-b3a237880507) Start
+2026-06-08T17:53:46.162972-03:00 0x000033ec <DBG>  auth::AuthenticationService::AcquireEncryptionKey: (4463a25d-c9c2-4dd0-adcd-4f87547e3894) Exported key found
+2026-06-08T17:53:46.164718-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.165210-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.165210-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.165210-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.165210-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.165210-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme main (Dark)
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme main (Light)
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme main (HighContrast)
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'main_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme default (Dark)
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.270864-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.270864-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'default_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme default (Light)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'default_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme default (HighContrast)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Not found, falling back to hardcoded CustomFrameTheme{button_size=UISizeLogical{width=44; height=40}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'default_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflMain (Dark)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflMain_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=8; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflMain (Light)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflMain_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=8; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflMain (HighContrast)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflMain_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflDefault (Dark)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflDefault_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflDefault (Light)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflDefault_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme tflDefault (HighContrast)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'tflDefault_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=61}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.272871-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainClassic (Dark)
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.272871-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainClassic_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainClassic (Light)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainClassic_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#44479199; normal=#44479199; mouse_over=#c4314b; mouse_down=#a72037}; foreground=CustomFrameRendererColors{inactive=#ffffff99; normal=#ffffff99; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#44479199; normal=#44479199; mouse_over=#4f52b2; mouse_down=#3d3e78}; foreground=CustomFrameRendererColors{inactive=#ffffff99; normal=#ffffff99; mouse_over=#ffffff; mouse_down=#ffffff}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainClassic (HighContrast)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainClassic_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultClassic (Dark)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultClassic_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultClassic (Light)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultClassic_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#44479199; normal=#44479199; mouse_over=#c4314b; mouse_down=#a72037}; foreground=CustomFrameRendererColors{inactive=#ffffff99; normal=#ffffff99; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#44479199; normal=#44479199; mouse_over=#4f52b2; mouse_down=#3d3e78}; foreground=CustomFrameRendererColors{inactive=#ffffff99; normal=#ffffff99; mouse_over=#ffffff; mouse_down=#ffffff}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultClassic (HighContrast)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultClassic_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainNeutral (Dark)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainNeutral_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}}
+2026-06-08T17:53:46.274878-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainNeutral (Light)
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.274878-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainNeutral_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme mainNeutral (HighContrast)
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'mainNeutral_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=48}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultNeutral (Dark)
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_dark'
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#999de5; mouse_down=#999de5}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultNeutral_dark': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffff1a; mouse_down=#ffffff0d}; foreground=CustomFrameRendererColors{inactive=#5c5c5c; normal=#5c5c5c; mouse_over=#ffffff; mouse_down=#ffffff}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultNeutral (Light)
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_light'
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#6264a7; mouse_down=#6264a7}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultNeutral_light': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=0; height=0}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#c4314b; mouse_down=#8e192ee6}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#ffffff; mouse_down=#ffffff}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#ffffffa6; mouse_down=#ffffff80}; foreground=CustomFrameRendererColors{inactive=#c7c7c7; normal=#c7c7c7; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> WindowControlsModule: Defining custom frame theme defaultNeutral (HighContrast)
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Looking up 'default_contrast'
+2026-06-08T17:53:46.276885-03:00 0x000033ec <DBG>  CustomFrameConfiguration: Found: CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.276885-03:00 0x000033ec <INFO> CustomFrameConfiguration: Adding 'defaultNeutral_contrast': CustomFrameTheme{button_size=UISizeLogical{width=44; height=32}; padding=UISizeLogical{width=2; height=2}; close_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}; minmax_button_colors=CustomFrameButtonColors{background=CustomFrameRendererColors{inactive=#00000000; normal=#00000000; mouse_over=#1aebff; mouse_down=#1aebff}; foreground=CustomFrameRendererColors{inactive=#3ff23f; normal=#3ff23f; mouse_over=#000000; mouse_down=#000000}}}
+2026-06-08T17:53:46.278892-03:00 0x000033ec <INFO> TeamsCloud(life): received coreInitialized event from core window
+2026-06-08T17:53:46.278892-03:00 0x000033ec <DBG>  TeamsCloud(life): LaunchCloudRequest already completed, trying to Complete again from: D:\a\_work\1\s\src\app\teams_cloud\teams_cloud.cpp:2,739
+2026-06-08T17:53:46.278892-03:00 0x000033ec <DBG>  TeamsCloud(life): Stopped Console Logging
+2026-06-08T17:53:46.322560-03:00 0x000033ec <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:46.344147-03:00 0x000033ec <DBG>  EcsUserContextManager: SetUserContext: Updating MagLev primary user context life
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: Detected No Subscribers for event Log.entryAdded unsubscribing for events
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: RemoveDevToolsProtocolEventReceived: Log.entryAdded
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.350328-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> Telemetry: setOcpsTelemetryCategory: ocpsTelemetryValue: OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:46.362221-03:00 0x000033ec <INFO> NonRenderingCore: (hwnd=0x00000000) EnableWebViewTelemetry value: false
+2026-06-08T17:53:46.365973-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.365973-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::AuthenticationService::AcquireToken: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) Start
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) extraQueryParameters: 
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) {nopa: 2} 
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) {coa: 1} 
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::OneAuthProvider::AcquireToken: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) Start
+2026-06-08T17:53:46.383615-03:00 0x000033ec <INFO> auth::OneAuthReadAssociatedAccounts: Start
+2026-06-08T17:53:46.387627-03:00 0x000033ec <INFO> auth::OneAuthReadAssociatedAccounts: End
+2026-06-08T17:53:46.387627-03:00 0x000033ec <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:46.387627-03:00 0x000033ec <INFO> auth::OneAuthCache::AddAccount: Account added.
+2026-06-08T17:53:46.387627-03:00 0x000033ec <INFO> auth::OneAuthCache::Initialize: Start
+2026-06-08T17:53:46.387627-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.389633-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.389633-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.389633-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.389633-03:00 0x000033ec <INFO> auth::utilities::GetParentWindow: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) No window id provided. Will use Main window.
+2026-06-08T17:53:46.389633-03:00 0x000033ec <ERR>  auth::utilities::GetParentWindow: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) Couldn't find main window.
+2026-06-08T17:53:46.391640-03:00 0x000033ec <INFO> auth::OneAuthAcquireCredentialSilently: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) Silent fetch started
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::AuthenticationService::AcquireToken: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) Start
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) extraQueryParameters: 
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) {nopa: 2} 
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) {coa: 1} 
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthProvider::AcquireToken: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) Start
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::utilities::GetParentWindow: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) No window id provided. Will use Main window.
+2026-06-08T17:53:46.450877-03:00 0x000033ec <ERR>  auth::utilities::GetParentWindow: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) Couldn't find main window.
+2026-06-08T17:53:46.450877-03:00 0x000033ec <INFO> auth::OneAuthAcquireCredentialSilently: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) Silent fetch started
+2026-06-08T17:53:46.846734-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:46.856508-03:00 0x000033ec <INFO> auth::AuthenticationService::AcquireToken: (a70be503-98d4-48a2-b626-741f822d8643) Start
+2026-06-08T17:53:46.856508-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (a70be503-98d4-48a2-b626-741f822d8643) extraQueryParameters: 
+2026-06-08T17:53:46.856508-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (a70be503-98d4-48a2-b626-741f822d8643) {nopa: 2} 
+2026-06-08T17:53:46.856508-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (a70be503-98d4-48a2-b626-741f822d8643) {coa: 1} 
+2026-06-08T17:53:46.856508-03:00 0x000033ec <INFO> auth::OneAuthProvider::AcquireToken: (a70be503-98d4-48a2-b626-741f822d8643) Start
+2026-06-08T17:53:46.858515-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.858515-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.858515-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:46.860523-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:46.860523-03:00 0x000033ec <INFO> auth::utilities::GetParentWindow: (a70be503-98d4-48a2-b626-741f822d8643) No window id provided. Will use Main window.
+2026-06-08T17:53:46.860523-03:00 0x000033ec <ERR>  auth::utilities::GetParentWindow: (a70be503-98d4-48a2-b626-741f822d8643) Couldn't find main window.
+2026-06-08T17:53:46.860523-03:00 0x000033ec <INFO> auth::OneAuthAcquireCredentialSilently: (a70be503-98d4-48a2-b626-741f822d8643) Silent fetch started
+2026-06-08T17:53:46.882342-03:00 0x00003794 <INFO> auth::OneAuthDiscoverMachineAccounts: (f5dac573-e2f0-419c-b716-b3a237880507) Completed
+2026-06-08T17:53:46.882342-03:00 0x00003794 <INFO> auth::AuthenticationService::InitiateMachineAccountDiscovery: (f5dac573-e2f0-419c-b716-b3a237880507) End
+2026-06-08T17:53:46.927719-03:00 0x00003924 <INFO> auth::OneAuthAcquireCredentialSilently: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) Silent fetch completed
+2026-06-08T17:53:46.927719-03:00 0x00003924 <INFO> auth::OneAuthProvider::AcquireToken: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) No prompt shown
+2026-06-08T17:53:46.927719-03:00 0x00003924 <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:46.929727-03:00 0x00003924 <INFO> auth::AuthenticationService::AcquireToken: (d5b2ba39-623c-447e-82b7-274d0cebb1b0) End
+2026-06-08T17:53:46.933480-03:00 0x000038b4 <INFO> auth::OneAuthAcquireCredentialSilently: (a70be503-98d4-48a2-b626-741f822d8643) Silent fetch completed
+2026-06-08T17:53:46.933480-03:00 0x000038b4 <INFO> auth::OneAuthProvider::AcquireToken: (a70be503-98d4-48a2-b626-741f822d8643) No prompt shown
+2026-06-08T17:53:46.933480-03:00 0x000038b4 <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:46.933480-03:00 0x000038b4 <INFO> auth::AuthenticationService::AcquireToken: (a70be503-98d4-48a2-b626-741f822d8643) End
+2026-06-08T17:53:46.958887-03:00 0x000033ec <INFO> auth::AuthenticationService::GetAccountsFromMachine: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Start
+2026-06-08T17:53:46.958887-03:00 0x00002a40 <INFO> auth::OneAuthReadMachineAccounts: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Start
+2026-06-08T17:53:46.962941-03:00 0x00002a40 <INFO> auth::OneAuthReadMachineAccounts: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Result count: 1
+2026-06-08T17:53:46.962941-03:00 0x00002a40 <INFO> auth::OneAuthGetAccountPicture: End
+2026-06-08T17:53:46.962941-03:00 0x00002a40 <INFO> auth::AuthenticationService::GetAccountsFromMachine: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) End
+2026-06-08T17:53:46.972763-03:00 0x000038b8 <INFO> auth::OneAuthAcquireCredentialSilently: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) Silent fetch completed
+2026-06-08T17:53:46.972763-03:00 0x000038b8 <INFO> auth::OneAuthProvider::AcquireToken: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) No prompt shown
+2026-06-08T17:53:46.972763-03:00 0x000038b8 <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:46.972763-03:00 0x000038b8 <INFO> auth::AuthenticationService::AcquireToken: (8012417f-3b4f-4c5d-828c-6b1d7d3b3012) End
+2026-06-08T17:53:46.972763-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:46.972763-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.048177-03:00 0x000033ec <DBG>  M365LinkModule: Calling isBrowserPreferenceEnabled with false
+2026-06-08T17:53:47.048177-03:00 0x000033ec <DBG>  ToastsModule: Retrieving Notification Setting.
+2026-06-08T17:53:47.064416-03:00 0x000033ec <DBG>  ToastsModule: Notification Setting retrieved: 0
+2026-06-08T17:53:47.064416-03:00 0x000033ec <DBG>  ToastsModule: Retrieving Focus Assist state.
+2026-06-08T17:53:47.074112-03:00 0x000033ec <DBG>  ToastsModule: Focus Assist state retrieved: 0
+2026-06-08T17:53:47.074112-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserAuthStateDataAction: {cloud_context: https://teams.live.comerrorCode:  , state: Up , visibilityState: }
+2026-06-08T17:53:47.074112-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.074112-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.075853-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:47.093622-03:00 0x000033ec <INFO> HostCapabilities: IsHardwareAccelerationAvailable: create default dx device succeed
+2026-06-08T17:53:47.102410-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.102410-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.102410-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: Detected No Subscribers for event Network.loadingFailed unsubscribing for events
+2026-06-08T17:53:47.102410-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: RemoveDevToolsProtocolEventReceived: Network.loadingFailed
+2026-06-08T17:53:47.143252-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::AuthenticationService::MigratePendingMsaAccount: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Start
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::AuthenticationService::MigratePendingMsaAccount: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) No user to migrate
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::AuthenticationService::MigratePendingMsaAccount: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) End
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::AuthenticationService::GetActiveUsers: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Start
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::OneAuthProvider::GetUsersByIds: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) Start
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:47.193475-03:00 0x000033ec <INFO> auth::AuthenticationService::GetActiveUsers: (67ff2ff0-4de2-4ef5-be52-077389dbbe10) End
+2026-06-08T17:53:47.266419-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: Detected No Subscribers for event Runtime.consoleAPICalled unsubscribing for events
+2026-06-08T17:53:47.266419-03:00 0x000033ec <INFO> CdpHandler::EventSubscriber: RemoveDevToolsProtocolEventReceived: Runtime.consoleAPICalled
+2026-06-08T17:53:47.304375-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.606139-03:00 0x000033ec <ERR>  native_modules::CallingXcTransientModule: GetTransientState: NativeToPieState throws exception: Bad optional access key: 1
+2026-06-08T17:53:47.606139-03:00 0x000033ec <ERR>  native_modules::CallingXcTransientModule: GetTransientState: NativeToPieState throws exception: Bad optional access key: 2
+2026-06-08T17:53:47.606139-03:00 0x000033ec <ERR>  native_modules::CallingXcPersistentModule: GetPersistentState: NativeToPieState throws exception: key not implemented key: 2
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: PresenceUnknown, unread notification count: 0 }
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::AuthenticationService::AcquireToken: (749ad93e-ac12-4744-9484-bc8b9ca46d44) Start
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (749ad93e-ac12-4744-9484-bc8b9ca46d44) extraQueryParameters: 
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (749ad93e-ac12-4744-9484-bc8b9ca46d44) {nopa: 2} 
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::native_types::AcquireTokenArgs: (749ad93e-ac12-4744-9484-bc8b9ca46d44) {coa: 1} 
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::OneAuthProvider::AcquireToken: (749ad93e-ac12-4744-9484-bc8b9ca46d44) Start
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: Start
+2026-06-08T17:53:47.606139-03:00 0x000033ec <INFO> auth::OneAuthReadAccountById: End
+2026-06-08T17:53:47.615534-03:00 0x000033ec <INFO> auth::utilities::GetParentWindow: (749ad93e-ac12-4744-9484-bc8b9ca46d44) No window id provided. Will use Main window.
+2026-06-08T17:53:47.615534-03:00 0x000033ec <ERR>  auth::utilities::GetParentWindow: (749ad93e-ac12-4744-9484-bc8b9ca46d44) Couldn't find main window.
+2026-06-08T17:53:47.615534-03:00 0x000033ec <INFO> auth::OneAuthAcquireCredentialSilently: (749ad93e-ac12-4744-9484-bc8b9ca46d44) Silent fetch started
+2026-06-08T17:53:47.619551-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserPresenceAction: {cloud_context: https://teams.live.com, availability: Offline}
+2026-06-08T17:53:47.619551-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:47.619551-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  ModuleLoaderServiceImpl: Starting Module Load: SlimCore
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> ModuleLoaderServiceImpl: Remote Module Start
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): Start called for module: SlimCore with trigger: ModuleLoader
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): RemoteModule Starting Begin: SlimCore
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> native_modules::RemoteModule (SlimCore): Creating Control Channel with name: 82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  IPCChannelFactory: Creating Server Channel: 82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c for profile: 
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> SlimcoreModuleFactory: AppExeAlias fix check - OS: Win11, SKU: Client, Current: 10.0.26200.8457, Threshold: 10.0.26100.5074, Has fix: true
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Cannot launch Slimcore in AppContainer - remoteModuleAppContainerEnabled: false
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> NamedPipeWin: Creating Server Pipe: \\.\pipe\LOCAL\maglev.82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  native_modules::ControlChannelImpl: Starting Timer for 60 seconds..  13292
+2026-06-08T17:53:47.669203-03:00 0x0000393c <DBG>  ThreadedMessageChannelWin: Now connecting to client 
+2026-06-08T17:53:47.669203-03:00 0x0000393c <DBG>  ThreadedMessageChannelWin: Named Pipe Connect Pending
+2026-06-08T17:53:47.669203-03:00 0x0000393c <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :ConnectPending
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> msft::teams::ProcessManagerImpl: Absolute exe path: "C:\\Program Files\\WindowsApps\\MSTeams_26120.3106.4722.3411_x64__8wekyb3d8bbwe\\ms-teams.exe"
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> msft::teams::ProcessManagerImpl: with args: --process_type=native_module --cloud_type=tfl --module_name=SlimCore --native_msg_channel=82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c --session_id=6a0090fe-6686-4a8e-8017-198a72c29aa7    /prefetch:1
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> msft::teams::ProcessManagerImpl: CreateChildProcessWin New process id 14,656
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> SlimcoreModuleFactory: Started process id 14,656 in https://teams.live.com
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Is slimcore running in sandbox? no
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> native_modules::RemoteModule (SlimCore): Slimcore process id register to shutdown marker serializer: 14,656
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> native_modules::RemoteModule (SlimCore): Process created successfully for module: SlimCore
+2026-06-08T17:53:47.669203-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): RemoteModule Starting : Process Created SlimCore
+2026-06-08T17:53:47.669203-03:00 0x000033ec <INFO> ModuleLoaderServiceImpl: Raising Module Status Event: loaded module: SlimCore
+2026-06-08T17:53:47.791327-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:47.796343-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserPresenceAction: {cloud_context: https://teams.live.com, availability: Offline}
+2026-06-08T17:53:47.796343-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:47.796343-03:00 0x000033ec <INFO> Telemetry: Received [1] context payloads from PIE.
+2026-06-08T17:53:47.891371-03:00 0x0000393c <DBG>  ThreadedMessageChannelWin: Accepting Connection
+2026-06-08T17:53:47.891371-03:00 0x0000393c <DBG>  ThreadedMessageChannelWin: Client Connected
+2026-06-08T17:53:47.893378-03:00 0x0000393c <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::HostNativeModuleManager: AddRemoteModuleToPie: SlimCore
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): Creating pie proxy for module: SlimCore
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  msft::teams::ForwardingBridge:  ForwardingBridge created forwarding_bridge_1
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  IPCChannelFactory: Creating Server Channel: ebe4a165-9f33-4189-8726-7c82d0208ca0_nm_SlimCore_d for profile: 
+2026-06-08T17:53:47.893378-03:00 0x000033ec <INFO> SlimcoreModuleFactory: AppExeAlias fix check - OS: Win11, SKU: Client, Current: 10.0.26200.8457, Threshold: 10.0.26100.5074, Has fix: true
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  SlimcoreModuleFactory: Cannot launch Slimcore in AppContainer - remoteModuleAppContainerEnabled: false
+2026-06-08T17:53:47.893378-03:00 0x000033ec <INFO> NamedPipeWin: Creating Server Pipe: \\.\pipe\LOCAL\maglev.ebe4a165-9f33-4189-8726-7c82d0208ca0_nm_SlimCore_d
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::PieProxyBase: Adding Namespace: : SlimCorePIE
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  ThreadedMessageChannelWin: Now connecting to client 
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  ThreadedMessageChannelWin: Named Pipe Connect Pending
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  msft::teams::ForwardingBridge: Received OnConnectStatus ConnectPending
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::PieProxyBase: Adding Namespace: : BttPIE
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::PieProxyBase: Adding Namespace: : Hid2PIE
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  ThreadedMessageChannelWin: Accepting Connection
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  ThreadedMessageChannelWin: Client Connected
+2026-06-08T17:53:47.893378-03:00 0x000039d8 <DBG>  msft::teams::ForwardingBridge: Received OnConnectStatus Connected
+2026-06-08T17:53:47.893378-03:00 0x000033ec <DBG>  native_modules::PieProxy: Main Thread: HandleConnected: true
+2026-06-08T17:53:47.907304-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): AddToPie Result bridge_id: 1 success: true
+2026-06-08T17:53:47.907304-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): Waiting for pie proxy to complete
+2026-06-08T17:53:47.907304-03:00 0x000033ec <DBG>  native_modules::PieProxy: PieProxy already connected, calling on_complete callback immediately.
+2026-06-08T17:53:47.907304-03:00 0x000033ec <DBG>  native_modules::RemoteModule (SlimCore): OnAddPieComplete: true
+2026-06-08T17:53:47.907304-03:00 0x000033ec <INFO> native_modules::HostNativeModuleManager: Injecting Script in AddModuleToPie for Module: SlimCore : scwv2_bundle.js
+2026-06-08T17:53:47.907304-03:00 0x000033ec <INFO> native_modules::NativeModuleFactoryImpl: NativeModuleFactoryImpl Injecting Script
+2026-06-08T17:53:47.907304-03:00 0x000033ec <INFO> native_modules::NativeModuleFactoryImpl: Inject Bindings: Read Successful, Executing script on NRC
+2026-06-08T17:53:47.907304-03:00 0x000033ec <INFO> SlimCoreModule::HostSlimCoreHostServices: SetControlBridge {object}
+2026-06-08T17:53:47.907304-03:00 0x000033ec <INFO> SlimCoreModule::HostSlimCoreHostServices: OnAddToPie bridge_id: 1
+2026-06-08T17:53:47.923081-03:00 0x000033ec <DBG>  SlimcoreModuleFactory:  RemoteModuleEvent AddToPie
+2026-06-08T17:53:47.954626-03:00 0x000033ec <INFO> ModuleLoaderServiceImpl: AddRemoteModuleToPie: true
+2026-06-08T17:53:48.095791-03:00 0x000038bc <INFO> auth::OneAuthAcquireCredentialSilently: (749ad93e-ac12-4744-9484-bc8b9ca46d44) Silent fetch completed
+2026-06-08T17:53:48.095791-03:00 0x000038bc <INFO> auth::OneAuthProvider::AcquireToken: (749ad93e-ac12-4744-9484-bc8b9ca46d44) No prompt shown
+2026-06-08T17:53:48.095791-03:00 0x000038bc <INFO> auth::utilities::GenerateOidFromCid: Converting CID to GUID. a981a22fa677696e
+2026-06-08T17:53:48.095791-03:00 0x000038bc <INFO> auth::AuthenticationService::AcquireToken: (749ad93e-ac12-4744-9484-bc8b9ca46d44) End
+2026-06-08T17:53:48.573336-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserPresenceAction: {cloud_context: https://teams.live.com, availability: Offline}
+2026-06-08T17:53:48.573336-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:48.796563-03:00 0x000033ec <INFO> Tmapolicy: SetTmaPolicy
+2026-06-08T17:53:48.796563-03:00 0x000033ec <INFO> Tmapolicy: TMA policies are unchanged, no registry write performed
+2026-06-08T17:53:48.800575-03:00 0x000033ec <DBG>  native_modules::CallingCrossCloudModule: Received Action: SetCloudProvisionedStateAction: {cloud_context: https://teams.live.com , cloud_provisioned: true}
+2026-06-08T17:53:48.800575-03:00 0x000033ec <DBG>  native_modules::CallingCrossCloudModule: CloudStateChanged: New Cloud State Event:  {key: CallHold, state: Default }
+2026-06-08T17:53:48.800575-03:00 0x000033ec <DBG>  native_modules::CallingCrossCloudModule: BroadcastGlobalState: New Global State Event:  {key: CallHold, state: Default }
+2026-06-08T17:53:48.838939-03:00 0x000033ec <DBG>  UserpreferencesModule: SignalAudioOutputDeviceChanged: Altavoces (USB Advanced Audio Device) (0d8c:0266)
+2026-06-08T17:53:48.838939-03:00 0x000033ec <DBG>  UserpreferencesModule: SignalAudioOutputDeviceChanged: Altavoces (USB Advanced Audio Device) (0d8c:0266)
+2026-06-08T17:53:48.848059-03:00 0x000033ec <DBG>  UserpreferencesModule: SignalAudioOutputDeviceChanged: Altavoces (USB Advanced Audio Device) (0d8c:0266)
+2026-06-08T17:53:48.854788-03:00 0x000033ec <DBG>  UserpreferencesModule: SignalAudioOutputDeviceChanged: Altavoces (USB Advanced Audio Device) (0d8c:0266)
+2026-06-08T17:53:50.018646-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserPresenceAction: {cloud_context: https://teams.live.com, availability: Offline}
+2026-06-08T17:53:50.018646-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:50.498618-03:00 0x00003694 <INFO> base::PipeServer: Client connected
+2026-06-08T17:53:50.498618-03:00 0x00003694 <DBG>  base::PipeServerCompletion: Read Completed
+2026-06-08T17:53:50.498618-03:00 0x00003694 <INFO> boot::SingleInstanceService: Received message from another instance: {"cmd_line":"msteams:system-initiated","start_time":1780941230412,"shared_files":[]} 
+2026-06-08T17:53:50.498618-03:00 0x00003694 <INFO> base::PipeServer: IO Completed
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  TeamsCloudManager: GetMostRecentCloud
+2026-06-08T17:53:50.498618-03:00 0x000033ec <INFO> GetLaunchCloudType: GetLaunchCloudType: active_users[0].cloudType = 0
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  TeamsCloudManager: GetMostRecentCloud: GetLaunchCloudType() returned cloud type: 0
+2026-06-08T17:53:50.498618-03:00 0x000033ec <INFO> UserIntent::ForWarmLaunch: ForWarmLaunch
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (startTime) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (deeplinkId) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (type) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (cid) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (correlationId) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (laEntry) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (launchAgentHost) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (instVersion) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (launchAgent) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (launchSrc) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (acquireSrc) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (instCreateTime) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (instExecTime) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  QueryParams::GetValues: (trigger) Value not set.
+2026-06-08T17:53:50.498618-03:00 0x000033ec <DBG>  UserIntent: LaunchCore_system-initiated, trigger: 
+2026-06-08T17:53:50.498618-03:00 0x000033ec <INFO> UserIntent: UserIntent: intent from cmdline: LaunchCore_system-initiated
+2026-06-08T17:53:51.214315-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: Received Action: UserNotificationAction: {cloud_context: https://teams.live.com, unread notification count: 0 }
+2026-06-08T17:53:51.214315-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: CloudStateChanged: New Cloud State Event: UserDataCloudState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:53:51.214315-03:00 0x000033ec <INFO> native_modules::UserDataCrossCloudModule: BroadcastGlobalState: New Global State Event: UserDataGlobalState total number of users: 1 { availability: Offline, unread notification count: 0 }
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsProcessInfo::GetTeamsProcesses: Number of teams processes retrieved: 2
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetWorkerHeapUsage - number of targets: 3
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage - position: 1, targets.size(): 1
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage - position: 1, targets.size(): 1
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage - position: 1, targets.size(): 1
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: F37AAD12A65042282F8005CF86F5F847 : Runtime.getHeapUsage : SUCCESS
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback lambda - session_id: F37AAD12A65042282F8005CF86F5F847, has_value: yes
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: UpdateFailureCount - session_id: F37AAD12A65042282F8005CF86F5F847, failure: false
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback - consecutive_failures: 0
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback lambda - has_value: yes
+2026-06-08T17:54:11.039866-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback - target_id: 36D3555AEC656C3C1CD09813EE49BB4C, used: 3,569,592, total: 7,340,032
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: DFC63ADD7E318BB2F7D82CEE6B959785 : Runtime.getHeapUsage : SUCCESS
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback lambda - session_id: DFC63ADD7E318BB2F7D82CEE6B959785, has_value: yes
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: UpdateFailureCount - session_id: DFC63ADD7E318BB2F7D82CEE6B959785, failure: false
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback - consecutive_failures: 0
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback lambda - has_value: yes
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback - target_id: 5F4727F07C648773872FE3EBDAC476D6, used: 6,318,288, total: 10,997,760
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: A387BDECD7452036EDC9AF0B27BCD0A3 : Runtime.getHeapUsage : SUCCESS
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback lambda - session_id: A387BDECD7452036EDC9AF0B27BCD0A3, has_value: yes
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: UpdateFailureCount - session_id: A387BDECD7452036EDC9AF0B27BCD0A3, failure: false
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetHeapUsage callback - consecutive_failures: 0
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback lambda - has_value: yes
+2026-06-08T17:54:11.048247-03:00 0x000033ec <DBG>  TeamsWorkerTracker: GetTargetHeapUsage callback - target_id: 73ADF9F155DE2DC5259664DCA4F7BF0E, used: 69,048,576, total: 119,459,840
+2026-06-08T17:54:16.026824-03:00 0x000033ec <DBG>  TeamsProcessInfo::GetTeamsProcesses: Number of teams processes retrieved: 2
+2026-06-08T17:54:16.106645-03:00 0x000033ec <DBG>  MemoryManager: (life) Garbage Collecting
+2026-06-08T17:54:16.106645-03:00 0x000033ec <DBG>  NonRenderingCore: (hwnd=0x00000000) JS GC
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> AppMenu: SubscribeToUserChanges subscribe to origin: https://teams.live.com
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> BadgeServiceProvider: GetBadgeServiceGetting consumer badge service.
+2026-06-08T17:54:16.108656-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Consumer: OnSystemThemeChanged System theme changed to: Light setting new badge asset...
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> TaskbarBadgeServiceLegacy:Consumer: TaskbarBadgeServiceLegacy constructor: clearing WinRT badge to avoid leaving old value
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> TaskbarBadgeServiceLegacy:Consumer: TaskbarBadgeServiceLegacy clearing WinRT for taskbar badge packaged
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Running packaged SetBadge: NoBadge
+2026-06-08T17:54:16.108656-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Setting badge NoBadge
+2026-06-08T17:54:16.137680-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: TaskbarBadgeServicePackaged destructor: clearing badge to avoid leaving outdated value
+2026-06-08T17:54:16.137680-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Running packaged SetBadge: NoBadge
+2026-06-08T17:54:16.137680-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Setting badge NoBadge
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarDualBadgeService: TaskbarBadgeDualServiceinit dual badge service
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> BadgeServiceProvider: operator ()Recent cloud changed.
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> BadgeServiceProvider: operator ()Enabling dual badge service.
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarDualBadgeService: Enabling dual service.
+2026-06-08T17:54:16.149462-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Work: OnSystemThemeChanged System theme changed to: Light setting new badge asset...
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarBadgeServiceLegacy:Work: TaskbarBadgeServiceLegacy constructor: clearing WinRT badge to avoid leaving old value
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarBadgeServiceLegacy:Work: TaskbarBadgeServiceLegacy clearing WinRT for taskbar badge packaged
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Running packaged SetBadge: NoBadge
+2026-06-08T17:54:16.149462-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Setting badge NoBadge
+2026-06-08T17:54:16.160853-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: TaskbarBadgeServicePackaged destructor: clearing badge to avoid leaving outdated value
+2026-06-08T17:54:16.160853-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Running packaged SetBadge: NoBadge
+2026-06-08T17:54:16.160853-03:00 0x000033ec <INFO> TaskbarBadgeServicePackaged: Setting badge NoBadge
+2026-06-08T17:54:16.171135-03:00 0x000033ec <DBG>  AppMenu: Updating notification icon from Consumer badge service
+2026-06-08T17:54:16.171135-03:00 0x000033ec <DBG>  AppMenu: Updating notification icon from Work badge service
+2026-06-08T17:54:16.171135-03:00 0x000033ec <INFO> NotificationIcon: (id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E}; fallback_id=1) DeleteIcon id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E}
+2026-06-08T17:54:16.171135-03:00 0x000033ec <INFO> NotificationIcon: (id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E}; fallback_id=1) Shell_NotifyIconW(NIM_DELETE, id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E})
+2026-06-08T17:54:16.171135-03:00 0x000033ec <ERR>  WIL: D:\a\_work\1\s\src\base\win\notification_icon.cpp(167)\ms-teams.exe!00007FF706A50C9B: (caller: 00007FF706A505A1) LogHr(4) tid(33ec) 80004005 Error no especificado
+2026-06-08T17:54:16.177468-03:00 0x000033ec <INFO> NotificationIcon: (id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E}; fallback_id=1) Shell_NotifyIconW(NIM_ADD, id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E})
+2026-06-08T17:54:16.268830-03:00 0x000033ec <INFO> NotificationIcon: (id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E}; fallback_id=1) Shell_NotifyIconW(NIM_SETVERSION, id={A8E6247B-2DC9-4989-B36F-2C5CAFFF8C5E})
+2026-06-08T17:54:16.268830-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Consumer: SetBadge Setting badge: NoBadge
+2026-06-08T17:54:16.268830-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Consumer: SetBadge PreSetBadge verification: NoBadge
+2026-06-08T17:54:16.268830-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Work: SetBadge Setting badge: NoBadge
+2026-06-08T17:54:16.268830-03:00 0x000033ec <DBG>  TaskbarBadgeServiceLegacy:Work: SetBadge PreSetBadge verification: NoBadge
+2026-06-08T17:54:16.268830-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: HeapProfiler.collectGarbage : SUCCESS
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Target.getTargets : SUCCESS
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  WebViewCdpTarget: GetTargets callback - parsed 4 targets
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  devtools::WebViewProfiler: Going to call GC on 4 target(s)
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachToTarget - target_id: 9F7E621844C4FBD401FE78580A23205D
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget event callback lambda - received event, json_length: 384
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachedToTarget - CREATING new target->session mapping
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - in_expected_browser_context: true
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  TeamsWorkerTracker: AttachedToTarget - NOT a worker or frame target, skipping tracking - target_type: page
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethod: Target.attachToTarget : SUCCESS
+2026-06-08T17:54:16.270837-03:00 0x000033ec <DBG>  WebViewCdpTarget: AttachToTarget callback - got session_id: 387E9524FD1AF5114013C18721862540 for target_id: 9F7E621844C4FBD401FE78580A23205D
+2026-06-08T17:54:16.275576-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: F37AAD12A65042282F8005CF86F5F847 : HeapProfiler.collectGarbage : SUCCESS
+2026-06-08T17:54:16.290135-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: DFC63ADD7E318BB2F7D82CEE6B959785 : HeapProfiler.collectGarbage : SUCCESS
+2026-06-08T17:54:16.395681-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: 387E9524FD1AF5114013C18721862540 : HeapProfiler.collectGarbage : SUCCESS
+2026-06-08T17:54:16.432576-03:00 0x000033ec <DBG>  CdpHandler: CallDevToolsProtocolMethodForSession: A387BDECD7452036EDC9AF0B27BCD0A3 : HeapProfiler.collectGarbage : SUCCESS
+2026-06-08T17:54:16.432576-03:00 0x000033ec <DBG>  NonRenderingCore: (hwnd=0x00000000) JS GC done
+2026-06-08T17:54:16.432576-03:00 0x000033ec <DBG>  MemoryManager: (life) CollectGarbage Completed
+2026-06-08T17:54:21.431642-03:00 0x000033ec <DBG>  WebViewControl: (view=0x0000000000010404) Memory usage level changed

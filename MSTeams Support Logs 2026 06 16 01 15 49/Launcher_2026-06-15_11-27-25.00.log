@@ -1,0 +1,3 @@
+2026-06-15T14:27:25.138351-03:00 0x000039d8 <INFO> wWinMain: Starting process_type: 'native_module'
+2026-06-15T14:27:25.154235-03:00 0x000039d8 <INFO> UnlockLimitedAccessFeatures: UnlockLimitedAccessFeatures: Taskbar feature available without token
+2026-06-15T14:27:25.154235-03:00 0x000039d8 <INFO> UnlockLimitedAccessFeatures: UnlockLimitedAccessFeatures: Limited access feature, status = Available

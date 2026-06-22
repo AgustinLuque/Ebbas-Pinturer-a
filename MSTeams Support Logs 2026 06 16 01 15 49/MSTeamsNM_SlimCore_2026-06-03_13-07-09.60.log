@@ -1,0 +1,64 @@
+2026-06-03T16:07:09.446657-03:00 0x00003e20 <INFO> SetWindowLong: (hwnd=0x0003007e) Setting GWLP_USERDATA to 0x000001dc6c1e33a0
+2026-06-03T16:07:09.449924-03:00 0x00003e44 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-03T16:07:09.482423-03:00 0x00003e20 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-03T16:07:09.488323-03:00 0x00003e20 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF71A8E5F73: (caller: 00007FF71A9D148F) LogHr(1) tid(3e20) 80070001 Función incorrecta.
+2026-06-03T16:07:09.488323-03:00 0x00003e20 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-03T16:07:09.500182-03:00 0x00003e20 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-03T16:07:09.501502-03:00 0x00003e20 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-03T16:07:09.502515-03:00 0x00003e20 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-03T16:07:09.521618-03:00 0x00003e20 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-03T16:07:09.523624-03:00 0x00003e20 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF71A8E5F73: (caller: 00007FF71A9D148F) LogHr(2) tid(3e20) 80070001 Función incorrecta.
+2026-06-03T16:07:09.523624-03:00 0x00003e20 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-03T16:07:09.523624-03:00 0x00003e20 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-03T16:07:09.523624-03:00 0x00003e20 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-03T16:07:09.523624-03:00 0x00003e20 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-03T16:07:09.527636-03:00 0x00003e20 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-03T16:07:09.527636-03:00 0x00003e20 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-03T16:07:09.529643-03:00 0x00003e20 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-03T16:07:09.529643-03:00 0x00003e20 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202616.1.20-h5937c
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: Received control channel name: be04e21f-751a-46dd-97e6-64ab1617b1f1_nm_SlimCore_c
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: Creating control channel: be04e21f-751a-46dd-97e6-64ab1617b1f1_nm_SlimCore_c
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  IPCChannelFactory: Creating Client Channel: be04e21f-751a-46dd-97e6-64ab1617b1f1_nm_SlimCore_c
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.be04e21f-751a-46dd-97e6-64ab1617b1f1_nm_SlimCore_c
+2026-06-03T16:07:09.531649-03:00 0x00003ea8 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-03T16:07:09.531649-03:00 0x00003eb0 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  MessagePumpWin: Starting message pump
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 2d250240-7d3e-4916-8a85-16f285574c45_nm_SlimCore_d
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.2d250240-7d3e-4916-8a85-16f285574c45_nm_SlimCore_d
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 2d250240-7d3e-4916-8a85-16f285574c45_nm_SlimCore_d
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-03T16:07:09.531649-03:00 0x00003e20 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-03T16:07:09.531649-03:00 0x00003eb8 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-03T16:07:09.582455-03:00 0x00003e20 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-03T16:07:09.582455-03:00 0x00003e20 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-03T16:07:09.582455-03:00 0x00003e20 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-03T16:07:09.582455-03:00 0x00003e20 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-03T16:47:41.568760-03:00 0x00003e20 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x0003007e wparam=0x0000000000000007 lparam=0x0000000000000001
+2026-06-03T16:47:41.568760-03:00 0x00003e20 <INFO> SystemLockedObserver: System lock state changed: locked
+2026-06-03T17:48:48.543003-03:00 0x00003eac <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-03T17:48:48.543003-03:00 0x00003eac <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=35; user_peak=39}
+2026-06-03T17:48:48.543003-03:00 0x00003eac <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-03T17:48:48.543003-03:00 0x00003eac <INFO> win::GuiResources: GuiResources{gdi=3,035; gdi_peak=3,054; user=1,367; user_peak=1,367}
+2026-06-03T18:36:43.527562-03:00 0x00003eac <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-03T18:36:43.528726-03:00 0x00003eac <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=34; user_peak=39}
+2026-06-03T18:36:43.528726-03:00 0x00003eac <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-03T18:36:43.528726-03:00 0x00003eac <INFO> win::GuiResources: GuiResources{gdi=3,051; gdi_peak=3,076; user=1,416; user_peak=1,417}
+2026-06-03T18:36:57.451400-03:00 0x00003e20 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x0003007e wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-06-03T18:36:57.451400-03:00 0x00003e20 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-06-03T19:39:40.836069-03:00 0x00003e20

@@ -1,0 +1,39 @@
+2026-04-18T02:37:24.866186-03:00 0x00001088 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-04-18T02:37:25.128888-03:00 0x00004550 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-04-18T02:37:25.150702-03:00 0x00004550 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-04-18T02:37:25.150702-03:00 0x00004550 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwAsyncUpdaterTask
+2026-04-18T02:37:25.185614-03:00 0x00001374 <INFO> AsyncUpdaterTask: Starting updater background task
+2026-04-18T02:37:25.186614-03:00 0x00001374 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-04-18T02:37:25.186614-03:00 0x00001374 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-04-18T02:37:25.306397-03:00 0x00001374 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-04-18T02:37:25.309397-03:00 0x00001374 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-04-18T02:37:25.310397-03:00 0x00001374 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-04-18T02:37:25.310397-03:00 0x00001374 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-04-18T02:37:25.311397-03:00 0x00001374 <INFO> AsyncUpdaterTask: Starting ecs fetch
+2026-04-18T02:37:25.315502-03:00 0x00001374 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-04-18T02:37:25.317509-03:00 0x00001374 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-04-18T02:37:25.317509-03:00 0x00001374 <INFO> EcsFetchCompletion: Ecs settings less than 60s to expiring. Keeping bg task alive until then
+2026-04-18T02:37:25.321526-03:00 0x00001374 <INFO> AsyncUpdaterTask: Using cancellation flow version 0
+2026-04-18T02:37:25.863767-03:00 0x00000c30 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-04-18T02:37:25.864766-03:00 0x00000c30 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-04-18T02:37:25.864766-03:00 0x00000c30 <INFO> EcsFetchCompletion: Successfully updated ecs settings from server
+2026-04-18T02:37:25.866766-03:00 0x00001374 <INFO> AsyncUpdaterTask: Completed ecs fetch. Result is 0
+2026-04-18T02:37:25.866766-03:00 0x00001374 <INFO> BackgroundTaskBase: Registered TeamsTfwEcsTask background task successfully
+2026-04-18T02:37:25.885866-03:00 0x00001374 <INFO> UpdateScheduler: Rescheduled the background task. Next attempt planned in 1,095 minutes.
+2026-04-18T02:37:25.887874-03:00 0x00001374 <INFO> AsyncUpdaterTask: Updater task completed
+2026-04-18T02:37:25.887874-03:00 0x00004550 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: Default logger teardown took 1,073ms, result: 0
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: Total duration: 1,073ms
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: Default logger: 1,073ms
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> LogManager1ds: ===============================
+2026-04-18T02:37:26.962948-03:00 0x00004550 <INFO> TelemetryService: Telemetry service stopped
+2026-04-18T02:37:26.966948-03:00 0x00004550 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-04-18T02:37:26.970985-03:00 0x00004550 <INFO> LogManager1ds: Default logger teardown took 4ms, result: 0
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> LogManager1ds: Total duration: 4ms
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> LogManager1ds: Default logger: 4ms
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> LogManager1ds: ===============================
+2026-04-18T02:37:26.972007-03:00 0x00004550 <INFO> TelemetryService: Telemetry service stopped

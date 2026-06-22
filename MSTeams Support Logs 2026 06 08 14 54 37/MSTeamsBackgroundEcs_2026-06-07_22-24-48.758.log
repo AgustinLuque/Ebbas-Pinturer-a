@@ -1,0 +1,35 @@
+2026-06-08T01:24:48.694199-03:00 0x000049bc <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-08T01:24:48.729229-03:00 0x000041e8 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T01:24:48.733467-03:00 0x000041e8 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF64789D023: (caller: 00007FF64779012F) LogHr(1) tid(41e8) 80070001 Función incorrecta.
+2026-06-08T01:24:48.733467-03:00 0x000041e8 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T01:24:48.739526-03:00 0x000041e8 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T01:24:48.739526-03:00 0x000041e8 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwEcsTask
+2026-06-08T01:24:48.750203-03:00 0x00001e50 <INFO> EcsBackgroundTask: Starting ecs background task
+2026-06-08T01:24:48.750203-03:00 0x00001e50 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T01:24:48.750203-03:00 0x00001e50 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-08T01:24:48.767943-03:00 0x00001e50 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T01:24:48.768962-03:00 0x00001e50 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF64789D023: (caller: 00007FF64779012F) LogHr(2) tid(1e50) 80070001 Función incorrecta.
+2026-06-08T01:24:48.768962-03:00 0x00001e50 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T01:24:48.771005-03:00 0x00001e50 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-08T01:24:48.771005-03:00 0x00001e50 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-08T01:24:48.771005-03:00 0x00001e50 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T01:24:48.774223-03:00 0x00001e50 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-08T01:24:48.774223-03:00 0x00001e50 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T01:24:48.775281-03:00 0x00001e50 <INFO> EcsFetchCompletion: Ecs settings are already up to date
+2026-06-08T01:24:48.778630-03:00 0x00001e50 <INFO> EcsBackgroundTask: Completed ecs background task
+2026-06-08T01:24:48.778630-03:00 0x000041e8 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: Default logger teardown took 1,003ms, result: 0
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: Total duration: 1,003ms
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: Default logger: 1,003ms
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> LogManager1ds: ===============================
+2026-06-08T01:24:49.782347-03:00 0x000041e8 <INFO> TelemetryService: Telemetry service stopped
+2026-06-08T01:24:49.789397-03:00 0x000041e8 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: Default logger teardown took 1ms, result: 0
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: Total duration: 1ms
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: Default logger: 1ms
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> LogManager1ds: ===============================
+2026-06-08T01:24:49.790395-03:00 0x000041e8 <INFO> TelemetryService: Telemetry service stopped

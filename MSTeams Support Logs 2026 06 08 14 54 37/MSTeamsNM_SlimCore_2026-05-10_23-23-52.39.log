@@ -1,0 +1,28 @@
+2026-05-11T02:23:52.578799-03:00 0x00003d5c <INFO> SetWindowLong: (hwnd=0x000202fe) Setting GWLP_USERDATA to 0x00000214f41e9610
+2026-05-11T02:23:52.578799-03:00 0x00003d84 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-05-11T02:23:52.611723-03:00 0x00003d5c <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-11T02:23:52.624403-03:00 0x00003d5c <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-05-11T02:23:52.625400-03:00 0x00003d5c <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-11T02:23:52.625400-03:00 0x00003d5c <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-05-11T02:23:52.645348-03:00 0x00003d5c <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-11T02:23:52.647664-03:00 0x00003d5c <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-05-11T02:23:52.647664-03:00 0x00003d5c <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-05-11T02:23:52.647664-03:00 0x00003d5c <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-11T02:23:52.651797-03:00 0x00003d5c <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-05-11T02:23:52.651797-03:00 0x00003d5c <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-11T02:23:52.653805-03:00 0x00003d5c <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-05-11T02:23:52.653805-03:00 0x00003d5c <INFO> LogInfrastructure: Setting log auto flush: false
+2026-05-11T02:23:52.654808-03:00 0x00003d5c <INFO> settings::AppSettings: Main window state before restart value: 256
+2026-05-11T02:23:52.654808-03:00 0x00003d5c <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202612.1.22-h1a313
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:4d44134f-c003-445c-b8c5-78df1dd27bc9,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":31,"elapsedSinceProcessStart":221,"previousStep":"start","sequence":1,"stepDelta":0}],Scenario.StepsEx:[{"error":"empty_value_received","metadata":"Vdi_Mode","value":""}],delta:0,elapsed:31,elapsedSinceProcessStart:221,error:empty_value_received,eventpdclevel:2,metadata:Vdi_Mode,previousStep:start,scenarioStartTime:1778466232656,scenarioTimeout:120000,sequence:1,stepDelta:0,value:
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::RemoteRunner: Received control channel name: a597d6ed-8b4e-4109-8c3f-6f6f0abd37dc_nm_SlimCore_c
+2026-05-11T02:23:52.655816-03:00 0x00003de4 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  native_modules::RemoteRunner: Creating control channel: a597d6ed-8b4e-4109-8c3f-6f6f0abd37dc_nm_SlimCore_c
+2026-05-11T02:23:52.655816-03:00 0x00003d5c <DBG>  IPCChannelFactory: Creating Client Channel: a597d6ed-8b4e-4109-8

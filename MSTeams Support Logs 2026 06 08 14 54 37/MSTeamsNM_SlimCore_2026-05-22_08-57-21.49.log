@@ -1,0 +1,122 @@
+2026-05-22T11:57:21.442574-03:00 0x00003a38 <INFO> SetWindowLong: (hwnd=0x00010486) Setting GWLP_USERDATA to 0x00000223c21e78b0
+2026-05-22T11:57:21.442574-03:00 0x00003a5c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-05-22T11:57:21.474285-03:00 0x00003a38 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-22T11:57:21.479914-03:00 0x00003a38 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF6372469E3: (caller: 00007FF637342E5F) LogHr(1) tid(3a38) 80070001 Función incorrecta.
+2026-05-22T11:57:21.479914-03:00 0x00003a38 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-05-22T11:57:21.487928-03:00 0x00003a38 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-05-22T11:57:21.487928-03:00 0x00003a38 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-22T11:57:21.487928-03:00 0x00003a38 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF6372469E3: (caller: 00007FF637342E5F) LogHr(2) tid(3a38) 80070001 Función incorrecta.
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-05-22T11:57:21.508147-03:00 0x00003a38 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-22T11:57:21.517296-03:00 0x00003a38 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-05-22T11:57:21.517296-03:00 0x00003a38 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202612.1.36-ha088a
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:5d511e1d-d5be-4044-9c30-7d2765d867a5,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":35,"elapsedSinceProcessStart":150,"previousStep":"start","sequence":1,"stepDelta":0}],Scenario.StepsEx:[{"error":"empty_value_received","metadata":"Vdi_Mode","value":""}],delta:0,elapsed:35,elapsedSinceProcessStart:150,error:empty_value_received,eventpdclevel:2,metadata:Vdi_Mode,previousStep:start,scenarioStartTime:1779451041523,scenarioTimeout:120000,sequence:1,stepDelta:0,value:
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-05-22T11:57:21.521453-03:00 0x00003ac0 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: Received control channel name: 5f61544d-67fd-4e8b-b931-5e33d1a53733_nm_SlimCore_c
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: Creating control channel: 5f61544d-67fd-4e8b-b931-5e33d1a53733_nm_SlimCore_c
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  IPCChannelFactory: Creating Client Channel: 5f61544d-67fd-4e8b-b931-5e33d1a53733_nm_SlimCore_c
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.5f61544d-67fd-4e8b-b931-5e33d1a53733_nm_SlimCore_c
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-05-22T11:57:21.521453-03:00 0x00003ac8 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> native_modules::RemoteRunner: StartModule
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  MessagePumpWin: Starting message pump
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 5f4d7385-ffb9-40b2-bc56-5b7f51d18419_nm_SlimCore_d
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.5f4d7385-ffb9-40b2-bc56-5b7f51d18419_nm_SlimCore_d
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 5f4d7385-ffb9-40b2-bc56-5b7f51d18419_nm_SlimCore_d
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-05-22T11:57:21.521453-03:00 0x00003a38 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-05-22T11:57:21.521453-03:00 0x00003ad0 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-05-22T11:57:21.584530-03:00 0x00003a38 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-05-22T11:57:21.584530-03:00 0x00003a38 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-05-22T11:57:21.584530-03:00 0x00003a38 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-05-22T11:57:21.584530-03:00 0x00003a38 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-05-22T11:58:41.212925-03:00 0x00003a38 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00010486 wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-05-22T11:58:41.212925-03:00 0x00003a38 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-05-22T12:16:53.280537-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T12:16:53.280537-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=34; user_peak=40}
+2026-05-22T12:16:53.280537-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T12:16:53.280537-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=3,260; gdi_peak=3,312; user=1,462; user_peak=1,516}
+2026-05-22T12:17:19.591584-03:00 0x00003a38 <DBG>  native_modules::RemoteRunner: operator () Received SetWebClientState LongInactive
+2026-05-22T12:17:19.591584-03:00 0x00003a38 <INFO> native_modules::RemoteRunner: Trimming WebView Memory Usage
+2026-05-22T12:36:55.144921-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T12:36:55.144921-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=33; user_peak=40}
+2026-05-22T12:36:55.144921-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T12:36:55.144921-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=3,330; gdi_peak=3,406; user=1,518; user_peak=1,550}
+2026-05-22T12:56:57.086985-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T12:56:57.086985-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=33; user_peak=40}
+2026-05-22T12:56:57.086985-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T12:56:57.086985-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=3,530; gdi_peak=3,561; user=1,600; user_peak=1,635}
+2026-05-22T12:57:18.884182-03:00 0x00003a38 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-05-22T12:57:18.884182-03:00 0x00003a38 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-22T12:57:18.884182-03:00 0x00003a38 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26106.1911.4707.3286 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-05-22T13:16:58.922298-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T13:16:58.922298-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=34; user_peak=40}
+2026-05-22T13:16:58.922298-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T13:16:58.922298-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=3,168; gdi_peak=3,580; user=1,527; user_peak=1,635}
+2026-05-22T13:57:01.787014-03:00 0x00003a38 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00010486 wparam=0x0000000000000007 lparam=0x0000000000000001
+2026-05-22T13:57:01.787014-03:00 0x00003a38 <INFO> SystemLockedObserver: System lock state changed: locked
+2026-05-22T14:58:37.219254-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T14:58:37.219254-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=37; user_peak=40}
+2026-05-22T14:58:37.219254-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T14:58:37.219254-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,838; gdi_peak=3,580; user=1,406; user_peak=1,635}
+2026-05-22T17:57:05.057115-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T17:57:05.057115-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=36; user_peak=40}
+2026-05-22T17:57:05.057115-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T17:57:05.057115-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,786; gdi_peak=3,580; user=1,446; user_peak=1,635}
+2026-05-22T19:07:17.273146-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T19:07:17.273146-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=35; user_peak=40}
+2026-05-22T19:07:17.273146-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T19:07:17.273146-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,757; gdi_peak=3,580; user=1,373; user_peak=1,635}
+2026-05-22T19:54:31.641639-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T19:54:31.641639-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=34; user_peak=40}
+2026-05-22T19:54:31.641639-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T19:54:31.641639-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,753; gdi_peak=3,580; user=1,478; user_peak=1,635}
+2026-05-22T19:54:40.503829-03:00 0x00003a38 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00010486 wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-05-22T19:54:40.503829-03:00 0x00003a38 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-05-22T19:57:06.292175-03:00 0x000040a0 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [enabled] [kwrd:0xffffffffffffffff]
+2026-05-22T19:57:06.507486-03:00 0x000040a0 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [disabled] [kwrd:0x0]
+2026-05-22T20:12:04.953673-03:00 0x00003a38 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-05-22T20:12:04.954676-03:00 0x00003a38 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-22T20:12:04.956184-03:00 0x00003a38 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26106.1911.4707.3286 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-05-22T20:14:33.792704-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T20:14:33.792704-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=33; user_peak=40}
+2026-05-22T20:14:33.792704-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T20:14:33.792704-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,512; gdi_peak=3,580; user=1,271; user_peak=1,635}
+2026-05-22T20:34:35.809558-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-22T20:34:35.809558-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=33; user_peak=40}
+2026-05-22T20:34:35.809558-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-22T20:34:35.809558-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,512; gdi_peak=3,580; user=1,262; user_peak=1,635}
+2026-05-22T23:57:27.702419-03:00 0x00003a38 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00010486 wparam=0x0000000000000007 lparam=0x0000000000000001
+2026-05-22T23:57:27.702419-03:00 0x00003a38 <INFO> SystemLockedObserver: System lock state changed: locked
+2026-05-23T06:26:45.812591-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-23T06:26:45.812591-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=36; user_peak=40}
+2026-05-23T06:26:45.812591-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-23T06:26:45.812591-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,570; gdi_peak=3,580; user=1,294; user_peak=1,635}
+2026-05-23T15:57:03.374363-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-23T15:57:03.374363-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=40; user_peak=40}
+2026-05-23T15:57:03.374363-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-23T15:57:03.374363-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,593; gdi_peak=3,580; user=1,306; user_peak=1,635}
+2026-05-23T19:57:02.428295-03:00 0x00003ac4 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-23T19:57:02.428295-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=37; user_peak=40}
+2026-05-23T19:57:02.428295-03:00 0x00003ac4 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-23T19:57:02.428295-03:00 0x00003ac4 <INFO> win::GuiResources: GuiResources{gdi=2,606; gdi_pe

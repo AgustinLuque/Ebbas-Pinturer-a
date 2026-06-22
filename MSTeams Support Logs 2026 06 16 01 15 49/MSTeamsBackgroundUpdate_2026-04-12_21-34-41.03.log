@@ -1,0 +1,64 @@
+2026-04-13T00:34:41.664689-03:00 0x000043bc <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-04-13T00:34:41.695111-03:00 0x000036d8 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-04-13T00:34:41.702007-03:00 0x000036d8 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-04-13T00:34:41.702986-03:00 0x000036d8 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwAsyncUpdaterTask
+2026-04-13T00:34:41.714689-03:00 0x00003bd4 <INFO> AsyncUpdaterTask: Starting updater background task
+2026-04-13T00:34:41.714689-03:00 0x00003bd4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-04-13T00:34:41.714689-03:00 0x00003bd4 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-04-13T00:34:41.732930-03:00 0x00003bd4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-04-13T00:34:41.733951-03:00 0x00003bd4 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-04-13T00:34:41.733951-03:00 0x00003bd4 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-04-13T00:34:41.733951-03:00 0x00003bd4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-04-13T00:34:41.734970-03:00 0x00003bd4 <INFO> AsyncUpdaterTask: Starting ecs fetch
+2026-04-13T00:34:41.738056-03:00 0x00003bd4 <INFO> EcsSettings: ECS Client Event received: 0, configUpdateFromECS: false
+2026-04-13T00:34:41.738056-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-04-13T00:34:41.738056-03:00 0x00003bd4 <INFO> EcsFetchCompletion: Ecs settings less than 60s to expiring. Keeping bg task alive until then
+2026-04-13T00:34:41.740091-03:00 0x00003bd4 <INFO> AsyncUpdaterTask: Using cancellation flow version 0
+2026-04-13T00:34:42.641996-03:00 0x000007c4 <INFO> EcsSettings: ECS Client Event received: 0, configUpdateFromECS: true
+2026-04-13T00:34:42.641996-03:00 0x000007c4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-04-13T00:34:42.641996-03:00 0x000007c4 <INFO> EcsFetchCompletion: Successfully updated ecs settings from server
+2026-04-13T00:34:42.644010-03:00 0x00003bd4 <INFO> AsyncUpdaterTask: Completed ecs fetch. Result is 0
+2026-04-13T00:34:42.647435-03:00 0x00003bd4 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-04-13T00:34:42.656267-03:00 0x00003bd4 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-04-13T00:34:42.656267-03:00 0x00003bd4 <INFO> BackgroundTaskBase: Ecs bg task interval set to 60mins
+2026-04-13T00:34:42.665932-03:00 0x00003bd4 <INFO> BackgroundTaskBase: Registered TeamsTfwEcsTask background task successfully
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> settings::AppSettings: Main window state before restart value: 256
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildLink
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatBuildLink
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatBuildLinkCN
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatLatestVersion
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Using build path /BuildSettings/WebView2Canary
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildType
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/webAssetsBuildLink
+2026-04-13T00:34:42.671478-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/webAssetsLatestVersion
+2026-04-13T00:34:42.675823-03:00 0x00003bd4 <INFO> EcsSettings: Full build path /BuildSettings/ReactWebClient/BuildVersion
+2026-04-13T00:34:42.675823-03:00 0x00003bd4 <INFO> UpdateInstaller: Sending Column BuildType(value: ) to telemetry in shell_msix_update
+2026-04-13T00:34:42.675823-03:00 0x00003bd4 <INFO> UpdateInstaller: Is web app very active: false
+2026-04-13T00:34:42.676294-03:00 0x00003bd4 <INFO> UpdateInstaller: Web app not in very active state, proceed with update check
+2026-04-13T00:34:42.676294-03:00 0x00003bd4 <INFO> DeploymentProviderMSIX: Start downloading update package from:https://installer.teams.static.microsoft/production-windows-x64/26072.519.4556.7438/MSTeams-x64.msix
+2026-04-13T00:37:29.977244-03:00 0x00003bd4 <INFO> UpdateInstaller: Staging succeeded.
+2026-04-13T00:37:29.979278-03:00 0x00003bd4 <INFO> DeploymentProviderMSIX: Start registering update package for package:MSTeams_8wekyb3d8bbwe
+2026-04-13T00:37:30.024884-03:00 0x00003bd4 <INFO> UpdateInstaller: InstallUpdateInternal download result: 0, cancel reason: None
+2026-04-13T00:37:30.027874-03:00 0x00003bd4 <INFO> AsyncUpdater: Force uninstalling T2.0
+2026-04-13T00:37:30.027874-03:00 0x00003bd4 <INFO> ConvergenceDeploymentProvider: UninstallT20: T2 is not installed
+2026-04-13T00:37:30.029165-03:00 0x00003bd4 <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(129)\ms-teamsupdate.exe!00007FF63C6CBCBF: (caller: 00007FF63C6E5BE4) LogHr(1) tid(3bd4) 80070002 El sistema no puede encontrar el archivo especificado.
+2026-04-13T00:37:30.032067-03:00 0x00003bd4 <INFO> UpdateScheduler: Scheduled next background task. Planned in 4,620 minutes.
+2026-04-13T00:37:30.032067-03:00 0x00003bd4 <INFO> AsyncUpdaterTask: Updater task completed
+2026-04-13T00:37:30.032067-03:00 0x000036d8 <INFO> BackgroundTaskBase: updater background task cancel request received
+2026-04-13T00:37:30.041642-03:00 0x000036d8 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: Default logger teardown took 1,183ms, result: 0
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: Total duration: 1,183ms
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: Default logger: 1,183ms
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> LogManager1ds: ===============================
+2026-04-13T00:37:31.224904-03:00 0x000036d8 <INFO> TelemetryService: Telemetry service stopped
+2026-04-13T00:37:31.229885-03:00 0x000036d8 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: Default logger teardown took 4ms, result: 0
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: Total duration: 4ms
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: Default logger: 4ms
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> LogManager1ds: ===============================
+2026-04-13T00:37:31.234861-03:00 0x000036d8 <INFO> TelemetryService: Telemetry service stopped

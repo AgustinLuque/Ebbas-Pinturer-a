@@ -1,0 +1,28 @@
+2026-05-10T14:34:01.372626-03:00 0x00003970 <INFO> SetWindowLong: (hwnd=0x00010478) Setting GWLP_USERDATA to 0x00000217511ebf30
+2026-05-10T14:34:01.372626-03:00 0x00003994 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-05-10T14:34:01.402344-03:00 0x00003970 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-10T14:34:01.402344-03:00 0x00003970 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-05-10T14:34:01.402344-03:00 0x00003970 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-10T14:34:01.402344-03:00 0x00003970 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-05-10T14:34:01.424602-03:00 0x00003970 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-05-10T14:34:01.433941-03:00 0x00003970 <INFO> settings::AppSettings: Main window state before restart value: 256
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202612.1.22-h1a313
+2026-05-10T14:34:01.433941-03:00 0x00003970 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:561a7822-ac5a-4a5a-9bcd-a1ed95ae1c58,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":26,"elapsedSinceProcessStart":215,"previousStep":"start","sequence":1,"stepDelta":0}],Scenario.StepsEx:[{"error":"empty_value_received","metadata":"Vdi_Mode","value":""}],delta:0,elapsed:26,elapsedSinceProcessStart:215,error:empty_value_received,eventpdclevel:2,metadata:Vdi_Mode,previousStep:start,scenarioStartTime:1778423641435,scenarioTimeout:120000,sequence:1,stepDelta:0,value:
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::RemoteRunner: Received control channel name: e0a3ffec-d2ec-468f-a7f8-8d125c5b780d_nm_SlimCore_c
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  native_modules::RemoteRunner: Creating control channel: e0a3ffec-d2ec-468f-a7f8-8d125c5b780d_nm_SlimCore_c
+2026-05-10T14:34:01.433941-03:00 0x00003970 <DBG>  IPCChannelFactory: Creating Client Channel: e0a3ffec-d2ec-468f-a7f8-8d125c5b780d_nm_SlimCore_c
+2026-05-10T14:34:01.433941-03:00 0x00003970 <INFO> NamedPipeWin: Creating Client Pipe:

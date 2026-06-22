@@ -1,0 +1,31 @@
+2026-06-08T17:53:47.828265-03:00 0x00003944 <INFO> SetWindowLong: (hwnd=0x0002045e) Setting GWLP_USERDATA to 0x00000226b61e8510
+2026-06-08T17:53:47.828265-03:00 0x00003968 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-08T17:53:47.852798-03:00 0x00003944 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:47.859968-03:00 0x00003944 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF706305F73: (caller: 00007FF7063F148F) LogHr(1) tid(3944) 80070001 Función incorrecta.
+2026-06-08T17:53:47.859968-03:00 0x00003944 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:47.859968-03:00 0x00003944 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:47.859968-03:00 0x00003944 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:47.859968-03:00 0x00003944 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:47.875601-03:00 0x00003944 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF706305F73: (caller: 00007FF7063F148F) LogHr(2) tid(3944) 80070001 Función incorrecta.
+2026-06-08T17:53:47.875601-03:00 0x00003944 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-08T17:53:47.875601-03:00 0x00003944 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-08T17:53:47.891371-03:00 0x00003944 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202616.1.20-h5937c
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::RemoteRunner: Received control channel name: 82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  native_modules::RemoteRunner: Creating control channel: 82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c
+2026-06-08T17:53:47.891371-03:00 0x00003944 <DBG>  IPCChannelFactory: Creating Client Channel: 82246002-76aa-4a6c-a1e6-17e4031728d2_nm_SlimCore_c
+2026-06-08T17:53:47.891371-03:00 0x00003944 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.822460

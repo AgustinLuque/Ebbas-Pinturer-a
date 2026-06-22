@@ -1,0 +1,38 @@
+2026-06-15T15:41:59.710482-03:00 0x00003da8 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-15T15:41:59.773240-03:00 0x00003aa4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-15T15:41:59.780907-03:00 0x00003aa4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF7C2F51883: (caller: 00007FF7C2E4107F) LogHr(1) tid(3aa4) 80070001 Función incorrecta.
+2026-06-15T15:41:59.780907-03:00 0x00003aa4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-15T15:41:59.794595-03:00 0x00003aa4 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-15T15:41:59.794595-03:00 0x00003aa4 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwEcsTask
+2026-06-15T15:41:59.814784-03:00 0x000008c4 <INFO> EcsBackgroundTask: Starting ecs background task
+2026-06-15T15:41:59.814784-03:00 0x000008c4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-15T15:41:59.815788-03:00 0x000008c4 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-15T15:41:59.845943-03:00 0x000008c4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-15T15:41:59.849531-03:00 0x000008c4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF7C2F51883: (caller: 00007FF7C2E4107F) LogHr(2) tid(8c4) 80070001 Función incorrecta.
+2026-06-15T15:41:59.849531-03:00 0x000008c4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-15T15:41:59.851674-03:00 0x000008c4 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-15T15:41:59.852772-03:00 0x000008c4 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-15T15:41:59.852772-03:00 0x000008c4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-15T15:41:59.858831-03:00 0x000008c4 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-15T15:41:59.858831-03:00 0x000008c4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-15T15:41:59.859933-03:00 0x000008c4 <INFO> EcsFetchCompletion: Ecs settings less than 60s to expiring. Keeping bg task alive until then
+2026-06-15T15:42:00.331163-03:00 0x000014f0 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-15T15:42:00.331163-03:00 0x000014f0 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-15T15:42:00.331163-03:00 0x000014f0 <INFO> EcsFetchCompletion: Successfully updated ecs settings from server
+2026-06-15T15:42:00.337302-03:00 0x000008c4 <INFO> EcsBackgroundTask: Completed ecs background task
+2026-06-15T15:42:00.338326-03:00 0x00003aa4 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: Default logger teardown took 1,097ms, result: 0
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: Total duration: 1,097ms
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: Default logger: 1,097ms
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> LogManager1ds: ===============================
+2026-06-15T15:42:01.435979-03:00 0x00003aa4 <INFO> TelemetryService: Telemetry service stopped
+2026-06-15T15:42:01.439817-03:00 0x00003aa4 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-15T15:42:01.445217-03:00 0x00003aa4 <INFO> LogManager1ds: Default logger teardown took 5ms, result: 0
+2026-06-15T15:42:01.445217-03:00 0x00003aa4 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-15T15:42:01.445217-03:00 0x00003aa4 <INFO> LogManager1ds: Total duration: 5ms
+2026-06-15T15:42:01.446305-03:00 0x00003aa4 <INFO> LogManager1ds: Default logger: 5ms
+2026-06-15T15:42:01.446305-03:00 0x00003aa4 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-15T15:42:01.446305-03:00 0x00003aa4 <INFO> LogManager1ds: ===============================
+2026-06-15T15:42:01.446305-03:00 0x00003aa4 <INFO> TelemetryService: Telemetry service stopped

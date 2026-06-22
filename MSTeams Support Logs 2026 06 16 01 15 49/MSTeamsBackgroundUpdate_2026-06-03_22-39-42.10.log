@@ -1,0 +1,67 @@
+2026-06-04T01:39:42.951229-03:00 0x000024e4 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-04T01:39:42.982844-03:00 0x00002d4c <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-04T01:39:42.982844-03:00 0x00002d4c <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF6BCB4D023: (caller: 00007FF6BCA4012F) LogHr(1) tid(2d4c) 80070001 Función incorrecta.
+2026-06-04T01:39:42.982844-03:00 0x00002d4c <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-04T01:39:42.998904-03:00 0x00002d4c <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-04T01:39:42.998904-03:00 0x00002d4c <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwAsyncUpdaterTask
+2026-06-04T01:39:43.018000-03:00 0x00003adc <INFO> AsyncUpdaterTask: Starting updater background task
+2026-06-04T01:39:43.018000-03:00 0x00003adc <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-04T01:39:43.018000-03:00 0x00003adc <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-04T01:39:43.045964-03:00 0x00003adc <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF6BCB4D023: (caller: 00007FF6BCA4012F) LogHr(2) tid(3adc) 80070001 Función incorrecta.
+2026-06-04T01:39:43.045964-03:00 0x00003adc <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> AsyncUpdaterTask: Starting ecs fetch
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-04T01:39:43.045964-03:00 0x00003adc <INFO> EcsFetchCompletion: Ecs settings are already up to date
+2026-06-04T01:39:43.060701-03:00 0x00003adc <INFO> AsyncUpdaterTask: Using cancellation flow version 0
+2026-06-04T01:39:43.060701-03:00 0x00003adc <INFO> AsyncUpdaterTask: Completed ecs fetch. Result is 0
+2026-06-04T01:39:43.061708-03:00 0x00003adc <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-04T01:39:43.077405-03:00 0x00003adc <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-04T01:39:43.077405-03:00 0x00003adc <INFO> BackgroundTaskBase: Ecs bg task interval set to 60mins
+2026-06-04T01:39:43.077405-03:00 0x00003adc <INFO> BackgroundTaskBase: Registered TeamsTfwEcsTask background task successfully
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildLink
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatBuildLink
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatBuildLinkCN
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/dcatLatestVersion
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Using build path /BuildSettings/WebView2Canary
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/buildType
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/webAssetsBuildLink
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/webAssetsLatestVersion
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> EcsSettings: Full build path /BuildSettings/ReactWebClient/BuildVersion
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> UpdateInstaller: Sending Column BuildType(value: ) to telemetry in shell_msix_update
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> UpdateInstaller: Is web app very active: false
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> UpdateInstaller: Web app not in very active state, proceed with update check
+2026-06-04T01:39:43.093382-03:00 0x00003adc <ERR>  DeploymentProviderMSIX: Already up to date
+2026-06-04T01:39:43.093382-03:00 0x00003adc <ERR>  WIL: ms-teamsupdate.exe!00007FF6BCABFA11: LogHr(3) tid(3adc) 800704C7 El usuario ha cancelado la operación.
+2026-06-04T01:39:43.093382-03:00 0x00003adc <ERR>  WIL: ms-teamsupdate.exe!00007FF6BC91D5AF: LogHr(4) tid(3adc) 800704C7 El usuario ha cancelado la operación.
+2026-06-04T01:39:43.093382-03:00 0x00003adc <ERR>  WIL: ms-teamsupdate.exe!00007FF6BCB8D789: ReturnHr(1) tid(3adc) 800704C7 El usuario ha cancelado la operación.
+    Msg:[winrt::hresult_error: El usuario ha cancelado la operación.] 
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> UpdateInstaller: InstallUpdateInternal: Download failed with error: -2,147,023,673, extended error: 0, error message: 
+2026-06-04T01:39:43.093382-03:00 0x00003adc <INFO> UpdateInstaller: InstallUpdateInternal download result: -2,147,023,673, cancel reason: None
+2026-06-04T01:39:43.109462-03:00 0x00003adc <INFO> AsyncUpdater: Force uninstalling T2.0
+2026-06-04T01:39:43.109462-03:00 0x00003adc <INFO> ConvergenceDeploymentProvider: UninstallT20: T2 is not installed
+2026-06-04T01:39:43.109462-03:00 0x00003adc <ERR>  WIL: D:\a\_work\1\s\src\base\winregutils.cpp(151)\ms-teamsupdate.exe!00007FF6BCB45E6F: (caller: 00007FF6BCB642F4) LogHr(5) tid(3adc) 80070002 El sistema no puede encontrar el archivo especificado.
+2026-06-04T01:39:43.109462-03:00 0x00003adc <INFO> UpdateScheduler: Scheduled next background task. Planned in 6,720 minutes.
+2026-06-04T01:39:43.109462-03:00 0x00003adc <INFO> AsyncUpdaterTask: Updater task completed
+2026-06-04T01:39:43.109462-03:00 0x00002d4c <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: Default logger teardown took 914ms, result: 0
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: Total duration: 914ms
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: Default logger: 914ms
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> LogManager1ds: ===============================
+2026-06-04T01:39:44.024880-03:00 0x00002d4c <INFO> TelemetryService: Telemetry service stopped
+2026-06-04T01:39:44.036517-03:00 0x00002d4c <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-04T01:39:45.140117-03:00 0x00002d4c <INFO> LogManager1ds: Default logger teardown took 1,103ms, result: 0
+2026-06-04T01:39:45.140117-03:00 0x00002d4c <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-04T01:39:45.140117-03:00 0x00002d4c <INFO> LogManager1ds: Total duration: 1,103ms
+2026-06-04T01:39:45.141135-03:00 0x00002d4c <INFO> LogManager1ds: Default logger: 1,103ms
+2026-06-04T01:39:45.141135-03:00 0x00002d4c <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-04T01:39:45.141135-03:00 0x00002d4c <INFO> LogManager1ds: ===============================
+2026-06-04T01:39:45.141135-03:00 0x00002d4c <INFO> TelemetryService: Telemetry service stopped

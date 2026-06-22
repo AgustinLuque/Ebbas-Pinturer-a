@@ -1,0 +1,598 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#0D0D0D;color:#F5F5F5;font-size:14px;overflow-x:hidden}
+.bb{font-family:'Bebas Neue',sans-serif;letter-spacing:1px}
+
+/* NAV */
+.nav{background:#0D0D0D;border-bottom:1px solid #222;padding:0 1rem;display:flex;align-items:center;justify-content:space-between;height:50px}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:28px;color:#FFE500;letter-spacing:3px;cursor:pointer}
+.nav-cats{display:flex;gap:0}
+.nav-cat{background:none;border:none;color:#aaa;font-size:12px;font-weight:500;padding:6px 10px;cursor:pointer;font-family:'Inter',sans-serif;border-bottom:2px solid transparent;transition:all .15s}
+.nav-cat:hover{color:#FFE500}
+.nav-cat.active{color:#FFE500;border-bottom-color:#FFE500}
+.nav-right{display:flex;gap:4px;align-items:center}
+.nav-btn{background:none;border:none;color:#ccc;cursor:pointer;font-size:18px;padding:6px;display:flex;align-items:center;position:relative;border-radius:4px;transition:background .15s}
+.nav-btn:hover{background:#1a1a1a}
+.cbadge{background:#FFE500;color:#0D0D0D;font-size:9px;font-weight:700;width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;position:absolute;top:2px;right:2px}
+
+/* VIEWS */
+.view{display:none}
+.view.active{display:block}
+
+/* HERO */
+.hero{background:#1a1a1a;padding:2.5rem 1rem 2rem;position:relative;overflow:hidden;min-height:280px;display:flex;flex-direction:column;justify-content:center}
+.hero-bg-text{position:absolute;right:-10px;top:50%;transform:translateY(-50%);font-family:'Bebas Neue',sans-serif;font-size:160px;color:#222;line-height:1;pointer-events:none;user-select:none}
+.hero-tag{background:#FFE500;color:#0D0D0D;font-size:11px;font-weight:700;padding:3px 10px;border-radius:2px;display:inline-block;margin-bottom:.75rem;text-transform:uppercase;width:fit-content}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:58px;line-height:.95;color:#F5F5F5;position:relative;z-index:1}
+.hero h1 .y{color:#FFE500}
+.hero-sub{color:#888;margin:10px 0 1.25rem;font-size:13px;position:relative;z-index:1}
+.hero-btns{display:flex;gap:10px;position:relative;z-index:1;flex-wrap:wrap}
+.btn-y{background:#FFE500;color:#0D0D0D;border:none;padding:9px 20px;font-weight:700;font-size:12px;cursor:pointer;border-radius:2px;font-family:'Inter',sans-serif;transition:opacity .15s}
+.btn-y:hover{opacity:.85}
+.btn-o{background:none;border:1px solid #444;color:#F5F5F5;padding:9px 20px;font-weight:600;font-size:12px;cursor:pointer;border-radius:2px;font-family:'Inter',sans-serif;transition:all .15s}
+.btn-o:hover{border-color:#FFE500;color:#FFE500}
+
+/* PROMOS STRIP */
+.strip{display:flex;gap:6px;padding:7px 1rem;background:#111;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #1a1a1a}
+.strip::-webkit-scrollbar{display:none}
+.pill{background:#1a1a1a;border:1px solid #2a2a2a;color:#bbb;font-size:11px;padding:4px 12px;border-radius:20px;white-space:nowrap;cursor:pointer;flex-shrink:0;transition:all .15s}
+.pill:hover,.pill.on{background:#FFE500;color:#0D0D0D;border-color:#FFE500;font-weight:700}
+
+/* FILTERS */
+.filter-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+.filter-label{font-size:11px;color:#555;font-weight:600;min-width:40px}
+.fbtn{background:#1a1a1a;border:1px solid #2a2a2a;color:#aaa;font-size:11px;padding:4px 11px;border-radius:2px;cursor:pointer;font-family:'Inter',sans-serif;transition:all .12s}
+.fbtn:hover,.fbtn.on{background:#FFE500;color:#0D0D0D;border-color:#FFE500;font-weight:600}
+
+/* PRODUCT GRID */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.pcard{background:#1a1a1a;border-radius:4px;overflow:hidden;cursor:pointer;transition:transform .18s}
+.pcard:hover{transform:translateY(-3px)}
+.pcard-img{height:170px;position:relative;overflow:hidden;background:#222}
+.pcard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.pcard-badge{position:absolute;top:7px;left:7px;background:#FFE500;color:#0D0D0D;font-size:10px;font-weight:700;padding:2px 7px;border-radius:2px;z-index:1}
+.pcard-fav{position:absolute;top:7px;right:7px;background:#0D0D0D;border:none;color:#666;width:28px;height:28px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:14px;z-index:1;transition:color .15s}
+.pcard-fav:hover{color:#FFE500}
+.pcard-body{padding:9px}
+.pcard-name{font-weight:600;font-size:13px;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pcard-cat{font-size:11px;color:#666;margin-bottom:6px}
+.pcard-prices{display:flex;align-items:center;gap:7px;margin-bottom:7px}
+.pnew{color:#FFE500;font-weight:700;font-size:13px}
+.pold{color:#444;font-size:11px;text-decoration:line-through}
+.padd{width:100%;background:#2a2a2a;border:none;color:#F5F5F5;padding:7px;font-size:11px;font-weight:600;cursor:pointer;border-radius:2px;letter-spacing:.5px;transition:background .15s;font-family:'Inter',sans-serif}
+.padd:hover{background:#FFE500;color:#0D0D0D}
+
+/* CONJUNTOS */
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ccard{border-radius:4px;overflow:hidden;cursor:pointer;position:relative;background:#1a1a1a;transition:transform .18s}
+.ccard:hover{transform:translateY(-2px)}
+.ccard-img{height:200px;position:relative;overflow:hidden}
+.ccard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ccard-overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.85));padding:12px 10px 10px}
+.ccard-name{font-family:'Bebas Neue',sans-serif;font-size:20px;color:#F5F5F5}
+.ccard-price{font-size:12px;color:#FFE500;font-weight:600;margin-top:2px}
+.ccard-badge{position:absolute;top:8px;right:8px;background:#FFE500;color:#0D0D0D;font-size:9px;font-weight:700;padding:3px 7px;border-radius:2px}
+
+/* INFO STRIP */
+.istrip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#111;border-top:1px solid #1a1a1a;border-bottom:1px solid #1a1a1a}
+.iitem{padding:.9rem .5rem;text-align:center;background:#0D0D0D}
+.iicon{font-size:20px;color:#FFE500;margin-bottom:5px}
+.ititle{font-weight:600;font-size:12px;margin-bottom:1px}
+.isub{font-size:11px;color:#555}
+
+/* HORARIOS Y MAPA */
+.horarios{background:#1a1a1a;border-radius:4px;padding:.9rem}
+.hrow{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #222;font-size:12px}
+.hrow:last-child{border:none}
+.hdia{color:#666}
+.hhora{color:#F5F5F5;font-weight:500}
+.mapbox{background:#1a1a1a;border-radius:4px;height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin-top:10px;border:1px solid #2a2a2a;cursor:pointer;transition:border-color .15s}
+.mapbox:hover{border-color:#FFE500}
+.mapdir{font-size:11px;color:#666;text-align:center}
+.maplink{font-size:12px;color:#FFE500;font-weight:600}
+
+/* NOVEDADES */
+.ngrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ncard{background:#1a1a1a;border-radius:4px;overflow:hidden;cursor:pointer;transition:transform .18s}
+.ncard:hover{transform:translateY(-2px)}
+.ncard img{width:100%;height:100px;object-fit:cover;display:block}
+.ncard-body{padding:8px}
+.ncard-name{font-size:12px;font-weight:600;margin-bottom:2px}
+.ncard-date{font-size:11px;color:#555}
+.nbadge{background:#FFE500;color:#0D0D0D;font-size:9px;font-weight:700;padding:2px 5px;border-radius:2px;margin-left:5px}
+
+/* CARRITO */
+.cart-empty{text-align:center;padding:2.5rem 1rem;color:#444}
+.cart-empty i{font-size:40px;margin-bottom:.75rem;display:block}
+.cart-item{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #1a1a1a}
+.cart-item img{width:56px;height:56px;object-fit:cover;border-radius:3px;flex-shrink:0}
+.cart-info{flex:1;min-width:0}
+.cart-name{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cart-cat{font-size:11px;color:#555;margin-bottom:4px}
+.cart-price{font-size:13px;color:#FFE500;font-weight:700}
+.cart-qty{display:flex;align-items:center;gap:6px;margin-top:4px}
+.qty-btn{background:#2a2a2a;border:none;color:#F5F5F5;width:22px;height:22px;border-radius:2px;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;transition:background .12s}
+.qty-btn:hover{background:#FFE500;color:#0D0D0D}
+.qty-n{font-size:13px;font-weight:600;min-width:18px;text-align:center}
+.cart-del{background:none;border:none;color:#444;cursor:pointer;font-size:16px;padding:4px;transition:color .12s;flex-shrink:0}
+.cart-del:hover{color:#ff4444}
+.cart-total-box{background:#1a1a1a;border-radius:4px;padding:12px;margin-top:12px}
+.cart-total-row{display:flex;justify-content:space-between;font-size:12px;padding:3px 0;color:#888}
+.cart-total-main{display:flex;justify-content:space-between;font-size:15px;font-weight:700;padding:8px 0 0;border-top:1px solid #2a2a2a;margin-top:6px}
+.cart-total-main .t{color:#F5F5F5}
+.cart-total-main .p{color:#FFE500}
+.btn-checkout{width:100%;background:#FFE500;color:#0D0D0D;border:none;padding:11px;font-weight:700;font-size:13px;cursor:pointer;border-radius:2px;font-family:'Inter',sans-serif;margin-top:10px;letter-spacing:.5px;transition:opacity .15s}
+.btn-checkout:hover{opacity:.85}
+
+/* SECTION */
+.sec{padding:1.5rem 1rem}
+.sec-hdr{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1rem}
+.sec-title{font-family:'Bebas Neue',sans-serif;font-size:26px;color:#F5F5F5}
+.sec-link{font-size:12px;color:#FFE500;cursor:pointer;font-weight:600}
+.sep{height:1px;background:#1a1a1a;margin:0 1rem}
+
+/* FOOTER */
+footer{background:#111;border-top:1px solid #1a1a1a;padding:1.25rem;text-align:center;margin-top:1rem}
+.flogo{font-family:'Bebas Neue',sans-serif;font-size:26px;color:#FFE500;letter-spacing:3px;margin-bottom:4px}
+.fsub{font-size:11px;color:#333}
+
+/* TOAST */
+.toast{position:fixed;bottom:1.5rem;right:1.5rem;background:#FFE500;color:#0D0D0D;padding:9px 16px;border-radius:3px;font-weight:700;font-size:12px;z-index:999;opacity:0;transform:translateY(8px);transition:all .25s;pointer-events:none}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* PRODUCT DETAIL */
+.pd-img{width:100%;height:240px;object-fit:cover;display:block;border-radius:4px;margin-bottom:1rem}
+.pd-name{font-family:'Bebas Neue',sans-serif;font-size:32px;line-height:1;margin-bottom:4px}
+.pd-cat{font-size:12px;color:#555;margin-bottom:.75rem;text-transform:uppercase;letter-spacing:.5px}
+.pd-prices{display:flex;align-items:center;gap:12px;margin-bottom:1rem}
+.pd-pnew{font-size:24px;font-weight:700;color:#FFE500}
+.pd-pold{font-size:15px;color:#444;text-decoration:line-through}
+.pd-desc{font-size:13px;color:#888;line-height:1.6;margin-bottom:1.25rem}
+.pd-sizes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.25rem}
+.sz{background:#1a1a1a;border:1px solid #2a2a2a;color:#aaa;font-size:12px;padding:5px 12px;border-radius:2px;cursor:pointer;transition:all .12s}
+.sz:hover,.sz.on{background:#FFE500;color:#0D0D0D;border-color:#FFE500;font-weight:700}
+.pd-add{width:100%;background:#FFE500;color:#0D0D0D;border:none;padding:12px;font-weight:700;font-size:14px;cursor:pointer;border-radius:2px;font-family:'Inter',sans-serif;letter-spacing:.5px;margin-bottom:8px}
+.pd-back{background:none;border:1px solid #333;color:#aaa;padding:8px;font-size:12px;cursor:pointer;border-radius:2px;font-family:'Inter',sans-serif;width:100%;transition:all .12s}
+.pd-back:hover{border-color:#FFE500;color:#FFE500}
+</style>
+
+<div class="nav">
+  <div class="nav-logo" onclick="goHome()">TRIPLE T</div>
+  <div class="nav-cats">
+    <button class="nav-cat active" onclick="setCategory('todos',this)">Todo</button>
+    <button class="nav-cat" onclick="setCategory('remera',this)">Remeras</button>
+    <button class="nav-cat" onclick="setCategory('jean',this)">Jeans</button>
+    <button class="nav-cat" onclick="setCategory('campera',this)">Camperas</button>
+    <button class="nav-cat" onclick="setCategory('accesorio',this)">Accesorios</button>
+  </div>
+  <div class="nav-right">
+    <button class="nav-btn" aria-label="Buscar"><i class="ti ti-search"></i></button>
+    <button class="nav-btn" aria-label="Carrito" onclick="showView('cart')">
+      <i class="ti ti-shopping-bag"></i>
+      <span class="cbadge" id="cbadge">0</span>
+    </button>
+  </div>
+</div>
+
+<div id="view-home" class="view active">
+  <div class="hero">
+    <div class="hero-bg-text">TTT</div>
+    <div class="hero-tag">Temporada Otoño-Invierno 2026</div>
+    <h1 class="bb">VESTITE<br><span class="y">SIN FILTROS</span></h1>
+    <p class="hero-sub">Ropa urbana. Precios reales. Estilo para todos los días.</p>
+    <div class="hero-btns">
+      <button class="btn-y" onclick="showView('productos');scrollToId('sec-productos')">Ver colección</button>
+      <button class="btn-o" onclick="showView('productos');scrollToId('sec-conjuntos')">Conjuntos armados</button>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="pill on">Envío gratis +$20.000</div>
+    <div class="pill">2x1 en remeras</div>
+    <div class="pill">Conjuntos -30%</div>
+    <div class="pill">3 cuotas sin interés</div>
+    <div class="pill">Nuevos jeans llegaron</div>
+    <div class="pill">Accesorios desde $4.000</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-hdr"><span class="sec-title bb">DESTACADOS</span><span class="sec-link" onclick="showView('productos')">Ver todo</span></div>
+    <div class="pgrid" id="featured-grid"></div>
+  </div>
+
+  <div class="sep"></div>
+
+  <div class="sec" id="sec-home-conjuntos">
+    <div class="sec-hdr"><span class="sec-title bb">CONJUNTOS ARMADOS</span><span class="sec-link" onclick="showView('productos');scrollToId('sec-conjuntos')">Ver todos</span></div>
+    <div class="cgrid" id="home-conjuntos-grid"></div>
+  </div>
+
+  <div class="sep"></div>
+
+  <div class="istrip">
+    <div class="iitem"><div class="iicon"><i class="ti ti-truck-delivery" aria-hidden="true"></i></div><div class="ititle">Envío gratis</div><div class="isub">Pedidos +$20.000</div></div>
+    <div class="iitem"><div class="iicon"><i class="ti ti-refresh" aria-hidden="true"></i></div><div class="ititle">Cambios fáciles</div><div class="isub">Hasta 30 días</div></div>
+    <div class="iitem"><div class="iicon"><i class="ti ti-lock" aria-hidden="true"></i></div><div class="ititle">Pago seguro</div><div class="isub">Mercado Pago</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-hdr"><span class="sec-title bb">NOVEDADES</span></div>
+    <div class="ngrid" id="novedades-grid"></div>
+  </div>
+
+  <div class="sep"></div>
+
+  <div class="sec">
+    <div class="sec-hdr"><span class="sec-title bb">DONDE ESTAMOS</span></div>
+    <div class="horarios">
+      <div class="hrow"><span class="hdia">Lunes – Viernes</span><span class="hhora">10:00 – 20:00</span></div>
+      <div class="hrow"><span class="hdia">Sábados</span><span class="hhora">10:00 – 18:00</span></div>
+      <div class="hrow"><span class="hdia">Domingos</span><span class="hhora">Cerrado</span></div>
+    </div>
+    <div class="mapbox" onclick="openLink('https://maps.google.com/?q=UTN+FRRe+French+414+Resistencia+Chaco')">
+      <i class="ti ti-map-pin" style="font-size:26px;color:#FFE500" aria-hidden="true"></i>
+      <span style="font-size:13px;font-weight:600">UTN FRRe – Resistencia, Chaco</span>
+      <span class="mapdir">French 414, H3500 Resistencia, Chaco</span>
+      <span class="maplink">Abrir en Google Maps</span>
+    </div>
+  </div>
+
+  <footer>
+    <div class="flogo">TRIPLE T</div>
+    <div class="fsub">© 2026 Triple T — Ropa urbana y casual — Resistencia, Chaco</div>
+  </footer>
+</div>
+
+<div id="view-productos" class="view">
+  <div class="sec" id="sec-productos">
+    <div class="sec-hdr"><span class="sec-title bb">PRODUCTOS</span></div>
+
+    <div class="filter-row">
+      <span class="filter-label">TALLE</span>
+      <button class="fbtn on" onclick="setFilter('size','Todos',this)">Todos</button>
+      <button class="fbtn" onclick="setFilter('size','XS',this)">XS</button>
+      <button class="fbtn" onclick="setFilter('size','S',this)">S</button>
+      <button class="fbtn" onclick="setFilter('size','M',this)">M</button>
+      <button class="fbtn" onclick="setFilter('size','L',this)">L</button>
+      <button class="fbtn" onclick="setFilter('size','XL',this)">XL</button>
+      <button class="fbtn" onclick="setFilter('size','XXL',this)">XXL</button>
+    </div>
+
+    <div class="filter-row">
+      <span class="filter-label">COLOR</span>
+      <button class="fbtn on" onclick="setFilter('color','Todos',this)">Todos</button>
+      <button class="fbtn" onclick="setFilter('color','Negro',this)">Negro</button>
+      <button class="fbtn" onclick="setFilter('color','Blanco',this)">Blanco</button>
+      <button class="fbtn" onclick="setFilter('color','Azul',this)">Azul</button>
+      <button class="fbtn" onclick="setFilter('color','Marrón',this)">Marrón</button>
+    </div>
+
+    <div class="filter-row">
+      <span class="filter-label">PRECIO</span>
+      <button class="fbtn on" onclick="setFilter('price','Todos',this)">Todos</button>
+      <button class="fbtn" onclick="setFilter('price','low',this)">Hasta $10k</button>
+      <button class="fbtn" onclick="setFilter('price','mid',this)">$10k–$20k</button>
+      <button class="fbtn" onclick="setFilter('price','high',this)">+$20k</button>
+    </div>
+
+    <div class="pgrid" id="all-products-grid"></div>
+  </div>
+
+  <div class="sep"></div>
+
+  <div class="sec" id="sec-conjuntos">
+    <div class="sec-hdr"><span class="sec-title bb">CONJUNTOS ARMADOS</span></div>
+    <div class="cgrid" id="conjuntos-grid"></div>
+  </div>
+</div>
+
+<div id="view-cart" class="view">
+  <div class="sec">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem">
+      <button class="btn-o" style="padding:6px 12px;font-size:12px" onclick="showView('home')">
+        <i class="ti ti-arrow-left" style="font-size:13px;vertical-align:-1px" aria-hidden="true"></i> Seguir comprando
+      </button>
+      <span class="sec-title bb">MI CARRITO</span>
+    </div>
+    <div id="cart-content"></div>
+  </div>
+</div>
+
+<div id="view-detail" class="view">
+  <div class="sec">
+    <div id="detail-content"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Agregado al carrito</div>
+
+<script>
+const IMGS = {
+  remera1: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80',
+  remera2: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&q=80',
+  remera3: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80',
+  jean1:   'https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80',
+  jean2:   'https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=400&q=80',
+  camp1:   'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80',
+  camp2:   'https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&q=80',
+  acc1:    'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&q=80',
+  acc2:    'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80',
+  acc3:    'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&q=80',
+  conj1:   'https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80',
+  conj2:   'https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&q=80',
+  conj3:   'https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=400&q=80',
+  conj4:   'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&q=80',
+};
+
+const products = [
+  {id:1,name:'Remera Básica',cat:'remera',img:IMGS.remera1,price:8500,old:12000,badge:'2x1',color:'Negro',desc:'Remera de algodón 100% con corte recto. Talle amplio, ideal para looks cotidianos.',sizes:['XS','S','M','L','XL']},
+  {id:2,name:'Remera Oversize',cat:'remera',img:IMGS.remera2,price:9500,old:13000,badge:null,color:'Blanco',desc:'Remera oversize con estampa frontal. Fit caído y cómodo para el día a día.',sizes:['S','M','L','XL','XXL']},
+  {id:3,name:'Remera Estampada',cat:'remera',img:IMGS.remera3,price:10500,old:null,badge:'NUEVO',color:'Negro',desc:'Remera con estampa exclusiva colección Invierno 2026. 100% algodón.',sizes:['XS','S','M','L']},
+  {id:4,name:'Jean Clásico',cat:'jean',img:IMGS.jean1,price:16000,old:22000,badge:'OFERTA',color:'Azul',desc:'Jean de corte recto, tela denim 12oz. Cómodo y versátil para cualquier ocasión.',sizes:['28','30','32','34','36']},
+  {id:5,name:'Jean Rasgado',cat:'jean',img:IMGS.jean2,price:18500,old:null,badge:'NUEVO',color:'Azul',desc:'Jean slim con rasgados en rodilla. Look urbano para el día.',sizes:['28','30','32','34']},
+  {id:6,name:'Campera Cargo',cat:'campera',img:IMGS.camp1,price:24000,old:null,badge:'NUEVO',color:'Marrón',desc:'Campera cargo con bolsillos laterales y capucha desmontable. Colección exclusiva.',sizes:['S','M','L','XL']},
+  {id:7,name:'Campera Polar',cat:'campera',img:IMGS.camp2,price:21000,old:28000,badge:'-25%',color:'Negro',desc:'Campera de polar abrigada con cierre completo. Ideal para el invierno chaqueño.',sizes:['XS','S','M','L','XL']},
+  {id:8,name:'Gorra Urbana',cat:'accesorio',img:IMGS.acc1,price:5500,old:7000,badge:null,color:'Negro',desc:'Gorra de sarga con logo bordado. Talle único ajustable.',sizes:['Único']},
+  {id:9,name:'Riñonera',cat:'accesorio',img:IMGS.acc2,price:6000,old:null,badge:'NEW',color:'Negro',desc:'Riñonera urbana con múltiples compartimentos y tira ajustable.',sizes:['Único']},
+  {id:10,name:'Lentes Oversize',cat:'accesorio',img:IMGS.acc3,price:4500,old:6000,badge:null,color:'Negro',desc:'Lentes de sol oversize con protección UV400. Montura acetato.',sizes:['Único']},
+];
+
+const conjuntos = [
+  {id:'c1',name:'Look Street',price:18500,old:26000,badge:'-30%',img:IMGS.conj1,items:'Remera + Jean'},
+  {id:'c2',name:'Oversize Fit',price:22000,old:null,badge:'NUEVO',img:IMGS.conj2,items:'Remera oversize + Campera'},
+  {id:'c3',name:'Casual Fresco',price:15000,old:20000,badge:null,img:IMGS.conj3,items:'Remera + Pantalón'},
+  {id:'c4',name:'Pack Invierno',price:26000,old:null,badge:'PROMO',img:IMGS.conj4,items:'Campera + Jean + Gorra'},
+];
+
+let cart = [];
+let activeFilters = {size:'Todos', color:'Todos', price:'Todos'};
+let activeCat = 'todos';
+let currentView = 'home';
+
+function goHome(){ showView('home'); }
+
+function showView(v){
+  document.querySelectorAll('.view').forEach(el=>el.classList.remove('active'));
+  document.getElementById('view-'+v).classList.add('active');
+  currentView = v;
+  if(v==='home'){ renderFeatured(); renderHomeConjuntos(); renderNovedades(); }
+  if(v==='productos'){ renderAllProducts(); renderConjuntos(); }
+  if(v==='cart'){ renderCart(); }
+  window.scrollTo && window.scrollTo(0,0);
+}
+
+function setCategory(cat, el){
+  activeCat = cat;
+  document.querySelectorAll('.nav-cat').forEach(b=>b.classList.remove('active'));
+  el.classList.add('active');
+  showView('productos');
+  scrollToId('sec-productos');
+}
+
+function scrollToId(id){
+  setTimeout(()=>{
+    const el = document.getElementById(id);
+    if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  }, 50);
+}
+
+function setFilter(type, val, el){
+  activeFilters[type] = val;
+  el.parentElement.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));
+  el.classList.add('on');
+  renderAllProducts();
+}
+
+function getFiltered(){
+  return products.filter(p=>{
+    if(activeCat !== 'todos' && p.cat !== activeCat) return false;
+    if(activeFilters.color !== 'Todos' && p.color !== activeFilters.color) return false;
+    if(activeFilters.price === 'low' && p.price >= 10000) return false;
+    if(activeFilters.price === 'mid' && (p.price < 10000 || p.price > 20000)) return false;
+    if(activeFilters.price === 'high' && p.price <= 20000) return false;
+    return true;
+  });
+}
+
+function renderCard(p){
+  return `<div class="pcard" onclick="showDetail(${p.id})">
+    <div class="pcard-img">
+      <img src="${p.img}" alt="${p.name}" loading="lazy">
+      ${p.badge ? `<div class="pcard-badge">${p.badge}</div>` : ''}
+      <button class="pcard-fav" onclick="event.stopPropagation();toggleFav(this)" aria-label="Favorito">
+        <i class="ti ti-heart"></i>
+      </button>
+    </div>
+    <div class="pcard-body">
+      <div class="pcard-name">${p.name}</div>
+      <div class="pcard-cat">${p.cat.charAt(0).toUpperCase()+p.cat.slice(1)}</div>
+      <div class="pcard-prices">
+        <span class="pnew">$${p.price.toLocaleString('es-AR')}</span>
+        ${p.old ? `<span class="pold">$${p.old.toLocaleString('es-AR')}</span>` : ''}
+      </div>
+      <button class="padd" onclick="event.stopPropagation();addToCart(${p.id})">+ AGREGAR</button>
+    </div>
+  </div>`;
+}
+
+function renderFeatured(){
+  const g = document.getElementById('featured-grid');
+  if(!g) return;
+  g.innerHTML = products.slice(0,4).map(renderCard).join('');
+}
+
+function renderAllProducts(){
+  const g = document.getElementById('all-products-grid');
+  if(!g) return;
+  const filtered = getFiltered();
+  if(filtered.length === 0){
+    g.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:#444;font-size:13px">No hay productos con estos filtros</div>';
+  } else {
+    g.innerHTML = filtered.map(renderCard).join('');
+  }
+}
+
+function renderConjuntos(){
+  const g = document.getElementById('conjuntos-grid');
+  if(!g) return;
+  g.innerHTML = conjuntos.map(c=>`
+    <div class="ccard" onclick="addToCartConj('${c.id}','${c.name}',${c.price},'${c.img}')">
+      <div class="ccard-img"><img src="${c.img}" alt="${c.name}" loading="lazy"></div>
+      ${c.badge ? `<div class="ccard-badge">${c.badge}</div>` : ''}
+      <div class="ccard-overlay">
+        <div class="ccard-name bb">${c.name}</div>
+        <div style="font-size:11px;color:#aaa;margin-bottom:3px">${c.items}</div>
+        <div class="ccard-price">$${c.price.toLocaleString('es-AR')} ${c.old ? `<span style="text-decoration:line-through;color:#555;font-size:10px;margin-left:4px">$${c.old.toLocaleString('es-AR')}</span>` : ''}</div>
+      </div>
+    </div>`).join('');
+}
+
+function renderHomeConjuntos(){
+  const g = document.getElementById('home-conjuntos-grid');
+  if(!g) return;
+  g.innerHTML = conjuntos.map(c=>`
+    <div class="ccard" onclick="addToCartConj('${c.id}','${c.name}',${c.price},'${c.img}')">
+      <div class="ccard-img"><img src="${c.img}" alt="${c.name}" loading="lazy"></div>
+      ${c.badge ? `<div class="ccard-badge">${c.badge}</div>` : ''}
+      <div class="ccard-overlay">
+        <div class="ccard-name bb">${c.name}</div>
+        <div class="ccard-price">$${c.price.toLocaleString('es-AR')}</div>
+      </div>
+    </div>`).join('');
+}
+
+function renderNovedades(){
+  const g = document.getElementById('novedades-grid');
+  if(!g) return;
+  const news = [products[2], products[4], products[5], products[8]];
+  g.innerHTML = news.map(p=>`
+    <div class="ncard" onclick="showDetail(${p.id})">
+      <img src="${p.img}" alt="${p.name}" loading="lazy">
+      <div class="ncard-body">
+        <div class="ncard-name">${p.name}${p.badge==='NUEVO'||p.badge==='NEW'?`<span class="nbadge">NEW</span>`:''}</div>
+        <div class="ncard-date">Colección Invierno 2026</div>
+      </div>
+    </div>`).join('');
+}
+
+function showDetail(id){
+  const p = products.find(x=>x.id===id);
+  if(!p) return;
+  const dc = document.getElementById('detail-content');
+  dc.innerHTML = `
+    <button class="pd-back" onclick="showView('${currentView==='detail'?'home':currentView}')">
+      <i class="ti ti-arrow-left" style="font-size:13px;vertical-align:-1px" aria-hidden="true"></i> Volver
+    </button>
+    <br><br>
+    <img class="pd-img" src="${p.img}" alt="${p.name}">
+    <div class="pd-cat">${p.cat.toUpperCase()}</div>
+    <div class="pd-name bb">${p.name}</div>
+    <div class="pd-prices">
+      <span class="pd-pnew">$${p.price.toLocaleString('es-AR')}</span>
+      ${p.old ? `<span class="pd-pold">$${p.old.toLocaleString('es-AR')}</span>` : ''}
+    </div>
+    <p class="pd-desc">${p.desc}</p>
+    <div style="font-size:12px;color:#555;font-weight:600;margin-bottom:6px;letter-spacing:.5px">TALLE</div>
+    <div class="pd-sizes">${p.sizes.map(s=>`<button class="sz" onclick="this.parentElement.querySelectorAll('.sz').forEach(b=>b.classList.remove('on'));this.classList.add('on')">${s}</button>`).join('')}</div>
+    <button class="pd-add" onclick="addToCart(${p.id});showView('home')">AGREGAR AL CARRITO</button>
+    <button class="pd-back" onclick="showView('home')">Seguir comprando</button>
+  `;
+  showView('detail');
+}
+
+function addToCart(id){
+  const p = products.find(x=>x.id===id);
+  if(!p) return;
+  const ex = cart.find(x=>x.id===id&&x.type==='product');
+  if(ex){ ex.qty++; } else { cart.push({id,type:'product',name:p.name,cat:p.cat,img:p.img,price:p.price,qty:1}); }
+  updateBadge();
+  showToast('Agregado al carrito');
+}
+
+function addToCartConj(id, name, price, img){
+  const ex = cart.find(x=>x.id===id&&x.type==='conjunto');
+  if(ex){ ex.qty++; } else { cart.push({id,type:'conjunto',name:'Conjunto: '+name,cat:'conjunto',img,price,qty:1}); }
+  updateBadge();
+  showToast('Conjunto agregado al carrito');
+}
+
+function updateBadge(){
+  const total = cart.reduce((a,i)=>a+i.qty,0);
+  document.getElementById('cbadge').textContent = total;
+}
+
+function changeQty(id, type, delta){
+  const idx = cart.findIndex(x=>x.id===id&&x.type===type);
+  if(idx<0) return;
+  cart[idx].qty += delta;
+  if(cart[idx].qty <= 0) cart.splice(idx,1);
+  updateBadge();
+  renderCart();
+}
+
+function removeItem(id, type){
+  cart = cart.filter(x=>!(x.id===id&&x.type===type));
+  updateBadge();
+  renderCart();
+}
+
+function renderCart(){
+  const cc = document.getElementById('cart-content');
+  if(!cc) return;
+  if(cart.length===0){
+    cc.innerHTML = `<div class="cart-empty">
+      <i class="ti ti-shopping-bag" aria-hidden="true"></i>
+      <div style="font-size:15px;font-weight:600;margin-bottom:6px">Tu carrito está vacío</div>
+      <div style="font-size:13px;color:#444;margin-bottom:1rem">Agregá productos para comenzar</div>
+      <button class="btn-y" onclick="showView('home')">Ver productos</button>
+    </div>`;
+    return;
+  }
+  const subtotal = cart.reduce((a,i)=>a+i.price*i.qty,0);
+  const envio = subtotal>=20000 ? 0 : 1500;
+  const total = subtotal + envio;
+  cc.innerHTML = cart.map(i=>`
+    <div class="cart-item">
+      <img src="${i.img}" alt="${i.name}">
+      <div class="cart-info">
+        <div class="cart-name">${i.name}</div>
+        <div class="cart-cat">${i.cat.charAt(0).toUpperCase()+i.cat.slice(1)}</div>
+        <div class="cart-price">$${i.price.toLocaleString('es-AR')}</div>
+        <div class="cart-qty">
+          <button class="qty-btn" onclick="changeQty('${i.id}','${i.type}',-1)" aria-label="Reducir">-</button>
+          <span class="qty-n">${i.qty}</span>
+          <button class="qty-btn" onclick="changeQty('${i.id}','${i.type}',1)" aria-label="Aumentar">+</button>
+        </div>
+      </div>
+      <button class="cart-del" onclick="removeItem('${i.id}','${i.type}')" aria-label="Eliminar"><i class="ti ti-trash"></i></button>
+    </div>`).join('')+`
+  <div class="cart-total-box">
+    <div class="cart-total-row"><span>Subtotal</span><span>$${subtotal.toLocaleString('es-AR')}</span></div>
+    <div class="cart-total-row"><span>Envío</span><span>${envio===0?'<span style="color:#4ade80">Gratis</span>':'$'+envio.toLocaleString('es-AR')}</span></div>
+    ${envio>0?`<div style="font-size:11px;color:#555;margin-top:4px">Faltan $${(20000-subtotal).toLocaleString('es-AR')} para envío gratis</div>`:''}
+    <div class="cart-total-main"><span class="t">TOTAL</span><span class="p">$${total.toLocaleString('es-AR')}</span></div>
+    <button class="btn-checkout" onclick="showToast('Procesando pago...')">FINALIZAR COMPRA</button>
+    <button class="pd-back" style="margin-top:6px" onclick="showView('home')">Seguir comprando</button>
+  </div>`;
+}
+
+function toggleFav(btn){
+  btn.style.color = btn.style.color==='#FFE500' ? '#666' : '#FFE500';
+}
+
+let toastTimer;
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'),2000);
+}
+
+renderFeatured();
+renderHomeConjuntos();
+renderNovedades();
+</script>

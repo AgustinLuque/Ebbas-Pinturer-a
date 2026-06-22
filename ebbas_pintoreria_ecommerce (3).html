@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ebbas Pintorería — Tienda online</title>
+<style>
+:root{
+  --color-background-primary:#FFFFFF;
+  --color-background-secondary:#F7F5F1;
+  --color-background-tertiary:#EFEDE6;
+  --color-text-primary:#1C1B19;
+  --color-text-secondary:#6B6A64;
+  --color-text-tertiary:#9A988F;
+  --color-border-primary:#3A3935;
+  --color-border-secondary:#DCDAD2;
+  --color-border-tertiary:#EDEBE4;
+  --border-radius-sm:6px;
+  --border-radius-md:8px;
+  --border-radius-lg:14px;
+  --brand:#C43A09;
+  --brand-dark:#9C2E07;
+  --ok:#1D9E75;
+  --ok-bg:#E1F5EE;
+  --ok-text:#0F6E56;
+  --warn-bg:#FEF3C0;
+  --warn-text:#92610A;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:var(--color-background-primary);}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--color-text-primary);}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}
+button{font-family:inherit;}
+img,svg{display:block;}
+a{color:inherit;}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+@media (prefers-reduced-motion: reduce){*{transition:none !important;animation:none !important;}}
+
+.eb-app{max-width:1080px;margin:0 auto;background:var(--color-background-primary);border-left:0.5px solid var(--color-border-tertiary);border-right:0.5px solid var(--color-border-tertiary);}
+
+/* ---------- NAV ---------- */
+.eb-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px;border-bottom:0.5px solid var(--color-border-tertiary);position:sticky;top:0;background:var(--color-background-primary);z-index:40;}
+.eb-logo{font-size:20px;font-weight:600;display:flex;align-items:center;gap:7px;color:var(--color-text-primary);white-space:nowrap;}
+.eb-dot{width:9px;height:9px;border-radius:50%;background:var(--brand);display:inline-block;flex-shrink:0;}
+.eb-srch{display:flex;align-items:center;gap:7px;border:0.5px solid var(--color-border-secondary);border-radius:20px;padding:6px 14px;background:var(--color-background-secondary);flex:1;max-width:280px;}
+.eb-srch svg{color:var(--color-text-secondary);flex-shrink:0;}
+.eb-srch input{border:none;background:transparent;outline:none;font-size:13px;width:100%;color:var(--color-text-primary);}
+.eb-srch input::placeholder{color:var(--color-text-tertiary);}
+.eb-cart-btn{cursor:pointer;display:flex;align-items:center;gap:6px;background:none;border:none;color:var(--color-text-secondary);font-size:13px;position:relative;padding:4px;}
+.cart-pill{position:absolute;top:-4px;right:-6px;background:var(--brand);color:white;font-size:10px;border-radius:10px;min-width:16px;height:16px;padding:0 4px;font-weight:600;display:none;align-items:center;justify-content:center;}
+
+/* ---------- HERO / PROMO ---------- */
+.eb-hero{background:var(--color-background-secondary);padding:22px 20px;position:relative;overflow:hidden;}
+.eb-hero-inner{display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.promo-pill{background:var(--brand);color:white;font-size:11px;font-weight:600;padding:3px 10px;border-radius:4px;display:inline-block;margin-bottom:9px;letter-spacing:.2px;}
+.hero-ttl{font-size:22px;font-weight:600;line-height:1.3;color:var(--color-text-primary);margin-bottom:6px;}
+.hero-sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:13px;max-width:420px;}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;}
+.hero-chips{display:grid;grid-template-columns:1fr 1fr;gap:5px;flex-shrink:0;}
+.hero-chip{width:46px;height:42px;border-radius:7px;}
+.hero-dots{display:flex;gap:6px;margin-top:14px;}
+.hero-dot{width:7px;height:7px;border-radius:50%;background:var(--color-border-secondary);border:none;cursor:pointer;padding:0;}
+.hero-dot.on{background:var(--brand);width:16px;border-radius:4px;}
+.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);background:var(--color-background-primary);border:0.5px solid var(--color-border-secondary);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--color-text-secondary);}
+.hero-arrow:hover{background:var(--color-background-tertiary);}
+.hero-arrow.l{left:10px;}
+.hero-arrow.r{right:10px;}
+
+.promo-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:14px 20px 4px;}
+.ps-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:12px 14px;background:var(--color-background-primary);}
+.ps-tag{font-size:10px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.4px;margin-bottom:5px;display:block;}
+.ps-ttl{font-size:13px;font-weight:600;margin-bottom:4px;line-height:1.3;}
+.ps-sub{font-size:11.5px;color:var(--color-text-secondary);line-height:1.4;margin-bottom:9px;}
+.ps-btn{font-size:11.5px;color:var(--brand);background:none;border:none;cursor:pointer;font-weight:600;padding:0;display:flex;align-items:center;gap:4px;}
+.ps-btn:hover{text-decoration:underline;}
+
+/* ---------- FILTERS ---------- */
+.eb-fil{padding:13px 20px;border-bottom:0.5px solid var(--color-border-tertiary);}
+.fil-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px;}
+.fil-row:last-child{margin-bottom:0;}
+.fil-lbl{font-size:12px;color:var(--color-text-secondary);display:flex;align-items:center;gap:4px;flex-shrink:0;}
+.swatches{display:flex;gap:6px;flex-wrap:wrap;}
+.sw{width:22px;height:22px;border-radius:50%;cursor:pointer;border:1.5px solid transparent;transition:border-color .1s,transform .1s;flex-shrink:0;}
+.sw:hover{transform:scale(1.12);}
+.sw.on{border-color:var(--color-border-primary);}
+.sw.all{background:conic-gradient(#2B4C8C,#C43A09,#E8B800,#1D9E75,#6B4C8C,#2B4C8C);}
+.eb-sel{font-size:13px;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:5px 10px;background:var(--color-background-primary);color:var(--color-text-primary);}
+.pr-row{display:flex;align-items:center;gap:8px;}
+.pr-lbl{font-size:13px;font-weight:600;min-width:68px;color:var(--color-text-primary);}
+.fil-clear{font-size:12px;color:var(--brand);background:none;border:none;cursor:pointer;font-weight:600;}
+
+/* ---------- SECTION / GRID ---------- */
+.sec-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px 4px;}
+.sec-ttl{font-size:16px;font-weight:600;color:var(--color-text-primary);display:flex;align-items:center;gap:6px;}
+.sec-count{font-size:12px;color:var(--color-text-tertiary);font-weight:400;}
+.see-all{font-size:12px;color:var(--brand);background:none;border:none;cursor:pointer;font-weight:600;}
+.eb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;padding:10px 20px 22px;}
+.pc{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;background:var(--color-background-primary);cursor:pointer;transition:box-shadow .15s,border-color .15s;display:flex;flex-direction:column;text-align:left;}
+.pc:hover{box-shadow:0 4px 14px rgba(20,18,15,.08);border-color:var(--color-border-secondary);}
+.pc-img{height:108px;display:flex;align-items:center;justify-content:center;background:var(--color-background-secondary);padding:8px;}
+.pc-img svg{height:100%;width:auto;max-width:100%;}
+.pc-body{padding:10px;display:flex;flex-direction:column;flex:1;}
+.cat-tag{font-size:9.5px;font-weight:600;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.3px;margin-bottom:3px;}
+.disc-tag{font-size:10px;font-weight:600;padding:2px 6px;border-radius:3px;background:var(--warn-bg);color:var(--warn-text);display:inline-block;margin-bottom:4px;}
+.pc-nm{font-size:13px;font-weight:600;margin-bottom:2px;color:var(--color-text-primary);line-height:1.3;}
+.pc-br{font-size:11px;color:var(--color-text-secondary);margin-bottom:5px;}
+.pc-pr-row{margin-top:auto;}
+.pc-pr{font-size:15px;font-weight:600;color:var(--color-text-primary);}
+.pc-old{font-size:11px;color:var(--color-text-tertiary);text-decoration:line-through;}
+.eb-btn{width:100%;margin-top:8px;background:transparent;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:7px;font-size:12px;cursor:pointer;color:var(--color-text-primary);display:flex;align-items:center;justify-content:center;gap:5px;font-weight:500;}
+.eb-btn:hover{background:var(--color-background-secondary);}
+.eb-btn.ok{background:var(--ok);color:white;border-color:var(--ok);}
+.eb-btn.primary{background:var(--brand);color:white;border-color:var(--brand);}
+.eb-btn.primary:hover{background:var(--brand-dark);}
+.no-res{grid-column:1/-1;text-align:center;padding:36px 0;color:var(--color-text-secondary);font-size:14px;}
+.no-res svg{margin:0 auto 8px;}
+
+/* ---------- KITS ---------- */
+.kits-wrap{background:var(--color-background-secondary);padding:18px 20px 22px;}
+.kits-sub{font-size:12px;color:var(--color-text-secondary);margin-top:2px;}
+.kits-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:10px;margin-top:12px;}
+.kc{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:14px;}
+.kc-stripe{height:4px;border-radius:2px;margin-bottom:10px;}
+.kc-badge{font-size:10px;color:var(--ok-text);background:var(--ok-bg);padding:2px 6px;border-radius:3px;display:inline-block;margin-bottom:7px;font-weight:600;}
+.kc-nm{font-size:14px;font-weight:600;margin-bottom:4px;color:var(--color-text-primary);}
+.kc-items{font-size:12px;color:var(--color-text-secondary);margin-bottom:7px;line-height:1.5;}
+.kc-pr{font-size:17px;font-weight:600;color:var(--color-text-primary);margin-bottom:3px;}
+.kc-sav{font-size:11px;color:var(--ok-text);margin-bottom:10px;display:flex;align-items:center;gap:4px;}
+
+/* ---------- CONSULT ---------- */
+.consult{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 20px;border-top:0.5px solid var(--color-border-tertiary);flex-wrap:wrap;}
+.consult-t h3{font-size:15px;font-weight:600;margin-bottom:4px;color:var(--color-text-primary);display:flex;align-items:center;gap:6px;}
+.consult-t p{font-size:13px;color:var(--color-text-secondary);max-width:420px;}
+.btn-res{border:0.5px solid var(--brand);border-radius:var(--border-radius-md);padding:9px 16px;font-size:13px;cursor:pointer;background:var(--brand);color:white;white-space:nowrap;font-weight:600;display:flex;align-items:center;gap:6px;}
+.btn-res:hover{background:var(--brand-dark);}
+
+/* ---------- FOOTER ---------- */
+.eb-foot{border-top:0.5px solid var(--color-border-tertiary);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--color-background-secondary);flex-wrap:wrap;gap:10px;}
+.foot-logo{font-size:15px;font-weight:600;color:var(--color-text-primary);}
+.foot-links{display:flex;gap:14px;flex-wrap:wrap;}
+.foot-lnk{font-size:12px;color:var(--color-text-secondary);text-decoration:none;background:none;border:none;cursor:pointer;font-family:inherit;}
+.foot-lnk:hover{color:var(--color-text-primary);text-decoration:underline;}
+.foot-url{font-size:11px;color:var(--color-text-tertiary);}
+
+/* ---------- MODALS ---------- */
+.ovl{position:fixed;inset:0;background:rgba(20,18,15,.5);display:none;align-items:center;justify-content:center;z-index:200;padding:16px;}
+.ovl.show{display:flex;}
+.modal{background:var(--color-background-primary);border-radius:var(--border-radius-lg);max-width:480px;width:100%;max-height:85vh;overflow-y:auto;position:relative;padding:22px;}
+.modal.wide{max-width:640px;}
+.modal-x{position:absolute;top:14px;right:14px;background:var(--color-background-secondary);border:none;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--color-text-secondary);}
+.modal-x:hover{background:var(--color-border-tertiary);}
+.modal h2{font-size:18px;font-weight:600;margin-bottom:4px;padding-right:26px;}
+.modal-sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:16px;}
+
+/* cart drawer */
+.drawer-ovl{position:fixed;inset:0;background:rgba(20,18,15,.5);display:none;z-index:200;}
+.drawer-ovl.show{display:block;}
+.drawer{position:fixed;top:0;right:0;height:100%;width:380px;max-width:92vw;background:var(--color-background-primary);box-shadow:-8px 0 24px rgba(20,18,15,.15);transform:translateX(100%);transition:transform .22s ease;display:flex;flex-direction:column;z-index:201;}
+.drawer.show{transform:translateX(0);}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:0.5px solid var(--color-border-tertiary);}
+.drawer-head h2{font-size:16px;font-weight:600;}
+.drawer-body{flex:1;overflow-y:auto;padding:10px 18px;}
+.drawer-foot{padding:16px 18px;border-top:0.5px solid var(--color-border-tertiary);}
+.cart-empty{text-align:center;color:var(--color-text-secondary);font-size:13px;padding:50px 10px;}
+.cart-empty svg{margin:0 auto 10px;color:var(--color-text-tertiary);}
+.ci{display:flex;gap:10px;padding:12px 0;border-bottom:0.5px solid var(--color-border-tertiary);}
+.ci-img{width:52px;height:52px;border-radius:var(--border-radius-md);background:var(--color-background-secondary);display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:4px;}
+.ci-img svg{width:100%;height:100%;}
+.ci-info{flex:1;min-width:0;}
+.ci-nm{font-size:13px;font-weight:600;margin-bottom:2px;}
+.ci-pr{font-size:12px;color:var(--color-text-secondary);margin-bottom:6px;}
+.ci-row{display:flex;align-items:center;justify-content:space-between;}
+.qty-step{display:flex;align-items:center;gap:8px;border:0.5px solid var(--color-border-secondary);border-radius:20px;padding:2px 4px;}
+.qty-step button{width:20px;height:20px;border:none;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--color-text-primary);border-radius:50%;}
+.qty-step button:hover{background:var(--color-background-secondary);}
+.qty-step span{font-size:12px;font-weight:600;min-width:14px;text-align:center;}
+.ci-rm{background:none;border:none;cursor:pointer;color:var(--color-text-tertiary);padding:4px;}
+.ci-rm:hover{color:var(--brand);}
+.cart-sumrow{display:flex;justify-content:space-between;font-size:13px;color:var(--color-text-secondary);margin-bottom:4px;}
+.cart-totrow{display:flex;justify-content:space-between;font-size:16px;font-weight:600;margin:8px 0 14px;}
+
+/* product detail */
+.detail-wrap{display:flex;gap:20px;flex-wrap:wrap;}
+.detail-img{flex:1 1 220px;min-width:200px;background:var(--color-background-secondary);border-radius:var(--border-radius-lg);display:flex;align-items:center;justify-content:center;padding:18px;min-height:230px;}
+.detail-img svg{width:100%;max-width:200px;height:auto;}
+.detail-info{flex:1 1 240px;min-width:220px;}
+.detail-cat{font-size:11px;font-weight:600;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.3px;margin-bottom:6px;}
+.detail-nm{font-size:19px;font-weight:600;margin-bottom:3px;padding-right:20px;}
+.detail-br{font-size:13px;color:var(--color-text-secondary);margin-bottom:10px;}
+.detail-pr{font-size:22px;font-weight:700;margin-bottom:2px;}
+.detail-old{font-size:13px;color:var(--color-text-tertiary);text-decoration:line-through;margin-bottom:10px;}
+.detail-desc{font-size:13.5px;color:var(--color-text-secondary);line-height:1.55;margin:10px 0 14px;}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px;}
+.spec{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:8px 10px;}
+.spec-k{font-size:10px;color:var(--color-text-tertiary);text-transform:uppercase;letter-spacing:.2px;margin-bottom:2px;}
+.spec-v{font-size:12.5px;font-weight:600;}
+.detail-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+
+/* promo modal */
+.promo-modal-tag{display:inline-block;background:var(--brand);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:4px;margin-bottom:10px;}
+.promo-code{display:flex;align-items:center;justify-content:space-between;background:var(--color-background-secondary);border:1px dashed var(--color-border-secondary);border-radius:var(--border-radius-md);padding:10px 14px;margin:14px 0;}
+.promo-code span{font-weight:700;letter-spacing:1px;font-size:14px;}
+.promo-code button{background:none;border:none;cursor:pointer;color:var(--brand);font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;}
+.promo-terms{font-size:11.5px;color:var(--color-text-tertiary);line-height:1.5;margin-bottom:16px;}
+
+/* forms */
+.frm-row{margin-bottom:12px;}
+.frm-row label{display:block;font-size:12px;font-weight:600;color:var(--color-text-secondary);margin-bottom:5px;}
+.frm-row input,.frm-row select,.frm-row textarea{width:100%;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:9px 11px;font-size:13px;color:var(--color-text-primary);background:var(--color-background-primary);font-family:inherit;}
+.frm-row textarea{resize:vertical;min-height:70px;}
+.frm-2col{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.confirm-box{text-align:center;padding:18px 4px 6px;}
+.confirm-ic{width:54px;height:54px;border-radius:50%;background:var(--ok-bg);color:var(--ok-text);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
+.confirm-box h3{font-size:16px;font-weight:600;margin-bottom:6px;}
+.confirm-box p{font-size:13px;color:var(--color-text-secondary);line-height:1.5;margin-bottom:16px;}
+
+/* info modal */
+.info-block{margin-bottom:16px;}
+.info-block h4{font-size:13px;font-weight:600;margin-bottom:5px;display:flex;align-items:center;gap:6px;}
+.info-block p,.info-block li{font-size:13px;color:var(--color-text-secondary);line-height:1.55;}
+.info-block ul{padding-left:18px;}
+.info-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;}
+.info-row svg{color:var(--brand);flex-shrink:0;margin-top:2px;}
+
+/* toast */
+.toast-wrap{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:300;display:flex;flex-direction:column;gap:8px;align-items:center;width:100%;padding:0 16px;}
+.toast{background:var(--color-text-primary);color:#fff;font-size:13px;padding:10px 16px;border-radius:var(--border-radius-md);box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;max-width:360px;animation:toastIn .18s ease;}
+@keyframes toastIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+
+@media (max-width:480px){
+  .drawer{width:100%;}
+  .frm-2col{grid-template-columns:1fr;}
+  .hero-ttl{font-size:19px;}
+}
+</style>
+</head>
+<body>
+<div class="eb-app">
+
+<h1 class="sr-only">Ebbas Pintorería — tienda online de pinturas, esmaltes y herramientas</h1>
+
+<!-- NAV -->
+<nav class="eb-nav">
+  <div class="eb-logo"><span class="eb-dot" aria-hidden="true"></span>Ebbas</div>
+  <div class="eb-srch">
+    <span aria-hidden="true"></span>
+    <input type="text" id="searchInput" placeholder="Buscar pinturas, rodillos..." aria-label="Buscar productos" oninput="applyFil()">
+  </div>
+  <button class="eb-cart-btn" onclick="openCart()" aria-label="Ver carrito">
+    <span></span>
+    <span class="cart-pill" id="cartBadge" aria-live="polite">0</span>
+  </button>
+</nav>
+
+<!-- HERO / PROMO CAROUSEL -->
+<div class="eb-hero" id="heroBox">
+  <button class="hero-arrow l" onclick="promoNav(-1)" aria-label="Promoción anterior"></button>
+  <button class="hero-arrow r" onclick="promoNav(1)" aria-label="Promoción siguiente"></button>
+  <div id="heroContent"></div>
+</div>
+
+<!-- MORE PROMOS STRIP -->
+<div class="sec-head" style="padding-bottom:0;">
+  <span class="sec-ttl">Más promociones</span>
+</div>
+<div class="promo-strip" id="promoStrip"></div>
+
+<!-- FILTERS -->
+<div class="eb-fil">
+  <div class="fil-row">
+    <span class="fil-lbl"><span></span> Color:</span>
+    <div class="swatches" id="swatchWrap" role="group" aria-label="Filtrar por color"></div>
+  </div>
+  <div class="fil-row">
+    <span class="fil-lbl"><span></span> Superficie:</span>
+    <select class="eb-sel" id="surfSel" onchange="applyFil()" aria-label="Superficie">
+      <option value="">Todas</option>
+      <option value="metal">Metal</option>
+      <option value="madera">Madera</option>
+      <option value="mamposteria">Mampostería</option>
+      <option value="plastico">Plástico</option>
+      <option value="exterior">Exterior</option>
+    </select>
+    <span class="fil-lbl" style="margin-left:6px;"><span></span> Precio máx.:</span>
+    <div class="pr-row">
+      <input type="range" min="300" max="35000" step="100" value="35000" id="priceR" oninput="updatePr()" aria-label="Precio máximo" style="width:100px;">
+      <span class="pr-lbl" id="priceV" aria-live="polite">$35.000</span>
+    </div>
+    <select class="eb-sel" id="catSel" onchange="applyFil()" aria-label="Categoría">
+      <option value="">Categoría</option>
+      <option value="pintura">Pintura</option>
+      <option value="esmalte">Esmalte</option>
+      <option value="aerosol">Aerosol</option>
+      <option value="tratamiento">Tratamiento</option>
+      <option value="herramienta">Herramienta</option>
+      <option value="accesorio">Accesorio</option>
+      <option value="proteccion">Protección</option>
+    </select>
+    <button class="fil-clear" onclick="clearFil()">Limpiar filtros</button>
+  </div>
+</div>
+
+<div class="sec-head">
+  <span class="sec-ttl">Productos destacados <span class="sec-count" id="prodCount"></span></span>
+  <button class="see-all" onclick="clearFil()">Ver todos</button>
+</div>
+<div id="prodGrid" class="eb-grid"></div>
+
+<!-- KITS -->
+<div class="kits-wrap">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+    <div>
+      <p class="sec-ttl"><span></span>Kits listos para pintar</p>
+      <p class="kits-sub">Todo lo que necesitás en un solo combo. Sin vueltas.</p>
+    </div>
+  </div>
+  <div class="kits-grid" id="kitsGrid"></div>
+</div>
+
+<!-- CONSULT -->
+<div class="consult">
+  <div class="consult-t">
+    <h3><span></span>¿No sabés qué color elegir?</h3>
+    <p>Reservá una asesoría gratuita de 15 min con un experto en color. Sin compromiso.</p>
+  </div>
+  <button class="btn-res" onclick="openBooking()">
+    <span></span>Reservar asesoría
+  </button>
+</div>
+
+<!-- FOOTER -->
+<div class="eb-foot">
+  <span class="foot-logo"><span style="color:var(--brand);">●</span> Ebbas</span>
+  <div class="foot-links">
+    <button class="foot-lnk" onclick="openInfo('envios')">Envíos</button>
+    <button class="foot-lnk" onclick="openInfo('contacto')">Contacto</button>
+    <button class="foot-lnk" onclick="openInfo('nosotros')">Nosotros</button>
+  </div>
+  <span class="foot-url">www.ebbas.com.ar</span>
+</div>
+
+</div><!-- /.eb-app -->
+
+<!-- ===== CART DRAWER ===== -->
+<div class="drawer-ovl" id="cartOvl" onclick="if(event.target===this)closeCart()">
+  <div class="drawer" id="cartDrawer" role="dialog" aria-label="Carrito de compras">
+    <div class="drawer-head">
+      <h2>Tu carrito</h2>
+      <button class="modal-x" style="position:static;" onclick="closeCart()" aria-label="Cerrar carrito"><span></span></button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </div>
+</div>
+
+<!-- ===== PRODUCT DETAIL MODAL ===== -->
+<div class="ovl" id="detailOvl" onclick="if(event.target===this)closeModal('detailOvl')">
+  <div class="modal wide" role="dialog" aria-label="Detalle de producto">
+    <button class="modal-x" onclick="closeModal('detailOvl')" aria-label="Cerrar"><span></span></button>
+    <div id="detailBody"></div>
+  </div>
+</div>
+
+<!-- ===== PROMO MODAL ===== -->
+<div class="ovl" id="promoOvl" onclick="if(event.target===this)closeModal('promoOvl')">
+  <div class="modal" role="dialog" aria-label="Detalle de promoción">
+    <button class="modal-x" onclick="closeModal('promoOvl')" aria-label="Cerrar"><span></span></button>
+    <div id="promoBody"></div>
+  </div>
+</div>
+
+<!-- ===== BOOKING MODAL ===== -->
+<div class="ovl" id="bookingOvl" onclick="if(event.target===this)closeModal('bookingOvl')">
+  <div class="modal" role="dialog" aria-label="Reservar asesoría">
+    <button class="modal-x" onclick="closeModal('bookingOvl')" aria-label="Cerrar"><span></span></button>
+    <div id="bookingBody"></div>
+  </div>
+</div>
+
+<!-- ===== INFO MODAL (envios/contacto/nosotros) ===== -->
+<div class="ovl" id="infoOvl" onclick="if(event.target===this)closeModal('infoOvl')">
+  <div class="modal" role="dialog" aria-label="Información">
+    <button class="modal-x" onclick="closeModal('infoOvl')" aria-label="Cerrar"><span></span></button>
+    <div id="infoBody"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script>
+/* ============ ICONS ============ */
+const ICN={
+ search:'<path d="M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Z"/><path d="M21 21l-4.3-4.3"/>',
+ cart:'<path d="M3 4h2l.4 2M7 13h11l2-7H6.4M7 13l-1.4 6h13.4M7 13L5.4 6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/>',
+ cartplus:'<path d="M3 4h2l.4 2M7 13h7.5l2-7H6.4"/><circle cx="9" cy="20" r="1.3"/><circle cx="16" cy="20" r="1.3"/><path d="M17.5 3.5v6M14.5 6.5h6"/>',
+ palette:'<path d="M12 3a9 9 0 1 0 0 18c1 0 1.8-.8 1.8-1.8 0-.5-.2-.9-.5-1.3-.3-.3-.5-.7-.5-1.2 0-1 .8-1.7 1.7-1.7H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="9.5" cy="7.3" r="1"/><circle cx="14.2" cy="6.8" r="1"/><circle cx="16.7" cy="10.3" r="1"/>',
+ layers:'<path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M3 13l9 5 9-5"/>',
+ cash:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.3"/>',
+ package:'<path d="M3.5 7.5 12 3l8.5 4.5L12 12 3.5 7.5Z"/><path d="M3.5 7.5V16l8.5 4.5 8.5-4.5V7.5"/><path d="M12 12v8.5"/>',
+ message:'<path d="M4 5h16v11H9l-5 4V5Z"/>',
+ calendar:'<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/>',
+ arrowL:'<path d="M20 12H4M10 6l-6 6 6 6"/>',
+ chevR:'<path d="M9 5l7 7-7 7"/>',
+ chevL:'<path d="M15 5l-7 7 7 7"/>',
+ sad:'<circle cx="12" cy="12" r="9"/><path d="M8.5 15.7c1-1.3 2.2-2 3.5-2s2.5.7 3.5 2M9 10h.01M15 10h.01"/>',
+ check:'<path d="M5 13l4 4L19 7"/>',
+ close:'<path d="M6 6l12 12M18 6 6 18"/>',
+ trash:'<path d="M5 7h14M9 7V5h6v2M7 7l1 13h8l1-13"/>',
+ plus:'<path d="M12 5v14M5 12h14"/>',
+ minus:'<path d="M5 12h14"/>',
+ pin:'<path d="M12 21s7-6.1 7-11.3A7 7 0 0 0 5 9.7C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/>',
+ phone:'<path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2C10 21 3 14 3 6a2 2 0 0 1 2-2Z"/>',
+ mail:'<rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M4 6.5l8 6 8-6"/>',
+ clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.5 2"/>',
+ truck:'<path d="M3 7h10v8H3z"/><path d="M13 11h4l3 3v1h-7zM6.5 18a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/>',
+};
+function ic(name,size){size=size||14;return '<svg viewBox="0 0 24 24" width="'+size+'" height="'+size+'" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICN[name]||'')+'</svg>';}
+// inject icons into static placeholders
+document.addEventListener('DOMContentLoaded',()=>{});
+
+/* ============ COLOR HELPER ============ */
+function shade(hex,p){
+  const f=parseInt(hex.slice(1),16),t=p<0?0:255,pc=Math.abs(p)/100;
+  const R=f>>16,G=(f>>8)&255,B=f&255;
+  const nr=Math.round((t-R)*pc)+R,ng=Math.round((t-G)*pc)+G,nb=Math.round((t-B)*pc)+B;
+  return '#'+(0x1000000+nr*0x10000+ng*0x100+nb).toString(16).slice(1);
+}
+const NEUTRAL='#9C9890';
+
+/* ============ DATA ============ */
+const COLS=[
+  {id:"todos",lbl:"Todos",hex:null},
+  {id:"blanco",lbl:"Blanco",hex:"#F7F5F0"},
+  {id:"marfil",lbl:"Marfil",hex:"#D9C39A"},
+  {id:"grisclaro",lbl:"Gris claro",hex:"#B9B7B0"},
+  {id:"gris",lbl:"Gris",hex:"#7F8C8D"},
+  {id:"negro",lbl:"Negro",hex:"#1C1C1C"},
+  {id:"azul",lbl:"Azul",hex:"#2B4C8C"},
+  {id:"celeste",lbl:"Celeste",hex:"#5B8DBE"},
+  {id:"verde",lbl:"Verde",hex:"#1D9E75"},
+  {id:"verdeoliva",lbl:"Verde oliva",hex:"#707A3D"},
+  {id:"amarillo",lbl:"Amarillo",hex:"#E8B800"},
+  {id:"mostaza",lbl:"Mostaza",hex:"#C98A1B"},
+  {id:"naranja",lbl:"Naranja",hex:"#D4691E"},
+  {id:"rojo",lbl:"Rojo",hex:"#B02020"},
+  {id:"bordo",lbl:"Bordó",hex:"#7A2230"},
+  {id:"violeta",lbl:"Violeta",hex:"#6B4C8C"},
+  {id:"rosaviejo",lbl:"Rosa viejo",hex:"#B3697A"},
+  {id:"turquesa",lbl:"Turquesa",hex:"#2C9E96"},
+];
+function colHex(id){const c=COLS.find(x=>x.id===id);return (c&&c.hex)?c.hex:NEUTRAL;}
+function colLbl(id){const c=COLS.find(x=>x.id===id);return c?c.lbl:'—';}
+
+const CATLBL={pintura:'Pintura',esmalte:'Esmalte',aerosol:'Aerosol',tratamiento:'Tratamiento',herramienta:'Herramienta',accesorio:'Accesorio',proteccion:'Protección'};
+
+const PRODS=[
+ {id:1,nm:"Látex Interior Blanco 20L",br:"Korus",cat:"pintura",col:"blanco",sup:"mamposteria",kind:"bucket",pr:18900,old:null,dc:0,rend:"hasta 200 m²",acab:"Mate",sec:"2 hs al tacto",desc:"Pintura látex de interior lavable, de alto poder cubritivo y secado rápido. Ideal para paredes de mampostería y revoques finos en ambientes de uso diario."},
+ {id:2,nm:"Látex Interior Blanco 4L",br:"Korus",cat:"pintura",col:"blanco",sup:"mamposteria",kind:"tin",pr:4590,old:null,dc:0,rend:"hasta 40 m²",acab:"Mate",sec:"2 hs al tacto",desc:"La misma fórmula lavable en formato chico, perfecta para ambientes reducidos, retoques o segundas manos."},
+ {id:3,nm:"Látex Exterior Gris Piedra 20L",br:"Andina",cat:"pintura",col:"gris",sup:"exterior",kind:"bucket",pr:21900,old:24300,dc:10,rend:"hasta 180 m²",acab:"Satinado",sec:"4 hs al tacto",desc:"Formulada con filtro UV y resistente a la humedad. Pensada para frentes y muros expuestos al clima durante todo el año."},
+ {id:4,nm:"Esmalte Sintético Azul Marino 1L",br:"Mako",cat:"esmalte",col:"azul",sup:"metal",kind:"tin",pr:3890,old:4862,dc:20,rend:"hasta 12 m²",acab:"Brillante",sec:"6 hs al tacto",desc:"Esmalte de alta cobertura para metal y madera. Terminación brillante y gran resistencia a la intemperie desde la primera mano."},
+ {id:5,nm:"Esmalte Sintético Rojo Bermellón 1L",br:"Mako",cat:"esmalte",col:"rojo",sup:"metal",kind:"tin",pr:3890,old:4862,dc:20,rend:"hasta 12 m²",acab:"Brillante",sec:"6 hs al tacto",desc:"Ideal para rejas, portones y estructuras metálicas. Color intenso y acabado parejo, resistente al uso exterior."},
+ {id:6,nm:"Esmalte Sintético Verde Jardín 1L",br:"Mako",cat:"esmalte",col:"verde",sup:"exterior",kind:"tin",pr:3650,old:4562,dc:20,rend:"hasta 12 m²",acab:"Satinado",sec:"5 hs al tacto",desc:"Pensado para rejas y muebles de jardín. Resiste lluvia y sol sin perder color con el paso de las temporadas."},
+ {id:7,nm:"Esmalte al Agua Marfil 1L",br:"Tindal",cat:"esmalte",col:"marfil",sup:"madera",kind:"tin",pr:3990,old:null,dc:0,rend:"hasta 14 m²",acab:"Satinado",sec:"3 hs al tacto",desc:"Esmalte sintético a base de agua, bajo olor y secado rápido. Recomendado para puertas, zócalos y marcos de madera."},
+ {id:8,nm:"Esmalte Sintético Negro Satinado 1L",br:"Mako",cat:"esmalte",col:"negro",sup:"metal",kind:"tin",pr:3790,old:null,dc:0,rend:"hasta 12 m²",acab:"Satinado",sec:"5 hs al tacto",desc:"Negro profundo de terminación pareja, perfecto para herrería de diseño y detalles en madera o metal."},
+ {id:9,nm:"Aerosol Multiuso Amarillo 400ml",br:"Vintex",cat:"aerosol",col:"amarillo",sup:"plastico",kind:"spray",pr:1490,old:null,dc:0,rend:"hasta 1 m²",acab:"Brillante",sec:"20 min al tacto",desc:"Spray de secado rápido para retoques y manualidades. Apto sobre plástico, metal y madera."},
+ {id:10,nm:"Aerosol Multiuso Negro Mate 400ml",br:"Vintex",cat:"aerosol",col:"negro",sup:"plastico",kind:"spray",pr:1490,old:null,dc:0,rend:"hasta 1 m²",acab:"Mate",sec:"20 min al tacto",desc:"Terminación mate profunda, ideal para renovar rejillas, herrajes y accesorios pequeños."},
+ {id:11,nm:"Aerosol Cromado Efecto Espejo 400ml",br:"Vintex",cat:"aerosol",col:"grisclaro",sup:"plastico",kind:"spray",pr:1990,old:null,dc:0,rend:"hasta 0.8 m²",acab:"Espejado",sec:"25 min al tacto",desc:"Efecto cromo espejado para detalles decorativos y restauración de pequeñas piezas metálicas."},
+ {id:12,nm:"Antióxido Convertidor de Óxido 1L",br:"Ferro",cat:"tratamiento",col:"naranja",sup:"metal",kind:"tin",pr:4290,old:null,dc:0,rend:"hasta 10 m²",acab:"Mate",sec:"4 hs al tacto",desc:"Transforma el óxido en una capa protectora lista para pintar. Imprescindible antes de esmaltar metal expuesto."},
+ {id:13,nm:"Impermeabilizante para Techos 20kg",br:"Andina",cat:"pintura",col:"grisclaro",sup:"exterior",kind:"bucket",pr:23900,old:null,dc:0,rend:"hasta 40 m² (2 manos)",acab:"Texturado",sec:"24 hs entre manos",desc:"Membrana acrílica elastomérica que sella fisuras y evita filtraciones en techos y losas."},
+ {id:14,nm:"Barniz Marino Brillante 1L",br:"Tindal",cat:"tratamiento",col:"marfil",sup:"madera",kind:"varnish",pr:5290,old:null,dc:0,rend:"hasta 12 m²",acab:"Brillante",sec:"8 hs al tacto",desc:"Protección UV y resistencia al agua para maderas exteriores, embarcaciones y deck."},
+ {id:15,nm:"Removedor de Pintura 1L",br:"Ferro",cat:"tratamiento",col:null,sup:null,kind:"thinner",pr:2890,old:null,dc:0,rend:"hasta 6 m²",acab:"—",sec:"15 min de acción",desc:"Gel removedor para retirar pintura y barniz viejo de superficies de madera y metal."},
+ {id:16,nm:"Masilla Enduido Plástico 1kg",br:"Korus",cat:"tratamiento",col:"blanco",sup:"mamposteria",kind:"putty",pr:1890,old:null,dc:0,rend:"según grosor de capa",acab:"Mate",sec:"2 hs entre capas",desc:"Para alisar y reparar imperfecciones antes de pintar. Lijado fácil una vez seco."},
+ {id:17,nm:"Rodillo Antigoteo 23cm",br:"Mako",cat:"herramienta",col:null,sup:null,kind:"roller",pr:1290,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Felpa de pelo corto antigoteo, ideal para látex en paredes lisas. Incluye mango antideslizante."},
+ {id:18,nm:"Rodillo Microfibra 23cm",br:"Mako",cat:"herramienta",col:null,sup:null,kind:"roller",pr:1590,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Microfibra de alta absorción para esmaltes y látex premium. Terminación pareja sin marcas."},
+ {id:19,nm:"Pincel Plano N°20",br:"Mako",cat:"herramienta",col:null,sup:null,kind:"brush",pr:690,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Cerda mixta para esmaltes y barnices. Corte preciso en bordes y zócalos."},
+ {id:20,nm:"Pincel Angular N°12",br:"Mako",cat:"herramienta",col:null,sup:null,kind:"brush",pr:590,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Diseño angular para cortar en marcos, molduras y rincones difíciles."},
+ {id:21,nm:"Bandeja para Pintura",br:"Mako",cat:"accesorio",col:null,sup:null,kind:"tray",pr:990,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Bandeja plástica con rejilla escurridora, compatible con rodillos de 23cm."},
+ {id:22,nm:"Cinta de Enmascarar 24mm",br:"Ferro",cat:"accesorio",col:null,sup:null,kind:"tape",pr:450,old:null,dc:0,rend:"40 m de largo",acab:"—",sec:"—",desc:"Cinta de papel de despegado limpio, protege zócalos, marcos y vidrios al pintar."},
+ {id:23,nm:"Lija al Agua Grano 220 (x5)",br:"Ferro",cat:"accesorio",col:null,sup:null,kind:"sandpaper",pr:790,old:null,dc:0,rend:"5 hojas",acab:"—",sec:"—",desc:"Pack de 5 hojas para preparar superficies antes de pintar o entre manos."},
+ {id:24,nm:"Lona Protectora 4x5m",br:"Ferro",cat:"accesorio",col:null,sup:null,kind:"tarp",pr:2190,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Lona impermeable y reutilizable para proteger pisos y muebles durante la obra."},
+ {id:25,nm:"Guantes de Nitrilo (par)",br:"Ferro",cat:"proteccion",col:null,sup:null,kind:"gloves",pr:390,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Protección antideslizante y resistente a solventes, ideal para tareas de pintura."},
+ {id:26,nm:"Escalera de Aluminio 4 escalones",br:"Andina",cat:"herramienta",col:null,sup:null,kind:"ladder",pr:32900,old:null,dc:0,rend:"—",acab:"—",sec:"—",desc:"Liviana y plegable, con base antideslizante. Soporta hasta 120 kg."},
+];
+
+const KITS=[
+ {nm:"Kit Habitación Completo",it:"Látex 4L + Rodillo + Bandeja + Cinta",pr:6190,sav:950,col:"#2B4C8C"},
+ {nm:"Kit Rejas y Metal",it:"Antióxido 1L + Esmalte sintético 1L + Pincel N°20 + Lija",pr:7290,sav:980,col:"#B02020"},
+ {nm:"Kit Exterior Express",it:"Látex exterior 20L + Rodillo + Bandeja",pr:24900,sav:1990,col:"#1D9E75"},
+ {nm:"Kit Madera & Barniz",it:"Barniz 1L + Lija x5 + Pincel angular + Lona",pr:6990,sav:780,col:"#C98A1B"},
+ {nm:"Kit Primeros Auxilios del Pintor",it:"Guantes + Lona + Cinta + Bandeja",pr:3490,sav:540,col:"#2C9E96"},
+];
+
+const PROMOS=[
+ {id:'p1',tag:"Promo Invierno",title:"20% OFF en todos los esmaltes",sub:"Renovar tu hogar nunca fue tan fácil. Enviamos en 24 hs a todo el país.",code:"INVIERNO20",terms:"Válido en esmaltes sintéticos y al agua. No acumulable con otras promociones. Vigente hasta el 31/07.",cat:"esmalte",chips:["#2B4C8C","#C43A09","#1D9E75","#E8B800"]},
+ {id:'p2',tag:"Combo Hogar",title:"Rodillo de regalo en látex de 20L",sub:"Comprá cualquier látex en balde de 20L y llevate un rodillo antigoteo sin cargo.",code:"RODILLOGRATIS",terms:"Un rodillo de regalo por balde de 20L comprado. Stock limitado por sucursal.",cat:"pintura",chips:["#F7F5F0","#7F8C8D","#5B8DBE"]},
+ {id:'p3',tag:"Envío Gratis",title:"Envío sin cargo en compras +$15.000",sub:"Comprando online desde $15.000 el envío corre por nuestra cuenta a todo el país.",code:"ENVIOGRATIS",terms:"Válido para compras dentro de Argentina. Excluye zonas de costo extra (se informa al finalizar la compra).",cat:"",chips:["#C43A09","#1D9E75"]},
+ {id:'p4',tag:"Promo Exterior",title:"15% OFF en impermeabilizantes",sub:"Preparate para la temporada de lluvias: protegé techos y muros con descuento especial.",code:"EXTERIOR15",terms:"Aplica a impermeabilizantes y látex para exterior. No combinable con el 20% de esmaltes.",cat:"pintura",chips:["#7F8C8D","#2B4C8C","#1D9E75"]},
+];
+
+/* ============ PRODUCT ART (SVG) ============ */
+function shadowEl(){return '<ellipse cx="80" cy="149" rx="40" ry="6.5" fill="rgba(20,18,15,.10)"/>';}
+function artSVG(kind,hex){
+  hex=hex||NEUTRAL;
+  let inner='';
+  switch(kind){
+    case'tin':
+      inner=shadowEl()+
+        '<path d="M62 58 Q80 38 98 58" stroke="'+shade(hex,-35)+'" stroke-width="3" fill="none"/>'+
+        '<rect x="55" y="55" width="50" height="68" rx="4" fill="'+hex+'"/>'+
+        '<ellipse cx="80" cy="55" rx="25" ry="7.5" fill="'+shade(hex,-25)+'"/>'+
+        '<ellipse cx="80" cy="52" rx="25" ry="7.5" fill="'+shade(hex,18)+'" opacity=".6"/>'+
+        '<rect x="58" y="84" width="44" height="26" rx="2" fill="#F7F5F0" opacity=".94"/>'+
+        '<circle cx="80" cy="97" r="7" fill="'+hex+'" stroke="'+shade(hex,-30)+'" stroke-width="1.4"/>';
+      break;
+    case'bucket':
+      inner=shadowEl()+
+        '<path d="M58 50 Q80 24 102 50" stroke="#9a9893" stroke-width="4" fill="none"/>'+
+        '<path d="M45 60 L115 60 L105 138 L55 138 Z" fill="'+hex+'"/>'+
+        '<ellipse cx="80" cy="60" rx="37" ry="9.5" fill="'+shade(hex,-22)+'"/>'+
+        '<ellipse cx="80" cy="57" rx="37" ry="9.5" fill="'+shade(hex,20)+'" opacity=".5"/>'+
+        '<rect x="55" y="90" width="50" height="28" rx="2" fill="#F7F5F0" opacity=".92"/>'+
+        '<circle cx="80" cy="104" r="8" fill="'+hex+'" stroke="'+shade(hex,-30)+'" stroke-width="1.4"/>';
+      break;
+    case'spray':
+      inner=shadowEl()+
+        '<rect x="63" y="58" width="34" height="72" rx="10" fill="'+hex+'"/>'+
+        '<rect x="68" y="63" width="6" height="60" rx="3" fill="#fff" opacity=".18"/>'+
+        '<rect x="60" y="32" width="40" height="27" rx="8" fill="#3b3b38"/>'+
+        '<rect x="76" y="23" width="9" height="11" rx="2" fill="#2a2a28"/>'+
+        '<rect x="63" y="100" width="34" height="20" rx="2" fill="#F7F5F0" opacity=".92"/>';
+      break;
+    case'roller':
+      inner=shadowEl()+
+        '<rect x="73" y="93" width="9" height="46" rx="4" fill="#C9A876"/>'+
+        '<path d="M72 93 Q56 76 70 60 M86 93 Q102 76 88 60" stroke="#9a9893" stroke-width="3" fill="none"/>'+
+        '<rect x="54" y="48" width="52" height="26" rx="13" fill="'+shade(hex,30)+'"/>'+
+        '<line x1="62" y1="52" x2="62" y2="70" stroke="#fff" stroke-width="2" opacity=".35"/>'+
+        '<line x1="72" y1="52" x2="72" y2="70" stroke="#fff" stroke-width="2" opacity=".35"/>'+
+        '<line x1="82" y1="52" x2="82" y2="70" stroke="#fff" stroke-width="2" opacity=".35"/>'+
+        '<line x1="92" y1="52" x2="92" y2="70" stroke="#fff" stroke-width="2" opacity=".35"/>';
+      break;
+    case'brush':
+      inner=shadowEl()+
+        '<rect x="73" y="20" width="14" height="55" rx="5" fill="#C9A876"/>'+
+        '<rect x="68" y="71" width="24" height="13" fill="#B9B7B0"/>'+
+        '<path d="M65 84 L95 84 L89 130 L71 130 Z" fill="'+(hex===NEUTRAL?'#D9CDB0':hex)+'"/>';
+      break;
+    case'tray':
+      inner=shadowEl()+
+        '<path d="M30 92 Q30 62 60 62 L128 62 Q139 62 139 76 L139 119 Q139 131 127 131 L42 131 Q30 131 30 119 Z" fill="#D8D6CF"/>'+
+        '<path d="M53 76 L113 70 M53 90 L118 85" stroke="#AFADA5" stroke-width="3" fill="none"/>'+
+        '<ellipse cx="60" cy="110" rx="20" ry="9" fill="'+hex+'"/>';
+      break;
+    case'tape':
+      inner=shadowEl()+
+        '<circle cx="80" cy="86" r="42" fill="#E9DEC4"/>'+
+        '<circle cx="80" cy="86" r="42" fill="none" stroke="'+shade('#E9DEC4',-15)+'" stroke-width="2"/>'+
+        '<circle cx="80" cy="86" r="29" fill="none" stroke="'+hex+'" stroke-width="5" opacity=".55"/>'+
+        '<circle cx="80" cy="86" r="15" fill="#fff"/>';
+      break;
+    case'sandpaper':
+      inner=shadowEl()+
+        '<rect x="44" y="100" width="76" height="15" rx="3" fill="#B98F55"/>'+
+        '<rect x="48" y="86" width="76" height="15" rx="3" fill="#C9A06A"/>'+
+        '<rect x="52" y="72" width="76" height="15" rx="3" fill="#D9B27E"/>'+
+        '<circle cx="65" cy="79" r="1.2" fill="#A9803F"/><circle cx="80" cy="80" r="1" fill="#A9803F"/><circle cx="95" cy="78" r="1.3" fill="#A9803F"/><circle cx="110" cy="79" r="1" fill="#A9803F"/>';
+      break;
+    case'tarp':
+      inner=shadowEl()+
+        '<path d="M38 102 L120 91 L116 121 L42 132 Z" fill="#DCE9ED" opacity=".8"/>'+
+        '<path d="M35 70 L125 60 L121 109 L41 121 Z" fill="#EAF2F5" stroke="#B9C7CC" stroke-width="1.3"/>'+
+        '<path d="M50 75 L110 67" stroke="#C7D6DA" stroke-width="2"/>';
+      break;
+    case'gloves':
+      inner=shadowEl()+
+        '<path d="M55 70 Q50 58 58 56 Q63 55 63 64 L63 80 Q63 95 75 100 L75 130 L52 130 Q44 130 44 118 L44 90 Q44 78 55 70Z" fill="#5B6FA8"/>'+
+        '<path d="M105 70 Q110 58 102 56 Q97 55 97 64 L97 80 Q97 95 85 100 L85 130 L108 130 Q116 130 116 118 L116 90 Q116 78 105 70Z" fill="#6B7DB5"/>';
+      break;
+    case'ladder':
+      inner=shadowEl()+
+        '<path d="M52 140 L80 30 L108 140" stroke="#A8A6A0" stroke-width="6" fill="none" stroke-linecap="round"/>'+
+        '<path d="M54 138 L80 36" stroke="#D2D0C9" stroke-width="2" stroke-linecap="round"/>'+
+        '<line x1="60" y1="120" x2="100" y2="120" stroke="#A8A6A0" stroke-width="5"/>'+
+        '<line x1="64" y1="100" x2="96" y2="100" stroke="#A8A6A0" stroke-width="5"/>'+
+        '<line x1="68" y1="80" x2="92" y2="80" stroke="#A8A6A0" stroke-width="5"/>'+
+        '<line x1="72" y1="60" x2="88" y2="60" stroke="#A8A6A0" stroke-width="5"/>';
+      break;
+    case'putty':
+      inner=shadowEl()+
+        '<path d="M48 62 L112 62 L104 128 L56 128 Z" fill="#E7E2D6"/>'+
+        '<ellipse cx="80" cy="62" rx="32" ry="8" fill="'+shade('#E7E2D6',-15)+'"/>'+
+        '<ellipse cx="86" cy="54" rx="30" ry="7" fill="'+shade('#E7E2D6',8)+'" transform="rotate(-8 86 54)" opacity=".9"/>'+
+        '<rect x="106" y="84" width="34" height="9" rx="2" fill="#B9B7B0" transform="rotate(35 106 84)"/>'+
+        '<rect x="118" y="74" width="14" height="11" rx="2" fill="#8a8a86" transform="rotate(35 118 74)"/>';
+      break;
+    case'varnish':
+      inner=shadowEl()+
+        '<rect x="38" y="124" width="84" height="10" rx="2" fill="#8a6a45"/>'+
+        '<line x1="44" y1="129" x2="116" y2="129" stroke="#6f5536" stroke-width="1"/>'+
+        '<path d="M62 58 Q80 38 98 58" stroke="'+shade(hex,-35)+'" stroke-width="3" fill="none"/>'+
+        '<rect x="55" y="55" width="50" height="62" rx="4" fill="'+hex+'" opacity=".88"/>'+
+        '<ellipse cx="80" cy="55" rx="25" ry="7.5" fill="'+shade(hex,-25)+'"/>'+
+        '<rect x="58" y="80" width="44" height="24" rx="2" fill="#F7F5F0" opacity=".9"/>';
+      break;
+    case'thinner':
+      inner=shadowEl()+
+        '<rect x="65" y="42" width="30" height="88" rx="6" fill="#D6D4CE"/>'+
+        '<rect x="72" y="28" width="16" height="15" rx="3" fill="#3b3b38"/>'+
+        '<rect x="65" y="84" width="30" height="15" fill="#E8B800" opacity=".9"/>'+
+        '<line x1="67" y1="99" x2="79" y2="84" stroke="#2a2a28" stroke-width="2.4"/>'+
+        '<line x1="76" y1="99" x2="88" y2="84" stroke="#2a2a28" stroke-width="2.4"/>'+
+        '<line x1="85" y1="99" x2="93" y2="88" stroke="#2a2a28" stroke-width="2.4"/>';
+      break;
+    case'kit':
+      inner=shadowEl()+
+        '<rect x="48" y="62" width="64" height="58" rx="5" fill="'+hex+'"/>'+
+        '<rect x="48" y="62" width="64" height="14" fill="'+shade(hex,-18)+'"/>'+
+        '<rect x="74" y="62" width="12" height="58" fill="#F7F5F0" opacity=".85"/>'+
+        '<rect x="48" y="86" width="64" height="12" fill="#F7F5F0" opacity=".85"/>';
+      break;
+    default:
+      inner=shadowEl()+'<rect x="55" y="55" width="50" height="68" rx="4" fill="'+hex+'"/>';
+  }
+  return '<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración del producto">'+inner+'</svg>';
+}
+
+/* ============ STATE ============ */
+let selCol='todos';
+let promoIdx=0;
+let promoTimer=null;
+let cartItems={}; // key -> {name,price,qty,kind,col,type,refId}
+let detailQty=1;
+let curDetailId=null;
+
+/* ============ INIT RENDER HELPERS ============ */
+function fmt(n){return '$'+n.toLocaleString('es-AR');}
+
+function initIcons(){
+  document.querySelector('.eb-srch span').innerHTML=ic('search',13);
+  document.querySelector('.eb-cart-btn span').innerHTML=ic('cart',20);
+  const filLbls=document.querySelectorAll('.fil-lbl span');
+  if(filLbls[0])filLbls[0].innerHTML=ic('palette',12);
+  if(filLbls[1])filLbls[1].innerHTML=ic('layers',12);
+  if(filLbls[2])filLbls[2].innerHTML=ic('cash',12);
+  document.querySelector('.kits-wrap .sec-ttl span').innerHTML=ic('package',16);
+  document.querySelector('.consult-t h3 span').innerHTML=ic('message',16);
+  document.querySelector('.btn-res span').innerHTML=ic('calendar',13);
+  document.querySelector('.hero-arrow.l').innerHTML=ic('chevL',16);
+  document.querySelector('.hero-arrow.r').innerHTML=ic('chevR',16);
+  document.querySelectorAll('.modal-x span,#cartDrawer .modal-x span').forEach(s=>s.innerHTML=ic('close',15));
+}
+
+/* ============ SWATCHES / FILTERS ============ */
+function initSw(){
+  document.getElementById('swatchWrap').innerHTML=COLS.map(c=>{
+    if(c.id==='todos')return '<div class="sw all on" data-cid="todos" title="Todos" onclick="pickCol(\'todos\',this)" role="radio" aria-checked="true" aria-label="Todos"></div>';
+    return '<div class="sw" style="background:'+c.hex+';'+(c.id==='blanco'?'border-color:var(--color-border-secondary);':'')+'" data-cid="'+c.id+'" title="'+c.lbl+'" onclick="pickCol(\''+c.id+'\',this)" role="radio" aria-checked="false" aria-label="'+c.lbl+'"></div>';
+  }).join('');
+}
+function pickCol(cid,el){
+  selCol=cid;
+  document.querySelectorAll('.sw').forEach(d=>{
+    d.classList.remove('on');d.setAttribute('aria-checked','false');
+    if(d.getAttribute('data-cid')==='blanco')d.style.borderColor='var(--color-border-secondary)';
+    else d.style.borderColor='transparent';
+  });
+  el.classList.add('on');el.style.borderColor='var(--color-border-primary)';el.setAttribute('aria-checked','true');
+  applyFil();
+}
+function updatePr(){
+  const v=parseInt(document.getElementById('priceR').value);
+  document.getElementById('priceV').textContent=fmt(v);
+  applyFil();
+}
+function applyFil(){
+  const mp=parseInt(document.getElementById('priceR').value);
+  const sf=document.getElementById('surfSel').value;
+  const ct=document.getElementById('catSel').value;
+  const q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+  const res=PRODS.filter(p=>{
+    if(p.pr>mp)return false;
+    if(sf&&p.sup!==sf)return false;
+    if(ct&&p.cat!==ct)return false;
+    if(selCol!=='todos'&&p.col!==selCol)return false;
+    if(q&&!(p.nm.toLowerCase().includes(q)||p.br.toLowerCase().includes(q)))return false;
+    return true;
+  });
+  renderP(res);
+}
+function filterCat(c){document.getElementById('catSel').value=c;applyFil();document.getElementById('prodGrid').scrollIntoView({behavior:'smooth',block:'start'});}
+function clearFil(){
+  selCol='todos';
+  document.getElementById('surfSel').value='';
+  document.getElementById('catSel').value='';
+  document.getElementById('searchInput').value='';
+  document.getElementById('priceR').value=35000;
+  document.getElementById('priceV').textContent=fmt(35000);
+  document.querySelectorAll('.sw').forEach(d=>{
+    d.classList.remove('on');d.setAttribute('aria-checked','false');
+    if(d.getAttribute('data-cid')==='todos'){d.classList.add('on');d.style.borderColor='var(--color-border-primary)';d.setAttribute('aria-checked','true');}
+    else if(d.getAttribute('data-cid')==='blanco')d.style.borderColor='var(--color-border-secondary)';
+    else d.style.borderColor='transparent';
+  });
+  renderP(PRODS);
+}
+
+/* ============ PRODUCT GRID ============ */
+function renderP(list){
+  const g=document.getElementById('prodGrid');
+  document.getElementById('prodCount').textContent=list.length?('('+list.length+')'):'';
+  if(!list.length){
+    g.innerHTML='<div class="no-res">'+ic('sad',28)+'Sin resultados para ese filtro.<br><button class="see-all" onclick="clearFil()" style="margin-top:8px;font-size:13px;">Limpiar filtros</button></div>';
+    return;
+  }
+  g.innerHTML=list.map(p=>{
+    const hex=p.col?colHex(p.col):NEUTRAL;
+    return '<div class="pc" onclick="openDetail('+p.id+')" tabindex="0" onkeydown="if(event.key===\'Enter\')openDetail('+p.id+')" role="button" aria-label="Ver detalle de '+p.nm+'">'+
+      '<div class="pc-img">'+artSVG(p.kind,hex)+'</div>'+
+      '<div class="pc-body">'+
+        '<span class="cat-tag">'+CATLBL[p.cat]+'</span>'+
+        (p.dc?'<span class="disc-tag">-'+p.dc+'% OFF</span>':'')+
+        '<p class="pc-nm">'+p.nm+'</p>'+
+        '<p class="pc-br">'+p.br+'</p>'+
+        '<div class="pc-pr-row">'+
+          (p.old?'<p class="pc-old">'+fmt(p.old)+'</p>':'')+
+          '<p class="pc-pr">'+fmt(p.pr)+'</p>'+
+        '</div>'+
+        '<button class="eb-btn" id="b'+p.id+'" onclick="event.stopPropagation();addToCart(\'product\','+p.id+',1)">'+ic('cartplus',14)+' Agregar</button>'+
+      '</div>'+
+    '</div>';
+  }).join('');
+}
+
+/* ============ KITS ============ */
+function renderK(){
+  document.getElementById('kitsGrid').innerHTML=KITS.map((k,i)=>
+    '<div class="kc">'+
+      '<div class="kc-stripe" style="background:'+k.col+';"></div>'+
+      '<span class="kc-badge">KIT COMBO</span>'+
+      '<p class="kc-nm">'+k.nm+'</p>'+
+      '<p class="kc-items">'+k.it+'</p>'+
+      '<p class="kc-pr">'+fmt(k.pr)+'</p>'+
+      '<p class="kc-sav">'+ic('tag',12)+' Ahorrás '+fmt(k.sav)+'</p>'+
+      '<button class="eb-btn" onclick="addToCart(\'kit\','+i+',1)">'+ic('cartplus',14)+' Agregar kit</button>'+
+    '</div>'
+  ).join('');
+}
+
+/* ============ PRODUCT DETAIL MODAL ============ */
+function openDetail(id){
+  const p=PRODS.find(x=>x.id===id);
+  if(!p)return;
+  curDetailId=id;
+  detailQty=1;
+  const hex=p.col?colHex(p.col):NEUTRAL;
+  document.getElementById('detailBody').innerHTML=
+    '<div class="detail-wrap">'+
+      '<div class="detail-img">'+artSVG(p.kind,hex)+'</div>'+
+      '<div class="detail-info">'+
+        '<p class="detail-cat">'+CATLBL[p.cat]+(p.dc?' · <span style="color:var(--warn-text);">-'+p.dc+'% OFF</span>':'')+'</p>'+
+        '<h2 class="detail-nm">'+p.nm+'</h2>'+
+        '<p class="detail-br">por '+p.br+'</p>'+
+        (p.old?'<p class="detail-old">'+fmt(p.old)+'</p>':'')+
+        '<p class="detail-pr">'+fmt(p.pr)+'</p>'+
+        '<p class="detail-desc">'+p.desc+'</p>'+
+        '<div class="spec-grid">'+
+          '<div class="spec"><div class="spec-k">Rendimiento</div><div class="spec-v">'+p.rend+'</div></div>'+
+          '<div class="spec"><div class="spec-k">Acabado</div><div class="spec-v">'+p.acab+'</div></div>'+
+          '<div class="spec"><div class="spec-k">Secado</div><div class="spec-v">'+p.sec+'</div></div>'+
+          '<div class="spec"><div class="spec-k">Color</div><div class="spec-v">'+(p.col?colLbl(p.col):'—')+'</div></div>'+
+        '</div>'+
+        '<div class="detail-actions">'+
+          '<div class="qty-step"><button onclick="stepDetailQty(-1)" aria-label="Restar">'+ic('minus',13)+'</button><span id="detailQtyVal">1</span><button onclick="stepDetailQty(1)" aria-label="Sumar">'+ic('plus',13)+'</button></div>'+
+          '<button class="eb-btn primary" style="width:auto;padding:9px 18px;" id="detailAddBtn" onclick="addToCart(\'product\','+p.id+',detailQty);flashAdded(\'detailAddBtn\')">'+ic('cartplus',14)+' Agregar al carrito</button>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
+  openModal('detailOvl');
+}
+function stepDetailQty(d){
+  detailQty=Math.max(1,detailQty+d);
+  document.getElementById('detailQtyVal').textContent=detailQty;
+}
+function flashAdded(btnId){
+  const b=document.getElementById(btnId);
+  if(!b)return;
+  const old=b.innerHTML;
+  b.innerHTML=ic('check',14)+' Agregado';
+  setTimeout(()=>{if(b)b.innerHTML=old;},1300);
+}
+
+/* ============ PROMO HERO / STRIP ============ */
+function renderHero(){
+  const p=PROMOS[promoIdx];
+  document.getElementById('heroContent').innerHTML=
+    '<div class="eb-hero-inner">'+
+      '<div style="flex:1;min-width:200px;">'+
+        '<span class="promo-pill">'+p.tag+'</span>'+
+        '<p class="hero-ttl">'+p.title+'</p>'+
+        '<p class="hero-sub">'+p.sub+'</p>'+
+        '<div class="hero-actions">'+
+          '<button class="eb-btn primary" style="width:auto;padding:9px 18px;font-size:13px;" onclick="openPromo(\''+p.id+'\')">Ver promoción '+ic('chevR',13)+'</button>'+
+        '</div>'+
+        '<div class="hero-dots">'+PROMOS.map((x,i)=>'<button class="hero-dot'+(i===promoIdx?' on':'')+'" onclick="goPromo('+i+')" aria-label="Promoción '+(i+1)+'"></button>').join('')+'</div>'+
+      '</div>'+
+      '<div class="hero-chips" aria-hidden="true">'+p.chips.slice(0,4).map(c=>'<div class="hero-chip" style="background:'+c+';"></div>').join('')+'</div>'+
+    '</div>';
+}
+function goPromo(i){promoIdx=i;renderHero();restartAutoplay();}
+function promoNav(dir){promoIdx=(promoIdx+dir+PROMOS.length)%PROMOS.length;renderHero();restartAutoplay();}
+function restartAutoplay(){clearInterval(promoTimer);promoTimer=setInterval(()=>promoNav(1),7000);}
+
+function renderPromoStrip(){
+  document.getElementById('promoStrip').innerHTML=PROMOS.map(p=>
+    '<div class="ps-card">'+
+      '<span class="ps-tag">'+p.tag+'</span>'+
+      '<p class="ps-ttl">'+p.title+'</p>'+
+      '<p class="ps-sub">'+p.sub+'</p>'+
+      '<button class="ps-btn" onclick="openPromo(\''+p.id+'\')">Ver promoción '+ic('chevR',12)+'</button>'+
+    '</div>'
+  ).join('');
+}
+function openPromo(id){
+  const p=PROMOS.find(x=>x.id===id);
+  if(!p)return;
+  document.getElementById('promoBody').innerHTML=
+    '<span class="promo-modal-tag">'+p.tag+'</span>'+
+    '<h2>'+p.title+'</h2>'+
+    '<p class="modal-sub">'+p.sub+'</p>'+
+    '<div class="promo-code"><span>'+p.code+'</span><button onclick="copyCode(\''+p.code+'\',this)">'+ic('package',13)+' Copiar código</button></div>'+
+    '<p class="promo-terms">'+p.terms+'</p>'+
+    '<button class="eb-btn primary" onclick="closeModal(\'promoOvl\');'+(p.cat?'filterCat(\''+p.cat+'\')':'document.getElementById(\'prodGrid\').scrollIntoView({behavior:\'smooth\'})')+'">Ver productos</button>';
+  openModal('promoOvl');
+}
+function copyCode(code,btn){
+  const done=()=>{const old=btn.innerHTML;btn.innerHTML=ic('check',13)+' Copiado';setTimeout(()=>btn.innerHTML=old,1300);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done).catch(done);}else{done();}
+}
+
+/* ============ CART ============ */
+function cartKey(type,refId){return type+'_'+refId;}
+function addToCart(type,refId,qty){
+  qty=qty||1;
+  const key=cartKey(type,refId);
+  if(!cartItems[key]){
+    let meta;
+    if(type==='product'){
+      const p=PRODS.find(x=>x.id===refId);
+      meta={name:p.nm,price:p.pr,kind:p.kind,col:p.col};
+    }else{
+      const k=KITS[refId];
+      meta={name:k.nm,price:k.pr,kind:'kit',col:k.col};
+    }
+    cartItems[key]={...meta,qty:0,type,refId};
+  }
+  cartItems[key].qty+=qty;
+  updBadge();
+  toast((type==='kit'?'Kit agregado: ':'Agregado: ')+cartItems[key].name);
+  if(type==='product'){
+    const b=document.getElementById('b'+refId);
+    if(b){const old=b.innerHTML;b.classList.add('ok');b.innerHTML=ic('check',14)+' Agregado';setTimeout(()=>{if(b){b.classList.remove('ok');b.innerHTML=old;}},1300);}
+  }
+}
+function changeQty(key,d){
+  if(!cartItems[key])return;
+  cartItems[key].qty+=d;
+  if(cartItems[key].qty<=0)delete cartItems[key];
+  updBadge();renderCartBody();
+}
+function removeItem(key){delete cartItems[key];updBadge();renderCartBody();}
+function cartCount(){return Object.values(cartItems).reduce((s,i)=>s+i.qty,0);}
+function cartTotal(){return Object.values(cartItems).reduce((s,i)=>s+i.qty*i.price,0);}
+function updBadge(){
+  const n=cartCount();
+  const b=document.getElementById('cartBadge');
+  b.style.display=n>0?'flex':'none';
+  b.textContent=n;
+}
+function renderCartBody(){
+  const body=document.getElementById('cartBody');
+  const foot=document.getElementById('cartFoot');
+  const keys=Object.keys(cartItems);
+  if(!keys.length){
+    body.innerHTML='<div class="cart-empty">'+ic('cart',32)+'Tu carrito está vacío.<br>Agregá productos para verlos aquí.</div>';
+    foot.innerHTML='';
+    return;
+  }
+  body.innerHTML=keys.map(key=>{
+    const it=cartItems[key];
+    const hex=it.col?colHex(it.col):NEUTRAL;
+    return '<div class="ci">'+
+      '<div class="ci-img">'+artSVG(it.kind,hex)+'</div>'+
+      '<div class="ci-info">'+
+        '<p class="ci-nm">'+it.name+'</p>'+
+        '<p class="ci-pr">'+fmt(it.price)+' c/u</p>'+
+        '<div class="ci-row">'+
+          '<div class="qty-step"><button onclick="changeQty(\''+key+'\',-1)" aria-label="Restar">'+ic('minus',12)+'</button><span>'+it.qty+'</span><button onclick="changeQty(\''+key+'\',1)" aria-label="Sumar">'+ic('plus',12)+'</button></div>'+
+          '<button class="ci-rm" onclick="removeItem(\''+key+'\')" aria-label="Quitar">'+ic('trash',15)+'</button>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
+  }).join('');
+  const total=cartTotal();
+  const freeShip=total>=15000;
+  foot.innerHTML=
+    '<div class="cart-sumrow"><span>Subtotal</span><span>'+fmt(total)+'</span></div>'+
+    '<div class="cart-sumrow"><span>Envío</span><span>'+(freeShip?'Gratis':'A calcular')+'</span></div>'+
+    '<div class="cart-totrow"><span>Total</span><span>'+fmt(total)+'</span></div>'+
+    (freeShip?'':'<p style="font-size:11px;color:var(--color-text-tertiary);margin-bottom:10px;">Te faltan '+fmt(15000-total)+' para envío gratis.</p>')+
+    '<button class="eb-btn primary" style="margin-top:0;" onclick="checkout()">Finalizar compra</button>';
+}
+function openCart(){renderCartBody();document.getElementById('cartOvl').classList.add('show');document.getElementById('cartDrawer').classList.add('show');document.body.style.overflow='hidden';}
+function closeCart(){document.getElementById('cartDrawer').classList.remove('show');document.getElementById('cartOvl').classList.remove('show');document.body.style.overflow='';}
+function checkout(){
+  if(!cartCount())return;
+  toast('¡Gracias por tu compra! Te contactaremos por email para coordinar el pago y el envío.');
+  cartItems={};
+  updBadge();
+  closeCart();
+}
+
+/* ============ GENERIC MODALS ============ */
+function openModal(id){document.getElementById(id).classList.add('show');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('show');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    ['detailOvl','promoOvl','bookingOvl','infoOvl'].forEach(id=>closeModal(id));
+    closeCart();
+  }
+});
+
+/* ============ BOOKING (ASESORÍA) ============ */
+function openBooking(){
+  const today=new Date().toISOString().split('T')[0];
+  document.getElementById('bookingBody').innerHTML=
+    '<h2>'+'Reservar asesoría de color'+'</h2>'+
+    '<p class="modal-sub">15 minutos, gratis y sin compromiso. Te ayudamos a elegir color y producto para tu proyecto.</p>'+
+    '<form id="bookingForm" onsubmit="submitBooking(event)">'+
+      '<div class="frm-row"><label for="bkName">Nombre</label><input id="bkName" required placeholder="¿Cómo te llamás?"></div>'+
+      '<div class="frm-row"><label for="bkContact">Email o teléfono</label><input id="bkContact" required placeholder="Para coordinar la llamada"></div>'+
+      '<div class="frm-row"><label for="bkProy">Tipo de proyecto</label>'+
+        '<select id="bkProy"><option>Interior</option><option>Exterior</option><option>Metal y rejas</option><option>Madera</option><option>No estoy seguro/a</option></select>'+
+      '</div>'+
+      '<div class="frm-2col">'+
+        '<div class="frm-row"><label for="bkFecha">Día preferido</label><input type="date" id="bkFecha" min="'+today+'" required></div>'+
+        '<div class="frm-row"><label for="bkHora">Franja horaria</label><select id="bkHora"><option>Mañana (9 a 13 hs)</option><option>Tarde (13 a 18 hs)</option><option>Noche (18 a 20 hs)</option></select></div>'+
+      '</div>'+
+      '<button type="submit" class="eb-btn primary">Confirmar reserva</button>'+
+    '</form>';
+  openModal('bookingOvl');
+}
+function submitBooking(e){
+  e.preventDefault();
+  const name=document.getElementById('bkName').value.trim();
+  const fecha=document.getElementById('bkFecha').value;
+  const hora=document.getElementById('bkHora').value;
+  const proy=document.getElementById('bkProy').value;
+  if(!name||!fecha)return;
+  const fechaFmt=new Date(fecha+'T00:00:00').toLocaleDateString('es-AR',{day:'numeric',month:'long'});
+  document.getElementById('bookingBody').innerHTML=
+    '<div class="confirm-box">'+
+      '<div class="confirm-ic">'+ic('check',26)+'</div>'+
+      '<h3>¡Listo, '+name+'!</h3>'+
+      '<p>Reservamos tu asesoría sobre <strong>'+proy.toLowerCase()+'</strong> para el <strong>'+fechaFmt+'</strong>, en el horario de <strong>'+hora.toLowerCase()+'</strong>. Te vamos a contactar para confirmar.</p>'+
+      '<button class="eb-btn" onclick="closeModal(\'bookingOvl\')">Cerrar</button>'+
+    '</div>';
+  toast('Asesoría reservada para el '+fechaFmt);
+}
+
+/* ============ INFO MODALS (envíos / contacto / nosotros) ============ */
+function openInfo(type){
+  let html='';
+  if(type==='envios'){
+    html='<h2>Envíos</h2><p class="modal-sub">Cómo y cuándo te llega tu pedido.</p>'+
+      '<div class="info-row">'+ic('truck',18)+'<div><strong>Envío estándar (24/48 hs):</strong> a todo el país. Gratis en compras desde $15.000.</div></div>'+
+      '<div class="info-row">'+ic('pin',18)+'<div><strong>Retiro en sucursal:</strong> sin cargo, listo en el día para stock disponible.</div></div>'+
+      '<div class="info-row">'+ic('clock',18)+'<div><strong>Productos grandes</strong> (baldes de 20L, escaleras): coordinamos franja horaria por teléfono.</div></div>';
+  }else if(type==='contacto'){
+    html='<h2>Contacto</h2><p class="modal-sub">Estamos para ayudarte con tu proyecto.</p>'+
+      '<div class="info-row">'+ic('phone',16)+'<span>(011) 4555-0190 · WhatsApp (011) 15-4444-7788</span></div>'+
+      '<div class="info-row">'+ic('mail',16)+'<span>hola@ebbas.com.ar</span></div>'+
+      '<div class="info-row">'+ic('pin',16)+'<span>Av. Constituyentes 1840, CABA</span></div>'+
+      '<div class="info-row">'+ic('clock',16)+'<span>Lun a Sáb de 9 a 19 hs</span></div>'+
+      '<form onsubmit="submitContact(event)" style="margin-top:8px;">'+
+        '<div class="frm-row"><label for="ctName">Nombre</label><input id="ctName" required></div>'+
+        '<div class="frm-row"><label for="ctMsg">Mensaje</label><textarea id="ctMsg" required placeholder="Contanos en qué te podemos ayudar"></textarea></div>'+
+        '<button type="submit" class="eb-btn primary">Enviar mensaje</button>'+
+      '</form>';
+  }else if(type==='nosotros'){
+    html='<h2>Nosotros</h2><p class="modal-sub">Pintorería de barrio, con 30 años de oficio.</p>'+
+      '<div class="info-block"><p>Ebbas nació en 1994 como una pinturería de barrio y hoy combina ese mismo trato cercano con envíos a todo el país. Seguimos eligiendo cada marca que vendemos probándola nosotros mismos, antes de subirla a la tienda.</p></div>'+
+      '<div class="info-block"><p>Nuestro equipo de asesores de color responde dudas todos los días: desde combinaciones para un dormitorio hasta qué producto usar en una reja que nunca dejó de oxidarse.</p></div>'+
+      '<div class="info-block"><h4>'+ic('check',14)+' Por qué elegirnos</h4><ul><li>Asesoría de color gratuita, sin compromiso</li><li>Devoluciones sin cargo dentro de los 10 días</li><li>Stock real: lo que ves en la web es lo que hay en el local</li></ul></div>';
+  }
+  document.getElementById('infoBody').innerHTML=html;
+  openModal('infoOvl');
+}
+function submitContact(e){
+  e.preventDefault();
+  const name=document.getElementById('ctName').value.trim();
+  document.getElementById('infoBody').innerHTML=
+    '<div class="confirm-box">'+
+      '<div class="confirm-ic">'+ic('check',26)+'</div>'+
+      '<h3>¡Gracias, '+name+'!</h3>'+
+      '<p>Recibimos tu mensaje. Te respondemos a la brevedad por email o WhatsApp.</p>'+
+      '<button class="eb-btn" onclick="closeModal(\'infoOvl\')">Cerrar</button>'+
+    '</div>';
+  toast('Mensaje enviado correctamente');
+}
+
+/* ============ TOASTS ============ */
+function toast(msg){
+  const wrap=document.getElementById('toastWrap');
+  const el=document.createElement('div');
+  el.className='toast';
+  el.innerHTML=ic('check',14)+'<span>'+msg+'</span>';
+  wrap.appendChild(el);
+  setTimeout(()=>{el.style.opacity='0';el.style.transition='opacity .3s';setTimeout(()=>el.remove(),300);},3200);
+}
+
+/* ============ INIT ============ */
+initIcons();
+initSw();
+renderHero();
+renderPromoStrip();
+renderP(PRODS);
+renderK();
+updBadge();
+restartAutoplay();
+</script>
+</body>
+</html>

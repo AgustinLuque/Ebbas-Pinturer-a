@@ -1,0 +1,115 @@
+2026-06-07T22:10:15.062578-03:00 0x00003bd8 <INFO> SetWindowLong: (hwnd=0x000104e2) Setting GWLP_USERDATA to 0x00000242941f8020
+2026-06-07T22:10:15.062578-03:00 0x000034e4 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF6F98E5F73: (caller: 00007FF6F99D148F) LogHr(1) tid(3bd8) 80070001 Función incorrecta.
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-07T22:10:15.094390-03:00 0x00003bd8 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF6F98E5F73: (caller: 00007FF6F99D148F) LogHr(2) tid(3bd8) 80070001 Función incorrecta.
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-07T22:10:15.110065-03:00 0x00003bd8 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202616.1.20-h5937c
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: Received control channel name: e6cbec3a-c0e0-46fb-bcc7-8517c0bd6160_nm_SlimCore_c
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: Creating control channel: e6cbec3a-c0e0-46fb-bcc7-8517c0bd6160_nm_SlimCore_c
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  IPCChannelFactory: Creating Client Channel: e6cbec3a-c0e0-46fb-bcc7-8517c0bd6160_nm_SlimCore_c
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.e6cbec3a-c0e0-46fb-bcc7-8517c0bd6160_nm_SlimCore_c
+2026-06-07T22:10:15.125802-03:00 0x00003b6c <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-07T22:10:15.125802-03:00 0x00003b64 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <DBG>  MessagePumpWin: Starting message pump
+2026-06-07T22:10:15.125802-03:00 0x00003bd8 <INFO> native_modules::ControlService: Adding new RemotePieOwner: ecefbeea-ce33-4376-8711-70efc7c4a11c_nm_SlimCore_d
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.ecefbeea-ce33-4376-8711-70efc7c4a11c_nm_SlimCore_d
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: ecefbeea-ce33-4376-8711-70efc7c4a11c_nm_SlimCore_d
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-07T22:10:15.133811-03:00 0x00003bd8 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-07T22:10:15.133811-03:00 0x00003b60 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-07T22:10:15.141517-03:00 0x00003bd8 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-07T22:10:15.141517-03:00 0x00003bd8 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-07T22:10:15.141517-03:00 0x00003bd8 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-07T22:10:15.141517-03:00 0x00003bd8 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-07T22:11:03.554607-03:00 0x00003bd8 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x000104e2 wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-06-07T22:11:03.554607-03:00 0x00003bd8 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-06-07T22:12:57.855181-03:00 0x00003d38 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [enabled] [kwrd:0xffffffffffffffff]
+2026-06-07T22:12:58.138326-03:00 0x00003bf4 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [disabled] [kwrd:0x0]
+2026-06-07T22:29:47.120696-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-07T22:29:47.121203-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=30; user_peak=37}
+2026-06-07T22:29:47.121203-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-07T22:29:47.121203-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,006; gdi_peak=3,113; user=1,289; user_peak=1,577}
+2026-06-07T22:30:13.445097-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: operator () Received SetWebClientState LongInactive
+2026-06-07T22:30:13.446601-03:00 0x00003bd8 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF6FA00291F: (caller: 00007FF6F9975844) Exception(1) tid(3bd8) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-07T22:30:13.453707-03:00 0x00003bd8 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:d954f254-c16b-44db-9dcb-674ff810f74a,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":7,"Scenario.Step":"stop","elapsed":1198348,"elapsedSinceProcessStart":1198543,"previousStep":"start","sequence":1,"stepDelta":7,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"AppInfo_ClientState","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:7,elapsed:1198348,elapsedSinceProcessStart:1198543,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:AppInfo_ClientState,previousStep:start,scenarioStartTime:1780871413446,scenarioTimeout:120000,sequence:1,stepDelta:7,telemetryScenarioWebModuleAvailable:0
+2026-06-07T22:30:13.454714-03:00 0x00003bd8 <INFO> native_modules::RemoteRunner: Trimming WebView Memory Usage
+2026-06-07T22:49:49.108050-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-07T22:49:49.108050-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=30; user_peak=37}
+2026-06-07T22:49:49.108050-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-07T22:49:49.108050-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,011; gdi_peak=3,113; user=1,284; user_peak=1,577}
+2026-06-07T23:09:51.146619-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-07T23:09:51.146619-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=30; user_peak=37}
+2026-06-07T23:09:51.146619-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-07T23:09:51.146619-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,016; gdi_peak=3,113; user=1,282; user_peak=1,577}
+2026-06-07T23:10:13.497619-03:00 0x00003bd8 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-07T23:10:13.497619-03:00 0x00003bd8 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-07T23:10:13.498616-03:00 0x00003bd8 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-07T23:29:53.498054-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-07T23:29:53.498054-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-07T23:29:53.498054-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-07T23:29:53.498054-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,013; gdi_peak=3,113; user=1,282; user_peak=1,577}
+2026-06-07T23:49:55.454537-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-07T23:49:55.454537-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-07T23:49:55.454537-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-07T23:49:55.454537-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,013; gdi_peak=3,113; user=1,278; user_peak=1,577}
+2026-06-08T00:09:57.350460-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T00:09:57.350460-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T00:09:57.350460-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T00:09:57.350460-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,008; gdi_peak=3,113; user=1,274; user_peak=1,577}
+2026-06-08T00:10:14.211843-03:00 0x00003bd8 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-08T00:10:14.212895-03:00 0x00003bd8 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T00:10:14.213896-03:00 0x00003bd8 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-08T00:29:59.534759-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T00:29:59.534759-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T00:29:59.534759-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T00:29:59.534759-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,023; gdi_peak=3,113; user=1,286; user_peak=1,577}
+2026-06-08T00:50:01.583317-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T00:50:01.583317-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T00:50:01.583317-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T00:50:01.583317-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,023; gdi_peak=3,113; user=1,287; user_peak=1,577}
+2026-06-08T01:10:03.384883-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T01:10:03.384883-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T01:10:03.384883-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T01:10:03.384883-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,085; gdi_peak=3,115; user=1,317; user_peak=1,577}
+2026-06-08T01:10:15.650121-03:00 0x00003bd8 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-08T01:10:15.650121-03:00 0x00003bd8 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T01:10:15.651317-03:00 0x00003bd8 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-08T01:30:05.252999-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T01:30:05.252999-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T01:30:05.252999-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T01:30:05.252999-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,095; gdi_peak=3,115; user=1,310; user_peak=1,577}
+2026-06-08T01:50:06.957302-03:00 0x00003b68 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-08T01:50:06.957645-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-08T01:50:06.957645-03:00 0x00003b68 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-08T01:50:06.957645-03:00 0x00003b68 <INFO> win::GuiResources: GuiResources{gdi=3,285; gdi_peak=4,116; user=1,417; user_peak=1,758}
+2026-06-08T02:01:11.429356-03:00 0x00003bd8 <DBG>  native_modules::RemoteRunner: operator () Received quit reason SystemTray
+2026-06-08T02:01:11.429356-03:00 0x00003bd8 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF6FA00291F: (caller: 00007FF6F9975844) Exception(2) tid(3bd8) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-08T02:01:11.433140-03:00 0x00003bd8 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:5ba60c4e-0481-4569-9676-975872764e7e,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenari

@@ -1,0 +1,56 @@
+2026-06-15T02:18:51.404021-03:00 0x000039d4 <INFO> SetWindowLong: (hwnd=0x00010496) Setting GWLP_USERDATA to 0x0000025f3e1e7b50
+2026-06-15T02:18:51.404021-03:00 0x000039f8 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-15T02:18:51.440652-03:00 0x000039d4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-15T02:18:51.445178-03:00 0x000039d4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF78D06D593: (caller: 00007FF78D15654F) LogHr(1) tid(39d4) 80070001 Función incorrecta.
+2026-06-15T02:18:51.445178-03:00 0x000039d4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-15T02:18:51.451474-03:00 0x000039d4 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-15T02:18:51.451474-03:00 0x000039d4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-15T02:18:51.451474-03:00 0x000039d4 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF78D06D593: (caller: 00007FF78D15654F) LogHr(2) tid(39d4) 80070001 Función incorrecta.
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-15T02:18:51.467325-03:00 0x000039d4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202618.1.5-h05813
+2026-06-15T02:18:51.475146-03:00 0x000039d4 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-15T02:18:51.483046-03:00 0x00003a5c <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: Received control channel name: 72939768-f79e-4d33-8e44-54d73ad7f796_nm_SlimCore_c
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: Creating control channel: 72939768-f79e-4d33-8e44-54d73ad7f796_nm_SlimCore_c
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  IPCChannelFactory: Creating Client Channel: 72939768-f79e-4d33-8e44-54d73ad7f796_nm_SlimCore_c
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.72939768-f79e-4d33-8e44-54d73ad7f796_nm_SlimCore_c
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-15T02:18:51.483046-03:00 0x00003a64 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  MessagePumpWin: Starting message pump
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 13ee07fa-72de-4ba2-a253-44ff6ef53770_nm_SlimCore_d
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.13ee07fa-72de-4ba2-a253-44ff6ef53770_nm_SlimCore_d
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 13ee07fa-72de-4ba2-a253-44ff6ef53770_nm_SlimCore_d
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-15T02:18:51.483046-03:00 0x000039d4 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-15T02:18:51.483046-03:00 0x00003a6c <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-15T02:18:51.529985-03:00 0x000039d4 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-15T02:18:51.529985-03:00 0x000039d4 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-15T02:18:51.529985-03:00 0x000039d4 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-15T02:18:51.529985-03:00 0x000039d4 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-15T02:29:45.409720-03:00 0x000039d4 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00010496 wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-06-15T02:29:45.409720-03:00 0x000039d4 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-06-15T02:29:54.286733-03:00 0x000039d4 <DBG>  native_modules::RemoteRunner: operator () Received quit reason SystemTray
+2026-06-15T02:29:54.286733-03:00 0x000039d4 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF78D81A16F: (caller: 00007FF78D0FA764) Exception(1) tid(39d4) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-15T02:29:54.286733-03:00 0x000039d4 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:eaffa2d3-fbd5-4c73-a96d-ac04a3e77414,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":662837,"elapsedSinceProcessStart":662961,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"QuitInitiatedReason","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:662837,elapsedSinceProcessStart:662961,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:QuitInitiatedReason,previousStep:start,scenarioStartTime:1781490594290,scenarioTimeout:

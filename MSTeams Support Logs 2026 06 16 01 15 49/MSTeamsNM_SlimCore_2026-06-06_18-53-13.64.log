@@ -1,0 +1,80 @@
+2026-06-06T21:53:13.830599-03:00 0x00003c78 <INFO> SetWindowLong: (hwnd=0x000104ea) Setting GWLP_USERDATA to 0x000001d9351e5780
+2026-06-06T21:53:13.830599-03:00 0x00003c9c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-06T21:53:13.878800-03:00 0x00003c78 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-06T21:53:13.878800-03:00 0x00003c78 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF7C81D5F73: (caller: 00007FF7C82C148F) LogHr(1) tid(3c78) 80070001 Función incorrecta.
+2026-06-06T21:53:13.878800-03:00 0x00003c78 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-06T21:53:13.878800-03:00 0x00003c78 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-06T21:53:13.894805-03:00 0x00003c78 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-06T21:53:13.894805-03:00 0x00003c78 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF7C81D5F73: (caller: 00007FF7C82C148F) LogHr(2) tid(3c78) 80070001 Función incorrecta.
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202616.1.20-h5937c
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: Received control channel name: 589c7e69-d387-4621-8fbd-8af41aa6096a_nm_SlimCore_c
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: Creating control channel: 589c7e69-d387-4621-8fbd-8af41aa6096a_nm_SlimCore_c
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  IPCChannelFactory: Creating Client Channel: 589c7e69-d387-4621-8fbd-8af41aa6096a_nm_SlimCore_c
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.589c7e69-d387-4621-8fbd-8af41aa6096a_nm_SlimCore_c
+2026-06-06T21:53:13.910495-03:00 0x00003d00 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-06T21:53:13.910495-03:00 0x00003d08 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  MessagePumpWin: Starting message pump
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 26ab7c84-7024-45e5-b361-6e711275973a_nm_SlimCore_d
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.26ab7c84-7024-45e5-b361-6e711275973a_nm_SlimCore_d
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 26ab7c84-7024-45e5-b361-6e711275973a_nm_SlimCore_d
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-06T21:53:13.910495-03:00 0x00003c78 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-06T21:53:13.910495-03:00 0x00003d10 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-06T21:53:13.947441-03:00 0x00003c78 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-06T21:53:13.947441-03:00 0x00003c78 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-06T21:53:13.947441-03:00 0x00003c78 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-06T21:53:13.947441-03:00 0x00003c78 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-06T21:53:58.966015-03:00 0x00003c78 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x000104ea wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-06-06T21:53:58.966015-03:00 0x00003c78 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-06-06T22:12:40.374784-03:00 0x00003d04 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-06T22:12:40.374784-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-06T22:12:40.374784-03:00 0x00003d04 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-06T22:12:40.374784-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=3,796; gdi_peak=3,828; user=1,623; user_peak=1,696}
+2026-06-06T22:13:12.206974-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: operator () Received SetWebClientState LongInactive
+2026-06-06T22:13:12.206974-03:00 0x00003c78 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF7C88F291F: (caller: 00007FF7C8265844) Exception(1) tid(3c78) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-06T22:13:12.206974-03:00 0x00003c78 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:4374cb37-f6e7-4bdc-a2c3-573c1464816e,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":1198313,"elapsedSinceProcessStart":1198502,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"AppInfo_ClientState","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:1198313,elapsedSinceProcessStart:1198502,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:AppInfo_ClientState,previousStep:start,scenarioStartTime:1780783992207,scenarioTimeout:120000,sequence:1,stepDelta:0,telemetryScenarioWebModuleAvailable:0
+2026-06-06T22:13:12.206974-03:00 0x00003c78 <INFO> native_modules::RemoteRunner: Trimming WebView Memory Usage
+2026-06-06T22:32:42.386134-03:00 0x00003d04 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-06T22:32:42.386134-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-06T22:32:42.386134-03:00 0x00003d04 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-06T22:32:42.386134-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=3,834; gdi_peak=3,866; user=1,627; user_peak=1,696}
+2026-06-06T22:52:44.293849-03:00 0x00003d04 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-06T22:52:44.293849-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=37}
+2026-06-06T22:52:44.293849-03:00 0x00003d04 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-06T22:52:44.293849-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=3,927; gdi_peak=3,955; user=1,721; user_peak=1,768}
+2026-06-06T22:53:12.349891-03:00 0x00003c78 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-06-06T22:53:12.349891-03:00 0x00003c78 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-06T22:53:12.349891-03:00 0x00003c78 <DBG>  EcsSettings: Virtualization= agents=TeamsBuilds,TeamsWebview2 audience=general cloud=life country=AR cpuarch=x64 desktopVersion=26120.3106.4722.3411 environment=life mtmaCount=1 osplatform=windows osversion=10.0.26200 teamslocale=es-mx teamsring=general 
+2026-06-06T23:12:46.281038-03:00 0x00003d04 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-06T23:12:46.281038-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=33; user_peak=37}
+2026-06-06T23:12:46.281038-03:00 0x00003d04 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-06T23:12:46.281038-03:00 0x00003d04 <INFO> win::GuiResources: GuiResources{gdi=3,780; gdi_peak=4,024; user=1,683; user_peak=1,810}
+2026-06-06T23:27:10.071804-03:00 0x00003c78 <DBG>  native_modules::RemoteRunner: operator () Received quit reason SystemTray
+2026-06-06T23:27:10.071804-03:00 0x00003c78 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF7C88F291F: (caller: 00007FF7C8265844) Exception(2) tid(3c78) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-06T23:27:10.071804-03:00 0x00003c78 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:1b05741b-3c80-456d-bf53-453749e01c3f,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":5636178,"elapsedSinceProcessStart":5636367,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"QuitInitiatedReason","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:5636178,elapsedSinceProcessStart:5636367,eventpdclevel:2,exceptionFile:crash_metadata.cpp:16,exceptionType:wil::ResultException,hresult:0x8007007a,metadata:QuitInitiatedReason,previousStep:start,scenarioStartTime:1780788430072,scenarioTimeout:120000,sequence:1,stepDelta:0,telemetryScenarioWebModuleAvailable:0
+2026-06-06T23:27:

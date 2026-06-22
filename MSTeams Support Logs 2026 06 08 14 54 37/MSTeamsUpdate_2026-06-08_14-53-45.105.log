@@ -1,0 +1,36 @@
+2026-06-08T17:53:45.185960-03:00 0x0000385c <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-08T17:53:45.272733-03:00 0x00002f88 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:45.277125-03:00 0x00002f88 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF7800CD023: (caller: 00007FF77FFC012F) LogHr(1) tid(2f88) 80070001 Función incorrecta.
+2026-06-08T17:53:45.277125-03:00 0x00002f88 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:45.291462-03:00 0x00002f88 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-08T17:53:45.293461-03:00 0x00002f88 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:45.294462-03:00 0x00002f88 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-08T17:53:45.345944-03:00 0x00002f88 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-08T17:53:45.347944-03:00 0x00002f88 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teamsupdate.exe!00007FF7800CD023: (caller: 00007FF77FFC012F) LogHr(2) tid(2f88) 80070001 Función incorrecta.
+2026-06-08T17:53:45.347944-03:00 0x00002f88 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-08T17:53:45.349944-03:00 0x00002f88 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-08T17:53:45.350944-03:00 0x00002f88 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-08T17:53:45.350944-03:00 0x00002f88 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-08T17:53:45.370460-03:00 0x00002f88 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-08T17:53:45.370460-03:00 0x00002f88 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-08T17:53:45.371461-03:00 0x00002f88 <INFO> EcsFetchCompletion: Ecs settings are already up to date
+2026-06-08T17:53:45.375601-03:00 0x00002f88 <INFO> UpdaterMain: Wait for ECS check result:0
+2026-06-08T17:53:45.375601-03:00 0x00002f88 <DIAG> UpdaterMain: Fetched Ecs settings: BuildType = 
+2026-06-08T17:53:45.375601-03:00 0x00002f88 <INFO> UpdaterMain: Trigger: EnsureTmaAtStartup
+2026-06-08T17:53:45.375601-03:00 0x00002f88 <INFO> UpdaterMain: Ensuring TMA installation.
+2026-06-08T17:53:45.382627-03:00 0x00002f88 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: Default logger teardown took 1,078ms, result: 0
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: Total duration: 1,078ms
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: Default logger: 1,078ms
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> LogManager1ds: ===============================
+2026-06-08T17:53:46.460786-03:00 0x00002f88 <INFO> TelemetryService: Telemetry service stopped
+2026-06-08T17:53:46.462792-03:00 0x00002f88 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: Default logger teardown took 2ms, result: 0
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: Total duration: 2ms
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: Default logger: 2ms
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> LogManager1ds: ===============================
+2026-06-08T17:53:46.468184-03:00 0x00002f88 <INFO> TelemetryService: Telemetry service stopped

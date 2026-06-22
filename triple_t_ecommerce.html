@@ -1,0 +1,344 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tt-black:#0D0D0D;--tt-white:#F5F5F5;--tt-yellow:#FFE500;--tt-gray:#2A2A2A;--tt-mid:#444;--tt-light:#888}
+body{font-family:'Inter',sans-serif;background:var(--tt-black);color:var(--tt-white);font-size:14px}
+.bebas{font-family:'Bebas Neue',sans-serif;letter-spacing:1px}
+nav{background:var(--tt-black);border-bottom:1px solid #222;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:52px;position:sticky;top:0;z-index:100}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--tt-yellow);letter-spacing:3px}
+.nav-links{display:flex;gap:1.5rem;font-size:13px;font-weight:500;color:#aaa}
+.nav-links span{cursor:pointer;transition:color .2s}
+.nav-links span:hover{color:var(--tt-yellow)}
+.nav-actions{display:flex;gap:12px;align-items:center}
+.nav-icon{background:none;border:none;color:#ccc;cursor:pointer;font-size:18px;display:flex;align-items:center}
+.badge{background:var(--tt-yellow);color:var(--tt-black);font-size:10px;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-left:-8px;margin-top:-10px}
+.hero{background:var(--tt-gray);padding:3rem 1.5rem 2rem;position:relative;overflow:hidden;min-height:320px;display:flex;flex-direction:column;justify-content:center}
+.hero-bg{position:absolute;right:-20px;top:50%;transform:translateY(-50%);font-family:'Bebas Neue',sans-serif;font-size:200px;color:#1a1a1a;line-height:1;pointer-events:none;user-select:none}
+.hero-tag{background:var(--tt-yellow);color:var(--tt-black);font-size:11px;font-weight:700;padding:3px 10px;border-radius:2px;display:inline-block;margin-bottom:1rem;text-transform:uppercase}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:1;color:var(--tt-white);position:relative;z-index:1}
+.hero h1 span{color:var(--tt-yellow)}
+.hero-sub{color:#aaa;margin:12px 0 1.5rem;font-size:14px;position:relative;z-index:1}
+.hero-btns{display:flex;gap:12px;position:relative;z-index:1}
+.btn-primary{background:var(--tt-yellow);color:var(--tt-black);border:none;padding:10px 22px;font-weight:700;font-size:13px;cursor:pointer;letter-spacing:.5px;border-radius:2px;transition:opacity .2s}
+.btn-primary:hover{opacity:.85}
+.btn-outline{background:none;border:1px solid #555;color:var(--tt-white);padding:10px 22px;font-weight:600;font-size:13px;cursor:pointer;border-radius:2px;transition:border-color .2s}
+.btn-outline:hover{border-color:var(--tt-yellow);color:var(--tt-yellow)}
+.promos{display:flex;gap:8px;padding:8px 1.5rem;background:#111;overflow-x:auto;scrollbar-width:none}
+.promos::-webkit-scrollbar{display:none}
+.promo-pill{background:#1a1a1a;border:1px solid #333;color:#ccc;font-size:12px;padding:5px 14px;border-radius:20px;white-space:nowrap;cursor:pointer;transition:all .2s;flex-shrink:0}
+.promo-pill:hover,.promo-pill.active{background:var(--tt-yellow);color:var(--tt-black);border-color:var(--tt-yellow);font-weight:700}
+.section{padding:2rem 1.5rem}
+.section-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.25rem}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--tt-white)}
+.section-link{font-size:12px;color:var(--tt-yellow);cursor:pointer;font-weight:600}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.25rem}
+.filter-btn{background:#1a1a1a;border:1px solid #333;color:#aaa;font-size:12px;padding:5px 12px;border-radius:2px;cursor:pointer;transition:all .15s}
+.filter-btn:hover,.filter-btn.active{background:var(--tt-yellow);color:var(--tt-black);border-color:var(--tt-yellow);font-weight:600}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.card{background:#1a1a1a;border-radius:4px;overflow:hidden;cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:56px;position:relative;overflow:hidden}
+.card-badge{position:absolute;top:8px;left:8px;background:var(--tt-yellow);color:var(--tt-black);font-size:10px;font-weight:700;padding:2px 7px;border-radius:2px}
+.card-body{padding:10px}
+.card-name{font-weight:600;font-size:13px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-cat{font-size:11px;color:var(--tt-light);margin-bottom:6px}
+.card-price{display:flex;align-items:center;gap:8px}
+.price-new{color:var(--tt-yellow);font-weight:700;font-size:14px}
+.price-old{color:#555;font-size:11px;text-decoration:line-through}
+.card-add{width:100%;margin-top:8px;background:var(--tt-gray);border:none;color:var(--tt-white);padding:6px;font-size:11px;font-weight:600;cursor:pointer;border-radius:2px;letter-spacing:.5px;transition:background .2s}
+.card-add:hover{background:var(--tt-yellow);color:var(--tt-black)}
+.conjuntos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.conjunto{border-radius:4px;overflow:hidden;position:relative;cursor:pointer;background:#1a1a1a;min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.conjunto-emoji{font-size:52px;margin-bottom:8px}
+.conjunto-label{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--tt-white);z-index:1}
+.conjunto-price{font-size:12px;color:var(--tt-yellow);font-weight:600;margin-top:4px}
+.conjunto-badge{position:absolute;top:10px;right:10px;background:#FFE500;color:#0D0D0D;font-size:10px;font-weight:700;padding:3px 8px;border-radius:2px}
+.info-strip{background:var(--tt-gray);display:grid;grid-template-columns:repeat(3,1fr);gap:1px}
+.info-item{padding:1rem;text-align:center;background:#111}
+.info-icon{font-size:22px;margin-bottom:6px;display:block;color:var(--tt-yellow)}
+.info-title{font-weight:600;font-size:12px;margin-bottom:2px}
+.info-sub{font-size:11px;color:var(--tt-light)}
+.horarios{background:#111;border-radius:4px;padding:1rem;margin-top:1rem}
+.horario-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #222;font-size:13px}
+.horario-row:last-child{border:none}
+.horario-dia{color:#aaa}
+.horario-hora{color:var(--tt-white);font-weight:500}
+.map-placeholder{background:#1a1a1a;border-radius:4px;height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin-top:1rem;border:1px solid #2a2a2a;cursor:pointer}
+.map-icon{font-size:32px}
+.map-dir{font-size:12px;color:#aaa;text-align:center;padding:0 1rem}
+.map-link{font-size:12px;color:var(--tt-yellow);font-weight:600}
+.novedades-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.novedad{background:#1a1a1a;border-radius:4px;padding:.75rem;display:flex;gap:10px;align-items:center;cursor:pointer;transition:background .2s}
+.novedad:hover{background:#222}
+.novedad-emoji{font-size:28px}
+.novedad-text{flex:1}
+.novedad-name{font-size:13px;font-weight:600;margin-bottom:2px}
+.novedad-date{font-size:11px;color:var(--tt-light)}
+.novedad-new{background:var(--tt-yellow);color:var(--tt-black);font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;margin-left:6px}
+.cart-toast{position:fixed;bottom:1.5rem;right:1.5rem;background:var(--tt-yellow);color:var(--tt-black);padding:10px 18px;border-radius:4px;font-weight:700;font-size:13px;display:none;z-index:200;animation:fadeUp .3s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+footer{background:#111;border-top:1px solid #222;padding:1.5rem;text-align:center}
+.footer-logo{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--tt-yellow);letter-spacing:3px;margin-bottom:6px}
+.footer-sub{font-size:12px;color:#555}
+.sep{height:1px;background:#222;margin:0 1.5rem}
+</style>
+
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Triple T — Tienda de ropa urbana y casual en Resistencia, Chaco</h2>
+
+<nav>
+  <div class="nav-logo">TRIPLE T</div>
+  <div class="nav-links">
+    <span>Remeras</span>
+    <span>Jeans</span>
+    <span>Camperas</span>
+    <span>Accesorios</span>
+    <span>Novedades</span>
+  </div>
+  <div class="nav-actions">
+    <button class="nav-icon" aria-label="Buscar"><i class="ti ti-search"></i></button>
+    <button class="nav-icon" aria-label="Usuario"><i class="ti ti-user"></i></button>
+    <button class="nav-icon" aria-label="Carrito" style="position:relative" onclick="toggleCart()">
+      <i class="ti ti-shopping-bag"></i>
+      <span class="badge" id="cart-count">0</span>
+    </button>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-bg">TTT</div>
+  <div class="hero-tag">🔥 Temporada Otoño-Invierno</div>
+  <h1 class="bebas">VESTITE<br><span>SIN FILTROS</span></h1>
+  <p class="hero-sub">Estilo urbano. Precios reales. Ropa para todos los días.</p>
+  <div class="hero-btns">
+    <button class="btn-primary" onclick="scrollTo('#productos')">Ver colección</button>
+    <button class="btn-outline" onclick="scrollTo('#conjuntos')">Conjuntos armados</button>
+  </div>
+</div>
+
+<div class="promos">
+  <div class="promo-pill">🏷️ Envío gratis +$20.000</div>
+  <div class="promo-pill active">⚡ 2x1 en remeras</div>
+  <div class="promo-pill">🎽 Conjuntos -30%</div>
+  <div class="promo-pill">💳 3 cuotas sin interés</div>
+  <div class="promo-pill">🆕 Nuevos jeans llegaron</div>
+  <div class="promo-pill">🧢 Accesorios desde $4.000</div>
+</div>
+
+<div class="section" id="productos">
+  <div class="section-header">
+    <span class="section-title bebas">PRODUCTOS</span>
+    <span class="section-link">Ver todo →</span>
+  </div>
+
+  <div class="filters" id="size-filters">
+    <span style="font-size:12px;color:#666;align-self:center;margin-right:4px">TALLE:</span>
+    <button class="filter-btn active" onclick="setFilter('size',this)">Todos</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">XS</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">S</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">M</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">L</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">XL</button>
+    <button class="filter-btn" onclick="setFilter('size',this)">XXL</button>
+  </div>
+
+  <div class="filters" id="color-filters">
+    <span style="font-size:12px;color:#666;align-self:center;margin-right:4px">COLOR:</span>
+    <button class="filter-btn active" onclick="setFilter('color',this)">Todos</button>
+    <button class="filter-btn" onclick="setFilter('color',this)">⚫ Negro</button>
+    <button class="filter-btn" onclick="setFilter('color',this)">⚪ Blanco</button>
+    <button class="filter-btn" onclick="setFilter('color',this)">🔵 Azul</button>
+    <button class="filter-btn" onclick="setFilter('color',this)">🟤 Marrón</button>
+    <button class="filter-btn" onclick="setFilter('color',this)">🔴 Rojo</button>
+  </div>
+
+  <div class="filters" id="price-filters">
+    <span style="font-size:12px;color:#666;align-self:center;margin-right:4px">PRECIO:</span>
+    <button class="filter-btn active" onclick="setFilter('price',this)">Todos</button>
+    <button class="filter-btn" onclick="setFilter('price',this)">Hasta $10.000</button>
+    <button class="filter-btn" onclick="setFilter('price',this)">$10k – $20k</button>
+    <button class="filter-btn" onclick="setFilter('price',this)">Más de $20k</button>
+  </div>
+
+  <div class="products" id="product-grid"></div>
+</div>
+
+<div class="sep"></div>
+
+<div class="section" id="conjuntos">
+  <div class="section-header">
+    <span class="section-title bebas">CONJUNTOS ARMADOS</span>
+    <span class="section-link">Ver todos →</span>
+  </div>
+  <div class="conjuntos">
+    <div class="conjunto" onclick="addToCart('Conjunto Street')">
+      <div class="conjunto-badge">-30%</div>
+      <div class="conjunto-emoji">👕👖</div>
+      <div class="conjunto-label bebas">LOOK STREET</div>
+      <div class="conjunto-price">$18.500</div>
+    </div>
+    <div class="conjunto" onclick="addToCart('Conjunto Oversize')">
+      <div class="conjunto-badge">NUEVO</div>
+      <div class="conjunto-emoji">🧥👟</div>
+      <div class="conjunto-label bebas">OVERSIZE FIT</div>
+      <div class="conjunto-price">$22.000</div>
+    </div>
+    <div class="conjunto" onclick="addToCart('Conjunto Casual')">
+      <div class="conjunto-emoji">👔🩳</div>
+      <div class="conjunto-label bebas">CASUAL FRESCO</div>
+      <div class="conjunto-price">$15.000</div>
+    </div>
+    <div class="conjunto" onclick="addToCart('Conjunto Invierno')">
+      <div class="conjunto-badge">⚡ PROMO</div>
+      <div class="conjunto-emoji">🧤🧣</div>
+      <div class="conjunto-label bebas">PACK INVIERNO</div>
+      <div class="conjunto-price">$26.000</div>
+    </div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<div class="info-strip">
+  <div class="info-item">
+    <span class="info-icon"><i class="ti ti-truck-delivery" aria-hidden="true"></i></span>
+    <div class="info-title">Envío gratis</div>
+    <div class="info-sub">Pedidos +$20.000</div>
+  </div>
+  <div class="info-item">
+    <span class="info-icon"><i class="ti ti-refresh" aria-hidden="true"></i></span>
+    <div class="info-title">Cambios fáciles</div>
+    <div class="info-sub">Hasta 30 días</div>
+  </div>
+  <div class="info-item">
+    <span class="info-icon"><i class="ti ti-lock" aria-hidden="true"></i></span>
+    <div class="info-title">Pago seguro</div>
+    <div class="info-sub">Mercado Pago</div>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<div class="section">
+  <div class="section-header">
+    <span class="section-title bebas">📍 DÓNDE ESTAMOS</span>
+  </div>
+  <div class="horarios">
+    <div class="horario-row"><span class="horario-dia">Lunes – Viernes</span><span class="horario-hora">10:00 – 20:00</span></div>
+    <div class="horario-row"><span class="horario-dia">Sábados</span><span class="horario-hora">10:00 – 18:00</span></div>
+    <div class="horario-row"><span class="horario-dia">Domingos</span><span class="horario-hora">Cerrado</span></div>
+  </div>
+  <div class="map-placeholder" onclick="openLink('https://maps.google.com/?q=UTN+FRRe+Resistencia+Chaco')">
+    <span class="map-icon">🗺️</span>
+    <span style="font-size:13px;font-weight:600">UTN FRRe – Resistencia, Chaco</span>
+    <span class="map-dir">French 414, H3500 Resistencia, Chaco</span>
+    <span class="map-link">Abrir en Google Maps →</span>
+  </div>
+</div>
+
+<div class="sep"></div>
+
+<div class="section">
+  <div class="section-header">
+    <span class="section-title bebas">🆕 NOVEDADES</span>
+    <span class="section-link">Ver todo →</span>
+  </div>
+  <div class="novedades-grid">
+    <div class="novedad">
+      <div class="novedad-emoji">👟</div>
+      <div class="novedad-text">
+        <div class="novedad-name">Zapatillas chunky<span class="novedad-new">NEW</span></div>
+        <div class="novedad-date">Llegaron esta semana</div>
+      </div>
+    </div>
+    <div class="novedad">
+      <div class="novedad-emoji">🧥</div>
+      <div class="novedad-text">
+        <div class="novedad-name">Camperas cargo</div>
+        <div class="novedad-date">Colección Invierno 2026</div>
+      </div>
+    </div>
+    <div class="novedad">
+      <div class="novedad-emoji">🎒</div>
+      <div class="novedad-text">
+        <div class="novedad-name">Riñoneras urbanas<span class="novedad-new">NEW</span></div>
+        <div class="novedad-date">Stock limitado</div>
+      </div>
+    </div>
+    <div class="novedad">
+      <div class="novedad-emoji">🕶️</div>
+      <div class="novedad-text">
+        <div class="novedad-name">Lentes oversize</div>
+        <div class="novedad-date">Temporada Otoño</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">TRIPLE T</div>
+  <div class="footer-sub">© 2026 Triple T — Ropa urbana y casual — Resistencia, Chaco</div>
+</footer>
+
+<div class="cart-toast" id="cart-toast">✓ Agregado al carrito</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+
+<script>
+const products=[
+  {name:"Remera Básica",cat:"Remera",emoji:"👕",price:8500,old:12000,badge:"2x1"},
+  {name:"Jean Clásico",cat:"Jean",emoji:"👖",price:16000,old:22000,badge:"OFERTA"},
+  {name:"Campera Cargo",cat:"Campera",emoji:"🧥",price:24000,old:null,badge:"NUEVO"},
+  {name:"Remera Oversize",cat:"Remera",emoji:"👕",price:9500,old:13000,badge:null},
+  {name:"Jean Rasgado",cat:"Jean",emoji:"👖",price:18500,old:null,badge:"NUEVO"},
+  {name:"Gorra Urbana",cat:"Accesorio",emoji:"🧢",price:5500,old:7000,badge:null},
+  {name:"Riñonera",cat:"Accesorio",emoji:"🎒",price:6000,old:null,badge:"NEW"},
+  {name:"Campera Polar",cat:"Campera",emoji:"🧤",price:21000,old:28000,badge:"-25%"},
+];
+
+let cartCount=0;
+
+function renderProducts(list){
+  const g=document.getElementById('product-grid');
+  g.innerHTML=list.map(p=>`
+    <div class="card">
+      <div class="card-img" style="background:#222">${p.emoji}${p.badge?`<div class="card-badge">${p.badge}</div>`:''}
+      </div>
+      <div class="card-body">
+        <div class="card-name">${p.name}</div>
+        <div class="card-cat">${p.cat}</div>
+        <div class="card-price">
+          <span class="price-new">$${p.price.toLocaleString()}</span>
+          ${p.old?`<span class="price-old">$${p.old.toLocaleString()}</span>`:''}
+        </div>
+        <button class="card-add" onclick="addToCart('${p.name}')">+ AGREGAR</button>
+      </div>
+    </div>`).join('');
+}
+
+function addToCart(name){
+  cartCount++;
+  document.getElementById('cart-count').textContent=cartCount;
+  const t=document.getElementById('cart-toast');
+  t.style.display='block';
+  clearTimeout(window._tt);
+  window._tt=setTimeout(()=>{t.style.display='none'},2000);
+}
+
+function toggleCart(){
+  sendPrompt(`Tengo ${cartCount} producto(s) en mi carrito de Triple T. ¿Podés mostrarme el resumen?`);
+}
+
+function setFilter(type,el){
+  const parent=el.parentElement;
+  parent.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function scrollTo(id){
+  const el=document.querySelector(id);
+  if(el)el.scrollIntoView({behavior:'smooth'});
+}
+
+renderProducts(products);
+</script>

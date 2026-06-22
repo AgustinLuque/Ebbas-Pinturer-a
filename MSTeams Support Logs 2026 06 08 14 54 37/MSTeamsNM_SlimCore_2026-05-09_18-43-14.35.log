@@ -1,0 +1,61 @@
+2026-05-09T21:43:14.120643-03:00 0x00003c98 <INFO> SetWindowLong: (hwnd=0x000104de) Setting GWLP_USERDATA to 0x0000017c9b1e93f0
+2026-05-09T21:43:14.120643-03:00 0x00003cbc <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-05-09T21:43:14.158212-03:00 0x00003c98 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-09T21:43:14.164626-03:00 0x00003c98 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-05-09T21:43:14.164626-03:00 0x00003c98 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-09T21:43:14.164626-03:00 0x00003c98 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-05-09T21:43:14.179471-03:00 0x00003c98 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-09T21:43:14.181477-03:00 0x00003c98 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-05-09T21:43:14.181477-03:00 0x00003c98 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-05-09T21:43:14.181477-03:00 0x00003c98 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-09T21:43:14.185489-03:00 0x00003c98 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-05-09T21:43:14.185489-03:00 0x00003c98 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <INFO> settings::AppSettings: Main window state before restart value: 256
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202612.1.22-h1a313
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:bb13fef3-b5db-44a8-aa3a-0465bab96abd,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":24,"elapsedSinceProcessStart":200,"previousStep":"start","sequence":1,"stepDelta":0}],Scenario.StepsEx:[{"error":"empty_value_received","metadata":"Vdi_Mode","value":""}],delta:0,elapsed:24,elapsedSinceProcessStart:200,error:empty_value_received,eventpdclevel:2,metadata:Vdi_Mode,previousStep:start,scenarioStartTime:1778362994189,scenarioTimeout:120000,sequence:1,stepDelta:0,value:
+2026-05-09T21:43:14.187495-03:00 0x00003c98 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: Received control channel name: 1a5952ce-39d4-4bb7-bc05-507f45e25f4e_nm_SlimCore_c
+2026-05-09T21:43:14.189501-03:00 0x00003d24 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: Creating control channel: 1a5952ce-39d4-4bb7-bc05-507f45e25f4e_nm_SlimCore_c
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  IPCChannelFactory: Creating Client Channel: 1a5952ce-39d4-4bb7-bc05-507f45e25f4e_nm_SlimCore_c
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.1a5952ce-39d4-4bb7-bc05-507f45e25f4e_nm_SlimCore_c
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> native_modules::RemoteRunner: StartModule
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-05-09T21:43:14.189501-03:00 0x00003d2c <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  MessagePumpWin: Starting message pump
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 272dac86-a526-474a-b21c-ce0237c98e3b_nm_SlimCore_d
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.272dac86-a526-474a-b21c-ce0237c98e3b_nm_SlimCore_d
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 272dac86-a526-474a-b21c-ce0237c98e3b_nm_SlimCore_d
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-05-09T21:43:14.189501-03:00 0x00003c98 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-05-09T21:43:14.189501-03:00 0x00003d34 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-05-09T21:43:14.199235-03:00 0x00003c98 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-05-09T21:43:14.199235-03:00 0x00003c98 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-05-09T21:43:14.199235-03:00 0x00003c98 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-05-09T21:43:14.199235-03:00 0x00003c98 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-05-09T21:56:06.786605-03:00 0x00003c98 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x000104de wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-05-09T21:56:06.788614-03:00 0x00003c98 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-05-09T21:58:29.401194-03:00 0x00002ec0 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [enabled] [kwrd:0xffffffffffffffff]
+2026-05-09T21:58:29.657062-03:00 0x00002ec0 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [disabled] [kwrd:0x0]
+2026-05-09T22:02:40.118143-03:00 0x00003d28 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-09T22:02:40.118143-03:00 0x00003d28 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=33; user_peak=38}
+2026-05-09T22:02:40.118143-03:00 0x00003d28 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-09T22:02:40.118143-03:00 0x00003d28 <INFO> win::GuiResources: GuiResources{gdi=2,509; gdi_peak=2,989; user=1,265; user_peak=1,403}
+2026-05-09T22:22:40.965619-03:00 0x00003d28 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-09T22:22:40.965619-03:00 0x00003d28 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=32; user_peak=38}
+2026-05-09T22:22:40.965619-03:00 0x00003d28 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-09T22:22:40.965619-03:00 0x00003d28 <INFO> win::GuiResources: GuiResources{gdi=2,408; gdi_peak=2,989; user=1,103; user_peak=1,412}
+2026-05-09T22:42:42.5

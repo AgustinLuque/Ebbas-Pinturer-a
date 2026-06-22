@@ -1,0 +1,64 @@
+2026-06-04T12:31:21.688779-03:00 0x000041f4 <INFO> SetWindowLong: (hwnd=0x000204dc) Setting GWLP_USERDATA to 0x00000202451e79b0
+2026-06-04T12:31:21.691805-03:00 0x00004218 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-04T12:31:21.713368-03:00 0x000041f4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-04T12:31:21.713368-03:00 0x000041f4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF640A95F73: (caller: 00007FF640B8148F) LogHr(1) tid(41f4) 80070001 Función incorrecta.
+2026-06-04T12:31:21.713368-03:00 0x000041f4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-04T12:31:21.729768-03:00 0x000041f4 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-04T12:31:21.729768-03:00 0x000041f4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-04T12:31:21.729768-03:00 0x000041f4 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-04T12:31:21.751042-03:00 0x000041f4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-04T12:31:21.753049-03:00 0x000041f4 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF640A95F73: (caller: 00007FF640B8148F) LogHr(2) tid(41f4) 80070001 Función incorrecta.
+2026-06-04T12:31:21.753049-03:00 0x000041f4 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-04T12:31:21.755055-03:00 0x000041f4 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-04T12:31:21.755055-03:00 0x000041f4 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-04T12:31:21.755055-03:00 0x000041f4 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-04T12:31:21.758067-03:00 0x000041f4 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-04T12:31:21.758067-03:00 0x000041f4 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-04T12:31:21.760072-03:00 0x000041f4 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-04T12:31:21.760072-03:00 0x000041f4 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-04T12:31:21.760072-03:00 0x000041f4 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-04T12:31:21.760072-03:00 0x000041f4 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-04T12:31:21.762077-03:00 0x000041f4 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202616.1.20-h5937c
+2026-06-04T12:31:21.762077-03:00 0x000041f4 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-04T12:31:21.762077-03:00 0x000041f4 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-04T12:31:21.762077-03:00 0x000041f4 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-04T12:31:21.763237-03:00 0x0000427c <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: Received control channel name: 51abd0ac-ec65-4557-88f8-04576abd4dc2_nm_SlimCore_c
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: Creating control channel: 51abd0ac-ec65-4557-88f8-04576abd4dc2_nm_SlimCore_c
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <DBG>  IPCChannelFactory: Creating Client Channel: 51abd0ac-ec65-4557-88f8-04576abd4dc2_nm_SlimCore_c
+2026-06-04T12:31:21.763237-03:00 0x000041f4 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.51abd0ac-ec65-4557-88f8-04576abd4dc2_nm_SlimCore_c
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-04T12:31:21.763575-03:00 0x00004284 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <DBG>  MessagePumpWin: Starting message pump
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 761885ab-9122-44b0-884b-f184c5e9eead_nm_SlimCore_d
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.761885ab-9122-44b0-884b-f184c5e9eead_nm_SlimCore_d
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 761885ab-9122-44b0-884b-f184c5e9eead_nm_SlimCore_d
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-04T12:31:21.763575-03:00 0x000041f4 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-04T12:31:21.763575-03:00 0x0000428c <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-04T12:31:21.780269-03:00 0x000041f4 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-04T12:31:21.780269-03:00 0x000041f4 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-04T12:31:21.780269-03:00 0x000041f4 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-04T12:31:21.780269-03:00 0x000041f4 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-04T12:50:37.714587-03:00 0x00004280 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-04T12:50:37.714587-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=32; user_peak=37}
+2026-06-04T12:50:37.714587-03:00 0x00004280 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-04T12:50:37.714587-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2,939; gdi_peak=2,992; user=1,221; user_peak=1,389}
+2026-06-04T13:10:40.504515-03:00 0x00004280 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-04T13:10:40.504515-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=32; user_peak=37}
+2026-06-04T13:10:40.504515-03:00 0x00004280 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-04T13:10:40.504515-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2,944; gdi_peak=2,995; user=1,228; user_peak=1,389}
+2026-06-04T13:30:43.774508-03:00 0x00004280 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-04T13:30:43.774508-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2; gdi_peak=4; user=32; user_peak=37}
+2026-06-04T13:30:43.774508-03:00 0x00004280 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-04T13:30:43.774508-03:00 0x00004280 <INFO> win::GuiResources: GuiResources{gdi=2,975; gdi_peak=3,023; user=1,340; user_peak=1,389}
+2026-06-04T13:47:56.727022-03:00 0x000041f4 <INFO> EcsSettings: OnECSClientEventInternal: ECS Cl

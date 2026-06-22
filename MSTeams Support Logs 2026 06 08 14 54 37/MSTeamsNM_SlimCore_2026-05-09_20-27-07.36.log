@@ -1,0 +1,60 @@
+2026-05-09T23:27:07.391691-03:00 0x00003794 <INFO> SetWindowLong: (hwnd=0x00020464) Setting GWLP_USERDATA to 0x000001e4e11ea9b0
+2026-05-09T23:27:07.391691-03:00 0x000012f0 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-05-09T23:27:07.429641-03:00 0x00003794 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-09T23:27:07.435645-03:00 0x00003794 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-05-09T23:27:07.437647-03:00 0x00003794 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-09T23:27:07.437647-03:00 0x00003794 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-05-09T23:27:07.453158-03:00 0x00003794 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-05-09T23:27:07.453158-03:00 0x00003794 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-05-09T23:27:07.454900-03:00 0x00003794 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-05-09T23:27:07.454900-03:00 0x00003794 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-05-09T23:27:07.456902-03:00 0x00003794 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-05-09T23:27:07.456902-03:00 0x00003794 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-05-09T23:27:07.458904-03:00 0x00003794 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-05-09T23:27:07.458904-03:00 0x00003794 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-05-09T23:27:07.460905-03:00 0x00003794 <INFO> settings::AppSettings: Main window state before restart value: 256
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202612.1.22-h1a313
+2026-05-09T23:27:07.460905-03:00 0x00003794 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:34974c23-7b12-4225-9d7c-634d2e56c186,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":24,"elapsedSinceProcessStart":202,"previousStep":"start","sequence":1,"stepDelta":0}],Scenario.StepsEx:[{"error":"empty_value_received","metadata":"Vdi_Mode","value":""}],delta:0,elapsed:24,elapsedSinceProcessStart:202,error:empty_value_received,eventpdclevel:2,metadata:Vdi_Mode,previousStep:start,scenarioStartTime:1778369227461,scenarioTimeout:120000,sequence:1,stepDelta:0,value:
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: Received control channel name: 07d630eb-35d5-4581-bbcd-35c212b6f559_nm_SlimCore_c
+2026-05-09T23:27:07.460905-03:00 0x00003818 <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: Creating control channel: 07d630eb-35d5-4581-bbcd-35c212b6f559_nm_SlimCore_c
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  IPCChannelFactory: Creating Client Channel: 07d630eb-35d5-4581-bbcd-35c212b6f559_nm_SlimCore_c
+2026-05-09T23:27:07.460905-03:00 0x00003794 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.07d630eb-35d5-4581-bbcd-35c212b6f559_nm_SlimCore_c
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-05-09T23:27:07.460905-03:00 0x00003794 <INFO> native_modules::RemoteRunner: StartModule
+2026-05-09T23:27:07.460905-03:00 0x00003820 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-05-09T23:27:07.460905-03:00 0x00003794 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-05-09T23:27:07.460905-03:00 0x00003794 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-05-09T23:27:07.460905-03:00 0x00003794 <DBG>  MessagePumpWin: Starting message pump
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 8e87a4f9-0705-46af-aa51-7b30e084fd40_nm_SlimCore_d
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.8e87a4f9-0705-46af-aa51-7b30e084fd40_nm_SlimCore_d
+2026-05-09T23:27:07.462907-03:00 0x00003794 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 8e87a4f9-0705-46af-aa51-7b30e084fd40_nm_SlimCore_d
+2026-05-09T23:27:07.462907-03:00 0x00003794 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-05-09T23:27:07.462907-03:00 0x00003794 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-05-09T23:27:07.462907-03:00 0x00003828 <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-05-09T23:27:07.484406-03:00 0x00003794 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-05-09T23:27:07.484406-03:00 0x00003794 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-05-09T23:27:07.484406-03:00 0x00003794 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-05-09T23:27:07.484406-03:00 0x00003794 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-05-09T23:28:13.911015-03:00 0x00003794 <INFO> SystemLockedObserver: WM_WTSSESSION_CHANGE hwnd=0x00020464 wparam=0x0000000000000008 lparam=0x0000000000000001
+2026-05-09T23:28:13.911015-03:00 0x00003794 <INFO> SystemLockedObserver: System lock state changed: unlocked
+2026-05-09T23:29:51.643230-03:00 0x000038b4 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [enabled] [kwrd:0xffffffffffffffff]
+2026-05-09T23:29:52.407531-03:00 0x000038b4 <INFO> TeamsEtwProvider: TeamsEtwProvider::Callback - ETW [disabled] [kwrd:0x0]
+2026-05-09T23:46:39.492108-03:00 0x0000381c <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-05-09T23:46:39.492108-03:00 0x0000381c <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=3; user=33; user_peak=39}
+2026-05-09T23:46:39.492108-03:00 0x0000381c <INFO> win::GuiResources: Getting global GUI resource counts
+2026-05-09T23:46:39.492108-03:00 0x0000381c <INFO> win::GuiResources: GuiResources{gdi=2,813; gdi_peak=2,938; user=1,170; user_peak=1,413}
+2026-05-09T23:47:05.765621-03:00 0x00003794 <DBG>  native_modules::RemoteRunner: operator () Received SetWebClientState LongInactive
+2026-05-09T23:47:05.767127-03:00 0x00003794 <INFO> native_modules::RemoteRunner: Trimming WebView Memory Usage
+2026-05-09T23:52:02.473231-03:00 0x00003794 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: true
+2026-05-09T23:52:02.473231-03:00 0x00003794 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/late

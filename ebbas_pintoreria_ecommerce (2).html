@@ -1,0 +1,297 @@
+
+<h2 class="sr-only">Ebbas Pintorería — demo interactivo de tienda en línea con filtros por color, superficie y precio</h2>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}
+.eb-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:0.5px solid var(--color-border-tertiary);}
+.eb-logo{font-size:20px;font-weight:500;display:flex;align-items:center;gap:7px;color:var(--color-text-primary);}
+.eb-dot{width:9px;height:9px;border-radius:50%;background:#C43A09;display:inline-block;flex-shrink:0;}
+.eb-srch{display:flex;align-items:center;gap:7px;border:0.5px solid var(--color-border-secondary);border-radius:20px;padding:5px 14px;background:var(--color-background-secondary);flex:1;max-width:240px;}
+.eb-srch input{border:none;background:transparent;outline:none;font-size:13px;width:100%;color:var(--color-text-primary);}
+.eb-cart-btn{cursor:pointer;display:flex;align-items:center;gap:6px;background:none;border:none;color:var(--color-text-secondary);font-size:13px;}
+.cart-pill{background:#C43A09;color:white;font-size:10px;border-radius:10px;padding:1px 7px;font-weight:500;}
+
+.eb-hero{background:var(--color-background-secondary);padding:22px 20px;}
+.eb-hero-inner{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.promo-pill{background:#C43A09;color:white;font-size:11px;font-weight:500;padding:3px 10px;border-radius:4px;display:inline-block;margin-bottom:9px;}
+.hero-ttl{font-size:22px;font-weight:500;line-height:1.3;color:var(--color-text-primary);margin-bottom:6px;}
+.hero-sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:13px;}
+.hero-chips{display:grid;grid-template-columns:1fr 1fr;gap:4px;flex-shrink:0;}
+.hero-chip{width:46px;height:42px;border-radius:7px;}
+
+.eb-fil{padding:13px 20px;border-bottom:0.5px solid var(--color-border-tertiary);}
+.fil-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px;}
+.fil-row:last-child{margin-bottom:0;}
+.fil-lbl{font-size:12px;color:var(--color-text-secondary);display:flex;align-items:center;gap:4px;}
+.swatches{display:flex;gap:6px;flex-wrap:wrap;}
+.sw{width:22px;height:22px;border-radius:50%;cursor:pointer;border:1.5px solid transparent;transition:border-color .1s;flex-shrink:0;}
+.sw.on{border-color:var(--color-border-primary);}
+.eb-sel{font-size:13px;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:5px 10px;background:var(--color-background-primary);color:var(--color-text-primary);}
+.pr-row{display:flex;align-items:center;gap:8px;}
+.pr-lbl{font-size:13px;font-weight:500;min-width:68px;color:var(--color-text-primary);}
+
+.sec-head{display:flex;justify-content:space-between;align-items:center;padding:14px 20px 4px;}
+.sec-ttl{font-size:16px;font-weight:500;color:var(--color-text-primary);}
+.see-all{font-size:12px;color:#C43A09;background:none;border:none;cursor:pointer;}
+.eb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px;padding:10px 20px 20px;}
+.pc{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;background:var(--color-background-primary);}
+.pc-img{height:100px;display:flex;align-items:center;justify-content:center;}
+.pc-body{padding:10px;}
+.disc-tag{font-size:10px;font-weight:500;padding:2px 6px;border-radius:3px;background:#FEF3C0;color:#92610A;display:inline-block;margin-bottom:4px;}
+.pc-nm{font-size:13px;font-weight:500;margin-bottom:2px;color:var(--color-text-primary);}
+.pc-br{font-size:11px;color:var(--color-text-secondary);margin-bottom:5px;}
+.pc-pr{font-size:15px;font-weight:500;color:var(--color-text-primary);}
+.pc-old{font-size:11px;color:var(--color-text-tertiary);text-decoration:line-through;margin-bottom:2px;}
+.eb-btn{width:100%;margin-top:8px;background:transparent;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:6px;font-size:12px;cursor:pointer;color:var(--color-text-primary);}
+.eb-btn:hover{background:var(--color-background-secondary);}
+.eb-btn.ok{background:#1D9E75;color:white;border-color:#1D9E75;}
+.no-res{grid-column:1/-1;text-align:center;padding:32px 0;color:var(--color-text-secondary);font-size:14px;}
+
+.kits-wrap{background:var(--color-background-secondary);padding:16px 20px 20px;}
+.kits-sub{font-size:12px;color:var(--color-text-secondary);margin-top:2px;}
+.kits-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:10px;margin-top:12px;}
+.kc{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:14px;}
+.kc-stripe{height:4px;border-radius:2px;margin-bottom:10px;}
+.kc-badge{font-size:10px;color:#0F6E56;background:#E1F5EE;padding:2px 6px;border-radius:3px;display:inline-block;margin-bottom:7px;}
+.kc-nm{font-size:14px;font-weight:500;margin-bottom:4px;color:var(--color-text-primary);}
+.kc-items{font-size:12px;color:var(--color-text-secondary);margin-bottom:7px;line-height:1.5;}
+.kc-pr{font-size:17px;font-weight:500;color:var(--color-text-primary);margin-bottom:3px;}
+.kc-sav{font-size:11px;color:#0F6E56;margin-bottom:10px;}
+
+.consult{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px;border-top:0.5px solid var(--color-border-tertiary);flex-wrap:wrap;}
+.consult-t h3{font-size:15px;font-weight:500;margin-bottom:4px;color:var(--color-text-primary);}
+.consult-t p{font-size:13px;color:var(--color-text-secondary);}
+.btn-res{border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);padding:9px 16px;font-size:13px;cursor:pointer;background:transparent;color:var(--color-text-primary);white-space:nowrap;}
+.btn-res:hover{background:var(--color-background-secondary);}
+
+.eb-foot{border-top:0.5px solid var(--color-border-tertiary);padding:13px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--color-background-secondary);}
+.foot-logo{font-size:15px;font-weight:500;color:var(--color-text-primary);}
+.foot-links{display:flex;gap:14px;}
+.foot-lnk{font-size:12px;color:var(--color-text-secondary);text-decoration:none;}
+.foot-url{font-size:11px;color:var(--color-text-tertiary);}
+</style>
+
+<nav class="eb-nav">
+  <div class="eb-logo"><span class="eb-dot" aria-hidden="true"></span>Ebbas</div>
+  <div class="eb-srch">
+    <i class="ti ti-search" style="font-size:13px;color:var(--color-text-secondary);" aria-hidden="true"></i>
+    <input type="text" placeholder="Buscar pinturas, rodillos..." aria-label="Buscar productos">
+  </div>
+  <button class="eb-cart-btn" onclick="openCart()" aria-label="Ver carrito">
+    <i class="ti ti-shopping-cart" style="font-size:20px;" aria-hidden="true"></i>
+    <span class="cart-pill" id="cartBadge" style="display:none;" aria-live="polite">0</span>
+  </button>
+</nav>
+
+<div class="eb-hero">
+  <div class="eb-hero-inner">
+    <div style="flex:1;min-width:180px;">
+      <span class="promo-pill">Promo Invierno</span>
+      <p class="hero-ttl">20% OFF en todos los esmaltes</p>
+      <p class="hero-sub">Renovar tu hogar nunca fue tan fácil. Enviamos en 24 hs a todo el país.</p>
+      <button class="eb-btn" style="width:auto;padding:8px 18px;font-size:13px;" onclick="filterCat('esmalte')">Ver esmaltes <i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+    </div>
+    <div class="hero-chips" aria-hidden="true">
+      <div class="hero-chip" style="background:#2B4C8C;"></div>
+      <div class="hero-chip" style="background:#C43A09;"></div>
+      <div class="hero-chip" style="background:#1D9E75;"></div>
+      <div class="hero-chip" style="background:#E8B800;"></div>
+    </div>
+  </div>
+</div>
+
+<div class="eb-fil">
+  <div class="fil-row">
+    <span class="fil-lbl"><i class="ti ti-palette" style="font-size:12px;" aria-hidden="true"></i> Color:</span>
+    <div class="swatches" id="swatchWrap" role="group" aria-label="Filtrar por color"></div>
+  </div>
+  <div class="fil-row">
+    <span class="fil-lbl"><i class="ti ti-layers" style="font-size:12px;" aria-hidden="true"></i> Superficie:</span>
+    <select class="eb-sel" id="surfSel" onchange="applyFil()" aria-label="Superficie">
+      <option value="">Todas</option>
+      <option value="metal">Metal</option>
+      <option value="madera">Madera</option>
+      <option value="mamposteria">Mampostería</option>
+      <option value="plastico">Plástico</option>
+      <option value="exterior">Exterior</option>
+    </select>
+    <span class="fil-lbl" style="margin-left:6px;"><i class="ti ti-currency-dollar" style="font-size:12px;" aria-hidden="true"></i> Precio máx.:</span>
+    <div class="pr-row">
+      <input type="range" min="500" max="8000" step="500" value="8000" id="priceR" oninput="updatePr()" aria-label="Precio máximo" style="width:90px;">
+      <span class="pr-lbl" id="priceV" aria-live="polite">$8.000</span>
+    </div>
+    <select class="eb-sel" id="catSel" onchange="applyFil()" aria-label="Categoría">
+      <option value="">Categoría</option>
+      <option value="pintura">Pintura</option>
+      <option value="esmalte">Esmalte</option>
+      <option value="herramienta">Herramienta</option>
+      <option value="aerosol">Aerosol</option>
+    </select>
+  </div>
+</div>
+
+<div class="sec-head">
+  <span class="sec-ttl">Productos destacados</span>
+  <button class="see-all" onclick="clearFil()">Ver todos</button>
+</div>
+<div id="prodGrid" class="eb-grid"></div>
+
+<div class="kits-wrap">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+    <div>
+      <p class="sec-ttl"><i class="ti ti-package" style="font-size:16px;vertical-align:-2px;margin-right:5px;" aria-hidden="true"></i>Kits listos para pintar</p>
+      <p class="kits-sub">Todo lo que necesitás en un solo combo. Sin vueltas.</p>
+    </div>
+  </div>
+  <div class="kits-grid" id="kitsGrid"></div>
+</div>
+
+<div class="consult">
+  <div class="consult-t">
+    <h3><i class="ti ti-message-circle" style="font-size:16px;vertical-align:-2px;margin-right:5px;" aria-hidden="true"></i>¿No sabés qué color elegir?</h3>
+    <p>Reservá una asesoría gratuita de 15 min con un experto en color. Sin compromiso.</p>
+  </div>
+  <button class="btn-res" onclick="sendPrompt('Quiero reservar una asesoría de color gratuita en Ebbas')">
+    <i class="ti ti-calendar" style="font-size:13px;margin-right:5px;" aria-hidden="true"></i>Reservar asesoría ↗
+  </button>
+</div>
+
+<div class="eb-foot">
+  <span class="foot-logo"><span style="color:#C43A09;">●</span> Ebbas</span>
+  <div class="foot-links">
+    <a class="foot-lnk" href="#">Envíos</a>
+    <a class="foot-lnk" href="#">Contacto</a>
+    <a class="foot-lnk" href="#">Nosotros</a>
+  </div>
+  <span class="foot-url">www.ebbas.com.ar</span>
+</div>
+
+<script>
+const PRODS=[
+  {id:1,nm:"Esmalte Sintético Azul",br:"Alba",pr:2890,old:3612,cat:"esmalte",col:"azul",sup:"metal",bg:"#2B4C8C",ic:"ti-droplet",dc:20},
+  {id:2,nm:"Látex Interior Blanco",br:"Sherwin-Williams",pr:3450,old:null,cat:"pintura",col:"blanco",sup:"mamposteria",bg:"#C8CACC",ic:"ti-paint",dc:0},
+  {id:3,nm:"Aerosol Rojo Fuego 400ml",br:"Anker",pr:1290,old:null,cat:"aerosol",col:"rojo",sup:"plastico",bg:"#B02020",ic:"ti-box",dc:0},
+  {id:4,nm:"Esmalte Marfil Brillante",br:"Loxon",pr:2650,old:3312,cat:"esmalte",col:"marfil",sup:"madera",bg:"#C8A870",ic:"ti-droplet",dc:20},
+  {id:5,nm:"Rodillo Antigoteo 23cm",br:"Mako",pr:890,old:null,cat:"herramienta",col:null,sup:null,bg:"#888780",ic:"ti-cylinder",dc:0},
+  {id:6,nm:"Esmalte Verde Jardín",br:"Alba",pr:2750,old:3437,cat:"esmalte",col:"verde",sup:"exterior",bg:"#1D9E75",ic:"ti-droplet",dc:20},
+  {id:7,nm:"Pincel Plano N°20",br:"Mako",pr:490,old:null,cat:"herramienta",col:null,sup:null,bg:"#B4B2A9",ic:"ti-pencil",dc:0},
+  {id:8,nm:"Látex Exterior Gris",br:"Sherwin-Williams",pr:4190,old:null,cat:"pintura",col:"gris",sup:"exterior",bg:"#5F5E5A",ic:"ti-paint",dc:0},
+];
+const KITS=[
+  {nm:"Kit Habitación Completo",it:"Látex 4L + Rodillo + Bandeja + Cinta",pr:5490,sav:890,col:"#2B4C8C"},
+  {nm:"Kit Rejas y Metal",it:"Esmalte antióxido 1L + Pincel N°20 + Lija",pr:3290,sav:490,col:"#888780"},
+  {nm:"Kit Exterior Express",it:"Látex exterior 4L + Rodillo + Bandeja",pr:6190,sav:1100,col:"#1D9E75"},
+];
+const COLS=[
+  {id:"todos",lbl:"Todos",hex:"#D0D0D0"},
+  {id:"blanco",lbl:"Blanco",hex:"#F5F5F5"},
+  {id:"marfil",lbl:"Marfil",hex:"#C8A870"},
+  {id:"rojo",lbl:"Rojo",hex:"#B02020"},
+  {id:"azul",lbl:"Azul",hex:"#2B4C8C"},
+  {id:"verde",lbl:"Verde",hex:"#1D9E75"},
+  {id:"amarillo",lbl:"Amarillo",hex:"#E8B800"},
+  {id:"gris",lbl:"Gris",hex:"#7F8C8D"},
+  {id:"negro",lbl:"Negro",hex:"#222222"},
+];
+let cart=0,selCol="todos";
+
+function initSw(){
+  document.getElementById('swatchWrap').innerHTML=COLS.map(c=>`
+    <div class="sw${c.id==='todos'?' on':''}" style="background:${c.hex};${c.id==='blanco'?'border-color:var(--color-border-secondary);':''}"
+      data-cid="${c.id}" title="${c.lbl}" onclick="pickCol('${c.id}',this)"
+      role="radio" aria-checked="${c.id==='todos'}" aria-label="${c.lbl}"></div>
+  `).join('');
+}
+
+function pickCol(cid,el){
+  selCol=cid;
+  document.querySelectorAll('.sw').forEach(d=>{d.classList.remove('on');d.setAttribute('aria-checked','false');if(d.getAttribute('data-cid')==='blanco')d.style.borderColor='var(--color-border-secondary)';else d.style.borderColor='transparent';});
+  el.classList.add('on');el.style.borderColor='var(--color-border-primary)';el.setAttribute('aria-checked','true');
+  applyFil();
+}
+
+function updatePr(){
+  const v=parseInt(document.getElementById('priceR').value);
+  document.getElementById('priceV').textContent='$'+v.toLocaleString('es-AR');
+  applyFil();
+}
+
+function applyFil(){
+  const mp=parseInt(document.getElementById('priceR').value);
+  const sf=document.getElementById('surfSel').value;
+  const ct=document.getElementById('catSel').value;
+  const res=PRODS.filter(p=>{
+    if(p.pr>mp)return false;
+    if(sf&&p.sup!==sf)return false;
+    if(ct&&p.cat!==ct)return false;
+    if(selCol!=='todos'&&p.col!==selCol)return false;
+    return true;
+  });
+  renderP(res);
+}
+
+function filterCat(c){document.getElementById('catSel').value=c;applyFil();}
+
+function clearFil(){
+  selCol='todos';
+  document.getElementById('surfSel').value='';
+  document.getElementById('catSel').value='';
+  document.getElementById('priceR').value=8000;
+  document.getElementById('priceV').textContent='$8.000';
+  document.querySelectorAll('.sw').forEach(d=>{
+    d.classList.remove('on');d.setAttribute('aria-checked','false');
+    if(d.getAttribute('data-cid')==='todos'){d.classList.add('on');d.style.borderColor='var(--color-border-primary)';d.setAttribute('aria-checked','true');}
+    else if(d.getAttribute('data-cid')==='blanco')d.style.borderColor='var(--color-border-secondary)';
+    else d.style.borderColor='transparent';
+  });
+  renderP(PRODS);
+}
+
+function renderP(list){
+  const g=document.getElementById('prodGrid');
+  if(!list.length){
+    g.innerHTML='<div class="no-res"><i class="ti ti-mood-empty" style="font-size:28px;display:block;margin-bottom:8px;" aria-hidden="true"></i>Sin resultados para ese filtro.<br><button class="see-all" onclick="clearFil()" style="margin-top:8px;font-size:13px;">Limpiar filtros</button></div>';
+    return;
+  }
+  g.innerHTML=list.map(p=>`
+    <div class="pc">
+      <div class="pc-img" style="background:${p.bg};"><i class="ti ${p.ic}" style="font-size:28px;color:rgba(255,255,255,0.85);" aria-hidden="true"></i></div>
+      <div class="pc-body">
+        ${p.dc?`<span class="disc-tag">-${p.dc}% OFF</span><br>`:''}
+        <p class="pc-nm">${p.nm}</p>
+        <p class="pc-br">${p.br}</p>
+        <p class="pc-pr">$${p.pr.toLocaleString('es-AR')}</p>
+        ${p.old?`<p class="pc-old">$${p.old.toLocaleString('es-AR')}</p>`:''}
+        <button class="eb-btn" id="b${p.id}" onclick="addC(${p.id})"><i class="ti ti-shopping-cart-plus" aria-hidden="true"></i> Agregar</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderK(){
+  document.getElementById('kitsGrid').innerHTML=KITS.map((k,i)=>`
+    <div class="kc">
+      <div class="kc-stripe" style="background:${k.col};"></div>
+      <span class="kc-badge">KIT COMBO</span>
+      <p class="kc-nm">${k.nm}</p>
+      <p class="kc-items">${k.it}</p>
+      <p class="kc-pr">$${k.pr.toLocaleString('es-AR')}</p>
+      <p class="kc-sav"><i class="ti ti-discount" style="font-size:11px;" aria-hidden="true"></i> Ahorrás $${k.sav.toLocaleString('es-AR')}</p>
+      <button class="eb-btn" onclick="addKC(${i})"><i class="ti ti-shopping-cart-plus" aria-hidden="true"></i> Agregar kit</button>
+    </div>
+  `).join('');
+}
+
+function addC(id){
+  cart++;updBadge();
+  const b=document.getElementById('b'+id);
+  b.classList.add('ok');b.innerHTML='<i class="ti ti-check" aria-hidden="true"></i> Agregado';
+  setTimeout(()=>{b.classList.remove('ok');b.innerHTML='<i class="ti ti-shopping-cart-plus" aria-hidden="true"></i> Agregar';},1500);
+}
+function addKC(){cart++;updBadge();}
+function updBadge(){const b=document.getElementById('cartBadge');b.style.display='inline';b.textContent=cart;}
+function openCart(){sendPrompt('Ver mi carrito de compras en Ebbas ('+cart+' producto'+(cart!==1?'s':')'));}
+
+initSw();renderP(PRODS);renderK();
+</script>

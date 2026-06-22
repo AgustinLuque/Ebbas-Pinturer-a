@@ -1,0 +1,16 @@
+2026-06-07T14:10:43.595033-03:00 0x00003f7c <INFO> wWinMain: Starting process_type: ''
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> UnlockLimitedAccessFeatures: UnlockLimitedAccessFeatures: Taskbar feature available without token
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> UnlockLimitedAccessFeatures: UnlockLimitedAccessFeatures: Limited access feature, status = Available
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> AppVersion: Current desktopAppVersion: 26120.3106.4722.3411
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> AppVersion: Previous session desktopAppVersion: 26120.3106.4722.3411
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Pipe name: \\.\pipe\LOCAL\S-1-5-5-0-379329-Teams-Tfw-instance-pipe
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Creating instance mutex
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: App instance mutex: opened (since it already exists)!
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Creating server mutex
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Server mutex: opened (since it already exists)!
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Mutex aquired...
+2026-06-07T14:10:43.599166-03:00 0x00003f7c <INFO> boot::SingleInstanceService: Another instance detected: Notifying running instance
+2026-06-07T14:10:43.600163-03:00 0x00003f7c <INFO> base::PipeClient: Sending message to server: {"cmd_line":"msteams:system-initiated","start_time":1780841443512,"shared_files":[]}
+2026-06-07T14:10:43.600163-03:00 0x00003f7c <INFO> base::PipeClient: Message sent to server
+2026-06-07T14:10:43.600163-03:00 0x00003f7c <INFO> boot::SingleInstanceService: NotifyExistingInstance - DONE
+2026-06-07T14:10:43.600163-03:00 0x00003f7c <INFO> boot::SingleInstanceService: ~SingleInstanceServiceWin

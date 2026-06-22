@@ -1,0 +1,58 @@
+2026-06-12T10:43:02.209418-03:00 0x00003af0 <INFO> SetWindowLong: (hwnd=0x000203be) Setting GWLP_USERDATA to 0x000001f24d1e6730
+2026-06-12T10:43:02.209418-03:00 0x00003b14 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-06-12T10:43:02.238966-03:00 0x00003af0 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-12T10:43:02.238966-03:00 0x00003af0 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF7806AD593: (caller: 00007FF78079654F) LogHr(1) tid(3af0) 80070001 Función incorrecta.
+2026-06-12T10:43:02.238966-03:00 0x00003af0 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-12T10:43:02.254681-03:00 0x00003af0 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-06-12T10:43:02.254681-03:00 0x00003af0 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-12T10:43:02.254681-03:00 0x00003af0 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-06-12T10:43:02.270520-03:00 0x00003af0 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-06-12T10:43:02.270520-03:00 0x00003af0 <ERR>  WIL: D:\a\_work\1\s\src\base\device_info_win.cpp(265)\ms-teams.exe!00007FF7806AD593: (caller: 00007FF78079654F) LogHr(2) tid(3af0) 80070001 Función incorrecta.
+2026-06-12T10:43:02.270520-03:00 0x00003af0 <ERR>  GetEntraDeviceId: Failed to get Entra device ID, falling back to HW device ID
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> EcsSettings: OnECSClientEventInternal: ECS Client Event received: 0, configUpdateFromECS: false
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> LogInfrastructure: Setting minimum severity: Debug
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> LogInfrastructure: Setting log auto flush: false
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> settings::AppSettings: Main window state before restart value: 3
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  NativeModuleMain: NativeModuleMain Registering crash handler for: SlimCore
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  NativeModuleMain: NativeModuleMain registering user ring and tenantID general slimcore version: 202618.1.5-h05813
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  GetDeviceId: Using persisted DeviceId from registry
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::BoostAsioService: Starting BoostAsio Service IO Thread
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  Watchdog: Watchdog Starting for: context: NativeModulesinterval: 5 seconds timeout: 5 seconds gui resource interval: 1,200 seconds
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: RemoteRunner::Start
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: Parsing command line.
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: Received module name: SlimCore
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: Received control channel name: fbf96d45-4fc4-46d9-990e-ab757f6a18fc_nm_SlimCore_c
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: Creating control channel: fbf96d45-4fc4-46d9-990e-ab757f6a18fc_nm_SlimCore_c
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  IPCChannelFactory: Creating Client Channel: fbf96d45-4fc4-46d9-990e-ab757f6a18fc_nm_SlimCore_c
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.fbf96d45-4fc4-46d9-990e-ab757f6a18fc_nm_SlimCore_c
+2026-06-12T10:43:02.272490-03:00 0x00003b7c <DBG>  native_modules::BoostAsioService: Waiting for events on IO thread
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: Start Control Channel Created
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> native_modules::RemoteRunner: StartModule
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> native_modules::RemoteRunner: Creating module: SlimCore
+2026-06-12T10:43:02.272490-03:00 0x00003b84 <INFO> native_modules::ControlChannelImpl: Control Channel Received OnConnectStatus :Connected
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> native_modules::NativeModuleManager: Creating native module SlimCore
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  MessagePumpWin: Starting message pump
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> native_modules::ControlService: Adding new RemotePieOwner: 80137513-76d3-40b6-9cda-c2999e279af6_nm_SlimCore_d
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> NamedPipeWin: Creating Client Pipe: \\.\pipe\LOCAL\maglev.80137513-76d3-40b6-9cda-c2999e279af6_nm_SlimCore_d
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemotePieOwner: Named Pipe Client created: 80137513-76d3-40b6-9cda-c2999e279af6_nm_SlimCore_d
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <DBG>  native_modules::RemotePieOwner: Native bridge created
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> SlimCoreModule: AddToPie with bridge_id_: SlimCore_bridge_1
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> SlimCoreModule: AddToPie add slimcore module with bridge_id_: SlimCore_bridge_1
+2026-06-12T10:43:02.272490-03:00 0x00003b8c <DBG>  msft::teams::NativeBridge: NativeBridge Received OnConnectStatus Connected
+2026-06-12T10:43:02.272490-03:00 0x00003af0 <INFO> SlimCoreModule: Using per-profile application root. Root path suffix set to sc-tfl
+2026-06-12T10:43:02.302525-03:00 0x00003af0 <INFO> SlimCoreModule::RemoteSlimCoreHostServices: OnAddToPie SlimCore_bridge_1
+2026-06-12T10:43:02.302525-03:00 0x00003af0 <WARN> SlimCoreModule: InjectSlimCoreWV2Js 'script_injector' does not exist : IsOutofProc: true
+2026-06-12T10:43:02.302525-03:00 0x00003af0 <INFO> native_modules::RemotePieOwner: Adding module to pie: SlimCore done
+2026-06-12T10:43:02.302525-03:00 0x00003af0 <DBG>  native_modules::ControlBridge: New Template Responding RemoteMessage for type: 0
+2026-06-12T11:02:29.168194-03:00 0x00003b80 <INFO> win::GuiResources: Getting GUI resource counts for current process
+2026-06-12T11:02:29.168194-03:00 0x00003b80 <INFO> win::GuiResources: GuiResources{gdi=0; gdi_peak=4; user=32; user_peak=39}
+2026-06-12T11:02:29.168194-03:00 0x00003b80 <INFO> win::GuiResources: Getting global GUI resource counts
+2026-06-12T11:02:29.168194-03:00 0x00003b80 <INFO> win::GuiResources: GuiResources{gdi=5,513; gdi_peak=6,104; user=1,763; user_peak=1,959}
+2026-06-12T11:02:59.278326-03:00 0x00003af0 <DBG>  native_modules::RemoteRunner: operator () Received SetWebClientState LongInactive
+2026-06-12T11:02:59.278326-03:00 0x00003af0 <ERR>  WIL: D:\a\_work\1\s\src\base\crash_reporting\crash_metadata.cpp(16)\ms-teams.exe!00007FF780E5A16F: (caller: 00007FF78073A764) Exception(1) tid(3af0) 8007007A El área de datos transferida a una llamada del sistema es demasiado pequeña.
+2026-06-12T11:02:59.278832-03:00 0x00003af0 <ERR>  Scenario: shell_crash_metadata [stop,failure] InstanceId:63fb7b5f-e437-418a-b7ca-2298baf92dac,Scenario.Mode:3,Scenario.Name:shell_crash_metadata,Scenario.Status:failure,Scenario.Step:stop,Scenario.Steps:[{"Scenario.Status":"failure","delta":0,"Scenario.Step":"stop","elapsed":1197023,"elapsedSinceProcessStart":1197209,"previousStep":"start","sequence":1,"stepDelta":0,"telemetryScenarioWebModuleAvailable":0}],Scenario.StepsEx:[{"metadata":"AppInfo_ClientState","exceptionFile":"crash_metadata.cpp:16","hresult":"0x8007007a","exceptionType":"wil::ResultException"}],delta:0,elapsed:1197023,elapsed

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RetroVerse – Tienda Vintage & Tech Retro</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #F5EFE0;
+    --dark: #1A1209;
+    --amber: #C8860A;
+    --amber-light: #F7D98B;
+    --amber-dark: #7A4F00;
+    --rust: #B84A1E;
+    --rust-light: #F5C8B8;
+    --teal: #1D6A5B;
+    --teal-light: #B2D8D1;
+    --text-muted: #6B5B3E;
+    --border: rgba(26,18,9,0.12);
+    --card-bg: #FFFDF7;
+    --tag-bg: #EDE4CF;
+  }
+
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    min-height: 100vh;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 0 2rem;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    letter-spacing: -0.01em;
+    color: var(--amber-light);
+  }
+  .logo span { color: var(--cream); opacity: 0.6; font-size: 0.75rem; font-family: 'Space Grotesk', sans-serif; margin-left: 8px; vertical-align: middle; }
+  nav .nav-links { display: flex; gap: 1.5rem; align-items: center; font-size: 0.85rem; }
+  nav .nav-links a { color: rgba(245,239,224,0.7); text-decoration: none; cursor: pointer; transition: color 0.2s; }
+  nav .nav-links a:hover { color: var(--cream); }
+  .cart-btn {
+    background: var(--amber);
+    color: var(--dark);
+    border: none;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .cart-count {
+    background: var(--dark);
+    color: var(--amber-light);
+    border-radius: 50%;
+    width: 18px; height: 18px;
+    font-size: 0.7rem;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 4rem 2rem 3.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(200,134,10,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 1rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero h1 em {
+    color: var(--amber-light);
+    font-style: italic;
+  }
+  .hero p {
+    color: rgba(245,239,224,0.65);
+    font-size: 1rem;
+    max-width: 480px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+  }
+  .hero-cta {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .btn-primary {
+    background: var(--amber);
+    color: var(--dark);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { background: var(--amber-light); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    border: 1px solid rgba(245,239,224,0.3);
+    padding: 10px 24px;
+    border-radius: 24px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--cream); }
+
+  /* FILTERS */
+  .filters-bar {
+    background: var(--card-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 2rem;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .filters-bar::-webkit-scrollbar { display: none; }
+  .filter-label { font-size: 0.78rem; color: var(--text-muted); white-space: nowrap; margin-right: 4px; }
+  .filter-chip {
+    background: var(--tag-bg);
+    border: 1px solid var(--border);
+    padding: 5px 14px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s;
+    color: var(--dark);
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .filter-chip:hover, .filter-chip.active {
+    background: var(--dark);
+    color: var(--cream);
+    border-color: var(--dark);
+  }
+
+  /* MAIN */
+  main { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
+  .section-header h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; }
+  .section-header small { color: var(--text-muted); font-size: 0.82rem; cursor: pointer; }
+  .section-header small:hover { color: var(--amber-dark); text-decoration: underline; }
+
+  /* GRID */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+
+  .product-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+  }
+  .product-card:hover {
+    box-shadow: 0 8px 24px rgba(26,18,9,0.10);
+    transform: translateY(-2px);
+  }
+  .product-img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    position: relative;
+    background: var(--tag-bg);
+  }
+  .product-img .era-badge {
+    position: absolute;
+    top: 8px; left: 8px;
+    background: var(--dark);
+    color: var(--amber-light);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    padding: 3px 8px;
+    border-radius: 4px;
+  }
+  .product-img .condition-badge {
+    position: absolute;
+    top: 8px; right: 8px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+  }
+  .cond-excelente { background: #d4edda; color: #155724; }
+  .cond-bueno { background: #fff3cd; color: #856404; }
+  .cond-regular { background: #f8d7da; color: #721c24; }
+
+  .product-body { padding: 12px 14px 14px; }
+  .product-category { font-size: 0.7rem; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 4px; }
+  .product-name { font-weight: 600; font-size: 0.95rem; margin-bottom: 2px; line-height: 1.3; }
+  .product-year { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 10px; }
+  .product-footer { display: flex; align-items: center; justify-content: space-between; }
+  .product-price { font-size: 1.1rem; font-weight: 600; color: var(--amber-dark); }
+  .add-btn {
+    background: var(--dark);
+    color: var(--cream);
+    border: none;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.15s;
+  }
+  .add-btn:hover { background: var(--amber-dark); }
+
+  /* REGISTRO INFO SECTION */
+  .registro-section {
+    background: var(--dark);
+    color: var(--cream);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  .registro-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--amber-light);
+    margin-bottom: 0.4rem;
+  }
+  .registro-section .subtitle { color: rgba(245,239,224,0.55); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .registro-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .registro-table th {
+    text-align: left;
+    padding: 8px 12px;
+    color: var(--amber);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(245,239,224,0.12);
+  }
+  .registro-table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid rgba(245,239,224,0.07);
+    vertical-align: top;
+    line-height: 1.4;
+  }
+  .registro-table tr:last-child td { border-bottom: none; }
+  .td-campo { color: var(--amber-light); font-weight: 500; white-space: nowrap; }
+  .td-tipo { color: var(--teal-light); font-size: 0.8rem; }
+  .td-desc { color: rgba(245,239,224,0.65); }
+  .key-badge {
+    display: inline-block;
+    background: var(--amber);
+    color: var(--dark);
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-left: 6px;
+    vertical-align: middle;
+    letter-spacing: 0.05em;
+  }
+  .registro-note {
+    margin-top: 1.25rem;
+    padding: 12px 16px;
+    background: rgba(200,134,10,0.12);
+    border-left: 3px solid var(--amber);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem;
+    color: rgba(245,239,224,0.75);
+    line-height: 1.5;
+  }
+  .registro-note strong { color: var(--amber-light); }
+
+  /* MODAL CART */
+  .overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(26,18,9,0.55);
+    z-index: 200;
+    align-items: flex-end;
+    justify-content: flex-end;
+  }
+  .overlay.open { display: flex; }
+  .cart-panel {
+    background: var(--card-bg);
+    width: 340px;
+    height: 100vh;
+    overflow-y: auto;
+    padding: 1.5rem;
+    border-left: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+  }
+  .cart-panel h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 1rem; }
+  .cart-item {
+    display: flex; gap: 12px; align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .cart-item-emoji { font-size: 1.8rem; width: 40px; text-align: center; }
+  .cart-item-info { flex: 1; }
+  .cart-item-name { font-size: 0.88rem; font-weight: 500; }
+  .cart-item-price { font-size: 0.82rem; color: var(--amber-dark); font-weight: 600; }
+  .remove-btn {
+    background: none; border: none; cursor: pointer;
+    color: var(--text-muted); font-size: 1.1rem;
+    transition: color 0.15s;
+  }
+  .remove-btn:hover { color: var(--rust); }
+  .cart-empty { color: var(--text-muted); font-size: 0.88rem; text-align: center; padding: 2rem 0; }
+  .cart-total {
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .cart-total .label { font-size: 0.8rem; color: var(--text-muted); }
+  .cart-total .amount { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--dark); }
+  .close-cart {
+    background: none; border: 1px solid var(--border); cursor: pointer;
+    padding: 8px 16px; border-radius: 8px; font-size: 0.82rem;
+    margin-bottom: 1rem; font-family: 'Space Grotesk', sans-serif;
+    color: var(--dark);
+  }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px);
+    background: var(--dark); color: var(--cream);
+    padding: 10px 20px;
+    border-radius: 24px;
+    font-size: 0.85rem;
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 300;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: rgba(245,239,224,0.45);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.78rem;
+    margin-top: 3rem;
+  }
+  footer strong { color: var(--amber-light); }
+
+  @media (max-width: 600px) {
+    .products-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.75rem; }
+    .hero h1 { font-size: 1.9rem; }
+    .cart-panel { width: 100vw; }
+    main { padding: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">RetroVerse <span>marketplace vintage</span></div>
+  <div class="nav-links">
+    <a onclick="scrollTo(0,0)">Inicio</a>
+    <a onclick="document.getElementById('registro').scrollIntoView({behavior:'smooth'})">Estructura de datos</a>
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒 Carrito
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero">
+  <p class="hero-eyebrow">✦ Objetos con historia ✦</p>
+  <h1>El pasado vive en<br><em>RetroVerse</em></h1>
+  <p>Comprá y vendé tecnología vintage, coleccionables retro y objetos que el tiempo convirtió en arte.</p>
+  <div class="hero-cta">
+    <button class="btn-primary" onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})">Explorar catálogo</button>
+    <button class="btn-outline">Vender un objeto</button>
+  </div>
+</section>
+
+<div class="filters-bar">
+  <span class="filter-label">Categoría:</span>
+  <button class="filter-chip active" onclick="filterProducts(this, 'todos')">Todos</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'audio')">Audio analógico</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'foto')">Fotografía</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'gaming')">Gaming retro</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'video')">Video & cine</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'pc')">Computadoras</button>
+  <button class="filter-chip" onclick="filterProducts(this, 'telefono')">Teléfonos</button>
+</div>
+
+<main>
+  <section id="catalogo">
+    <div class="section-header">
+      <h2>Objetos disponibles</h2>
+      <small id="product-count">8 artículos</small>
+    </div>
+    <div class="products-grid" id="products-grid"></div>
+  </section>
+
+  <section id="registro" class="registro-section">
+    <h2>Estructura del registro: Artículo</h2>
+    <p class="subtitle">Diseño del registro principal de la app — generado con ayuda de IA (Claude, Anthropic)</p>
+    <table class="registro-table">
+      <thead>
+        <tr>
+          <th>Campo</th>
+          <th>Tipo de dato</th>
+          <th>Descripción</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="td-campo">id_articulo <span class="key-badge">CLAVE</span></td>
+          <td class="td-tipo">Cadena (String)</td>
+          <td class="td-desc">Identificador único del artículo. Formato: RV-AAAA-NNNN (ej. RV-2026-0042). No se repite entre artículos.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">nombre</td>
+          <td class="td-tipo">Cadena (String)</td>
+          <td class="td-desc">Nombre descriptivo del objeto (ej. "Sony Walkman WM-2").</td>
+        </tr>
+        <tr>
+          <td class="td-campo">categoria</td>
+          <td class="td-tipo">Cadena (String)</td>
+          <td class="td-desc">Clasificación del artículo: audio, foto, gaming, video, pc, telefono.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">anio_fabricacion</td>
+          <td class="td-tipo">Entero (Integer)</td>
+          <td class="td-desc">Año en que fue fabricado el objeto. Rango esperado: 1920–2005.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">decada</td>
+          <td class="td-tipo">Cadena (String)</td>
+          <td class="td-desc">Década de origen para facilitar búsquedas (ej. "80s", "70s").</td>
+        </tr>
+        <tr>
+          <td class="td-campo">condicion</td>
+          <td class="td-tipo">Cadena (String)</td>
+          <td class="td-desc">Estado del objeto: "Excelente", "Bueno" o "Regular".</td>
+        </tr>
+        <tr>
+          <td class="td-campo">descripcion</td>
+          <td class="td-tipo">Texto (String largo)</td>
+          <td class="td-desc">Descripción detallada del artículo, historia y características.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">precio</td>
+          <td class="td-tipo">Real (Float)</td>
+          <td class="td-desc">Precio en pesos argentinos. Siempre positivo.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">vendedor_id</td>
+          <td class="td-tipo">Entero (Integer)</td>
+          <td class="td-desc">ID del usuario que publica el artículo. Referencia al registro de Usuarios.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">stock</td>
+          <td class="td-tipo">Entero (Integer)</td>
+          <td class="td-desc">Cantidad de unidades disponibles. Mínimo 0.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">fecha_publicacion</td>
+          <td class="td-tipo">Fecha (Date)</td>
+          <td class="td-desc">Fecha en que el artículo fue publicado en la plataforma.</td>
+        </tr>
+        <tr>
+          <td class="td-campo">emoji_icono</td>
+          <td class="td-tipo">Carácter (Char)</td>
+          <td class="td-desc">Emoji representativo del objeto, usado en la interfaz visual.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="registro-note">
+      <strong>Justificación de la clave — id_articulo:</strong> Se eligió este campo como clave porque es único para cada artículo, no cambia con el tiempo y permite identificar cualquier objeto de forma inequívoca. El nombre del artículo podría repetirse (ej. dos Walkmans del mismo modelo), el precio varía, y la categoría no diferencia artículos individuales. El id_articulo, con formato RV-AAAA-NNNN, garantiza unicidad incluso entre artículos del mismo tipo publicados en el mismo año.
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>RetroVerse</strong> — Actividad Formativa N.º 2 · Algoritmos y Estructuras de Datos ISI 2026<br>
+  App generada con asistencia de IA (Claude, Anthropic)
+</footer>
+
+<!-- Cart overlay -->
+<div class="overlay" id="cart-overlay" onclick="handleOverlayClick(event)">
+  <div class="cart-panel" id="cart-panel">
+    <button class="close-cart" onclick="toggleCart()">← Seguir comprando</button>
+    <h3>Tu carrito</h3>
+    <div id="cart-items"></div>
+    <div class="cart-total" id="cart-total" style="display:none">
+      <p class="label">Total</p>
+      <p class="amount" id="cart-amount">$0</p>
+      <button class="btn-primary" style="width:100%;margin-top:12px">Finalizar compra</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const products = [
+  { id:'RV-2026-0001', nombre:'Sony Walkman WM-2', categoria:'audio', anio_fabricacion:1982, decada:'80s', condicion:'Excelente', precio:45000, stock:1, emoji_icono:'📻', vendedor_id:12 },
+  { id:'RV-2026-0002', nombre:'Polaroid OneStep 2', categoria:'foto', anio_fabricacion:1978, decada:'70s', condicion:'Bueno', precio:38000, stock:2, emoji_icono:'📷', vendedor_id:7 },
+  { id:'RV-2026-0003', nombre:'Nintendo Game Boy', categoria:'gaming', anio_fabricacion:1989, decada:'80s', condicion:'Bueno', precio:62000, stock:1, emoji_icono:'🎮', vendedor_id:23 },
+  { id:'RV-2026-0004', nombre:'VHS Panasonic NV-F55', categoria:'video', anio_fabricacion:1991, decada:'90s', condicion:'Regular', precio:18000, stock:3, emoji_icono:'📼', vendedor_id:5 },
+  { id:'RV-2026-0005', nombre:'Commodore 64', categoria:'pc', anio_fabricacion:1982, decada:'80s', condicion:'Excelente', precio:95000, stock:1, emoji_icono:'💾', vendedor_id:18 },
+  { id:'RV-2026-0006', nombre:'Motorola StarTAC', categoria:'telefono', anio_fabricacion:1996, decada:'90s', condicion:'Bueno', precio:28000, stock:2, emoji_icono:'📱', vendedor_id:9 },
+  { id:'RV-2026-0007', nombre:'Tocadiscos Dual 1219', categoria:'audio', anio_fabricacion:1971, decada:'70s', condicion:'Excelente', precio:120000, stock:1, emoji_icono:'🎵', vendedor_id:31 },
+  { id:'RV-2026-0008', nombre:'Cámara Super 8 Kodak', categoria:'video', anio_fabricacion:1975, decada:'70s', condicion:'Bueno', precio:55000, stock:1, emoji_icono:'🎞️', vendedor_id:14 },
+];
+
+let cart = [];
+let activeFilter = 'todos';
+
+function condBadgeClass(c) {
+  if (c === 'Excelente') return 'cond-excelente';
+  if (c === 'Bueno') return 'cond-bueno';
+  return 'cond-regular';
+}
+
+function renderProducts(filter) {
+  const grid = document.getElementById('products-grid');
+  const filtered = filter === 'todos' ? products : products.filter(p => p.categoria === filter);
+  document.getElementById('product-count').textContent = filtered.length + ' artículo' + (filtered.length !== 1 ? 's' : '');
+  grid.innerHTML = filtered.map(p => `
+    <div class="product-card">
+      <div class="product-img">
+        ${p.emoji_icono}
+        <span class="era-badge">${p.decada}</span>
+        <span class="condition-badge ${condBadgeClass(p.condicion)}">${p.condicion}</span>
+      </div>
+      <div class="product-body">
+        <p class="product-category">${p.categoria}</p>
+        <p class="product-name">${p.nombre}</p>
+        <p class="product-year">${p.anio_fabricacion} · ID: ${p.id}</p>
+        <div class="product-footer">
+          <span class="product-price">$${p.precio.toLocaleString('es-AR')}</span>
+          <button class="add-btn" onclick="addToCart('${p.id}')" title="Agregar al carrito">+</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterProducts(el, cat) {
+  document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  activeFilter = cat;
+  renderProducts(cat);
+}
+
+function addToCart(id) {
+  const p = products.find(x => x.id === id);
+  const existing = cart.find(x => x.id === id);
+  if (existing) { existing.qty++; } else { cart.push({...p, qty:1}); }
+  updateCartUI();
+  showToast('✔ ' + p.nombre + ' agregado');
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(x => x.id !== id);
+  updateCartUI();
+}
+
+function updateCartUI() {
+  const total = cart.reduce((s, x) => s + x.precio * x.qty, 0);
+  document.getElementById('cart-count').textContent = cart.reduce((s,x) => s + x.qty, 0);
+  const itemsEl = document.getElementById('cart-items');
+  const totalEl = document.getElementById('cart-total');
+  if (cart.length === 0) {
+    itemsEl.innerHTML = '<p class="cart-empty">Tu carrito está vacío.</p>';
+    totalEl.style.display = 'none';
+  } else {
+    itemsEl.innerHTML = cart.map(x => `
+      <div class="cart-item">
+        <span class="cart-item-emoji">${x.emoji_icono}</span>
+        <div class="cart-item-info">
+          <p class="cart-item-name">${x.nombre} ${x.qty > 1 ? '×'+x.qty : ''}</p>
+          <p class="cart-item-price">$${(x.precio * x.qty).toLocaleString('es-AR')}</p>
+        </div>
+        <button class="remove-btn" onclick="removeFromCart('${x.id}')">×</button>
+      </div>
+    `).join('');
+    totalEl.style.display = 'block';
+    document.getElementById('cart-amount').textContent = '$' + total.toLocaleString('es-AR');
+  }
+}
+
+function toggleCart() {
+  document.getElementById('cart-overlay').classList.toggle('open');
+}
+
+function handleOverlayClick(e) {
+  if (e.target === document.getElementById('cart-overlay')) toggleCart();
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2000);
+}
+
+renderProducts('todos');
+updateCartUI();
+</script>
+</body>
+</html>

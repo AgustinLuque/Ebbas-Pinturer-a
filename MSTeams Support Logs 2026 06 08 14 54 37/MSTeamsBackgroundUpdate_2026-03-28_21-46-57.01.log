@@ -1,0 +1,37 @@
+2026-03-29T00:46:57.120891-03:00 0x00002394 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-03-29T00:46:57.215509-03:00 0x000041e4 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-03-29T00:46:57.229276-03:00 0x000041e4 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Unset
+2026-03-29T00:46:57.229276-03:00 0x000041e4 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwAsyncUpdaterTask
+2026-03-29T00:46:57.264824-03:00 0x000005a0 <INFO> AsyncUpdaterTask: Starting updater background task
+2026-03-29T00:46:57.266828-03:00 0x000005a0 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-03-29T00:46:57.266828-03:00 0x000005a0 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-03-29T00:46:57.300101-03:00 0x000005a0 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-03-29T00:46:57.302105-03:00 0x000005a0 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-03-29T00:46:57.302105-03:00 0x000005a0 <INFO> TelemetryService: No primary user detected during a SetUserId Call, using guid instead
+2026-03-29T00:46:57.302105-03:00 0x000005a0 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-03-29T00:46:57.306113-03:00 0x000005a0 <INFO> AsyncUpdaterTask: Starting ecs fetch
+2026-03-29T00:46:57.312123-03:00 0x000005a0 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-03-29T00:46:57.312123-03:00 0x000005a0 <INFO> EcsFetchCompletion: Ecs settings less than 60s to expiring. Keeping bg task alive until then
+2026-03-29T00:46:57.315867-03:00 0x000005a0 <INFO> AsyncUpdaterTask: Using cancellation flow version 0
+2026-03-29T00:46:57.918782-03:00 0x00000854 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-03-29T00:46:57.918782-03:00 0x00000854 <INFO> EcsFetchCompletion: Successfully updated ecs settings from server
+2026-03-29T00:46:57.920523-03:00 0x000005a0 <INFO> AsyncUpdaterTask: Completed ecs fetch. Result is 0
+2026-03-29T00:46:57.920523-03:00 0x000005a0 <INFO> BackgroundTaskBase: Registered TeamsTfwEcsTask background task successfully
+2026-03-29T00:46:57.942293-03:00 0x000005a0 <INFO> UpdateScheduler: Rescheduled the background task. Next attempt planned in 2,220 minutes.
+2026-03-29T00:46:57.944296-03:00 0x000005a0 <INFO> AsyncUpdaterTask: Updater task completed
+2026-03-29T00:46:57.944296-03:00 0x000041e4 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: Default logger teardown took 1,097ms, result: 0
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: Total duration: 1,098ms
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: Default logger: 1,097ms
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> LogManager1ds: ===============================
+2026-03-29T00:46:59.042956-03:00 0x000041e4 <INFO> TelemetryService: Telemetry service stopped
+2026-03-29T00:46:59.048969-03:00 0x000041e4 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: Default logger teardown took 3ms, result: 0
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: Total duration: 3ms
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: Default logger: 3ms
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> LogManager1ds: ===============================
+2026-03-29T00:46:59.050974-03:00 0x000041e4 <INFO> TelemetryService: Telemetry service stopped
